@@ -1,0 +1,10 @@
+{"ts":"2026-12-09T09:09:01Z","skill":"stardust:replica","phase":"extract","event":"start","detail":"bounded single: https://www.wipro.com/"}
+{"ts":"2026-12-09T09:10:10Z","skill":"stardust:replica","phase":"extract","event":"end","detail":"1/1 captured (index), chromium-fallback, vision ok"}
+{"ts":"2026-12-09T09:10:15Z","skill":"stardust:replica","phase":"preserve-direction","event":"start"}
+{"ts":"2026-12-09T09:11:13Z","skill":"stardust:replica","phase":"preserve-direction","event":"end","detail":"bounded-single; register empty; dynamics 28 findings triaged; design/ synthesized after Phase 3 lift"}
+{"ts":"2026-12-09T09:11:13Z","skill":"stardust:replica","phase":"recreate","event":"start"}
+{"ts":"2026-12-09T09:45:07Z","skill":"stardust:replica","phase":"recreate","event":"end","detail":"index prototype authored; source-spec compare 0 section deltas @1440/@360 (residual: anchor-box pairing, entrance-state extras, live colour race)"}
+{"ts":"2026-12-09T09:45:07Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start"}
+{"ts":"2026-12-10T11:16:39Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"index @1440 pixel 1.25% Δh0 content 0/0; @360 aligned 0.84% Δh0 content 0/0; motion 6 parity; approved by user"}
+{"ts":"2026-12-10T11:17:18Z","skill":"stardust:replica","phase":"handoff","event":"start"}
+{"ts":"2026-12-10T11:48:50Z","skill":"stardust:replica","phase":"handoff","event":"end","detail":"converted, awaiting upload from the UI: content/index|nav|footer.plain.html, blocks hero/columns/tiles/cards/duo/header/footer + contact widget; block-roundtrip --ew 0; lint 0; preview 1440 h5435 = live, 360 h7800 (live 7798-7838); D4 + preview gates not run here"}

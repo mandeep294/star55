@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "compare-1",
+          "at": "2026-12-10T10:42:51.932Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "compare-2",
+          "at": "2026-12-10T10:54:53.783Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "compare-3",
+          "at": "2026-12-10T11:06:08.024Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "3 header-contract error(s) classed (1 instrument, 2 accept-residual) in stardust/chrome/header-decisions.json",
+          "at": "2026-12-10T11:06:39.103Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+✅ OpenFeature: resolved playwright-server-url flag (provider: GO Feature Flag, customerHash: ab99095b5c1acce3c86ec67d, url: ws://127.0.0.1:3200/) [reason: TARGETING_MATCH, errorCode: none] [environmentTier: experimental2, namespace: ns-team-adobe-aem-foundation--aem-experience-catalyst-bbf64df8]
+[live-session] WARNING: real Chrome (channel: chrome) failed to launch (EMA: no chrome channel on the remote Playwright server; its Chromium is used instead) — falling back to bundled Chromium (tier chromium-fallback); bot-managed origins may block this tier
+clip-probe http://localhost:8791/index-proposed.html @ 360px — docH 7838, 44 text nodes, 29 controls (HTTP 200, chromium-fallback)
+  (none)
+Clipped: 0 (text clipped 0, text hidden 0, controls hidden 0, controls clipped 0; advisory: clamped 0, collapsed 0, scroll-hidden 0, horizontal 0)
+json → stardust/replica/gates/index-360/clip-iter7.json

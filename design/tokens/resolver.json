@@ -1,0 +1,48 @@
+{
+  "version": "2025.10",
+  "sets": {
+    "base": {
+      "sources": [
+        {
+          "$ref": "tokens.json"
+        }
+      ]
+    }
+  },
+  "modifiers": {
+    "media": {
+      "contexts": {
+        "base": [],
+        "width-769px": [
+          {
+            "nav": {
+              "height": {
+                "$type": "dimension",
+                "$value": {
+                  "value": 110,
+                  "unit": "px"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "default": "base",
+      "$extensions": {
+        "com.stardust": {
+          "conditions": {
+            "width-769px": "@media (width >= 769px)"
+          }
+        }
+      }
+    }
+  },
+  "resolutionOrder": [
+    {
+      "$ref": "#/sets/base"
+    },
+    {
+      "$ref": "#/modifiers/media"
+    }
+  ]
+}

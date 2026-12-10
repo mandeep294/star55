@@ -1,0 +1,48 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:prototype",
+    "writtenAt": "2026-12-10T11:16:39Z",
+    "stardustVersion": "0.10.0"
+  },
+  "site": {
+    "originUrl": "https://www.wipro.com",
+    "deployUrl": null,
+    "extractedAt": "2026-12-09T09:10:10Z",
+    "pageCap": 1,
+    "totalDiscovered": 1,
+    "crawled": 1
+  },
+  "direction": null,
+  "flow": "replica",
+  "flowChosenAt": "2026-12-09T09:10:10Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "index",
+      "url": "https://www.wipro.com/",
+      "title": "Wipro | Consulting-Led and AI-Powered Technology Services & Consulting Company",
+      "type": "home",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T09:10:10Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-10T11:16:39Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-10T11:16:39Z",
+          "approvedBy": "user"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/index.json",
+      "prototypePath": "stardust/prototypes/index-proposed.html",
+      "migratedPath": null
+    }
+  ]
+}

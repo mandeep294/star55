@@ -1,0 +1,1508 @@
+{
+ "source": "http://localhost:8791/index-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "hero",
+   "items": [
+    {
+     "role": "cta",
+     "order": 0,
+     "text": "Watch Now",
+     "href": "/wipro-intelligence/videos/proof-is-what-clients-repeat/"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 0,
+   "repeats": []
+  },
+  {
+   "section": "talking",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Talking Proof"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Our branded platform for conversations to articulate and demonstrate Proof over promise. Episode 3: Srini Pallia, CEO & Managing Director, Wipro"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Watch Now",
+     "href": "/wipro-intelligence/videos/episode-3-talking-proof-with-srini-pallia/"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 0,
+   "repeats": []
+  },
+  {
+   "section": "tiles",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Perdue Farms Builds an AI-Ready Data Foundation with Wipro and Snowflake"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "X"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "Novartis Foundation Cardio4Cities Simulator: Supporting data-informed cardiovascular health planning in cities"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "X"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "A Partnership Built on Trust and Transformation"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "X"
+    }
+   ],
+   "imgCount": 6,
+   "editableTexts": 3,
+   "repeats": [
+    {
+     "unitSelector": "DIV.tile",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "duo",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Wipro State of Cybersecurity Report 2026"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Cybersecurity is entering the frontier AI era. Is enterprise resilience keeping pace?"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Learn More",
+     "href": "/cybersecurity/reports/wipro-state-of-cybersecurity-report-2026/"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "State of Agentic AI 2026"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "."
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Enterprises are deploying agents. Few are ready to scale them."
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Learn More",
+     "href": "/analytics/reports/state-of-agentic-ai-2026/"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 4,
+   "repeats": [
+    {
+     "unitSelector": "DIV.duo__col",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "tiles",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Sustainability Report 2025-26:"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Our continuing sustainability journey"
+    }
+   ],
+   "imgCount": 3,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "A.tile",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 0
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "statement",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Every day, Wipro leverages AI-infused technologies to empower clients around the globe to build a more resilient, secure and sustainable future. How can we help you?"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": []
+  },
+  {
+   "section": "contact",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "*"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "*"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "*"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "*"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "*"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "*"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Country"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Afghanistan"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Aland Islands"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Albania"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Algeria"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Andorra"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Angola"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Anguilla"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Antarctica"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Antigua and Barbuda"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Argentina"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Armenia"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Aruba"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "Australia"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "Austria"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "Azerbaijan"
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "Bahamas"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "Bahrain"
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "Bangladesh"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "Barbados"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "Belarus"
+    },
+    {
+     "role": "body",
+     "order": 27,
+     "text": "Belgium"
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "Belize"
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "Benin"
+    },
+    {
+     "role": "body",
+     "order": 30,
+     "text": "Bermuda"
+    },
+    {
+     "role": "body",
+     "order": 31,
+     "text": "Bhutan"
+    },
+    {
+     "role": "body",
+     "order": 32,
+     "text": "Bolivia, Plurinational State of"
+    },
+    {
+     "role": "body",
+     "order": 33,
+     "text": "Bonaire, Sint Eustatius and Saba"
+    },
+    {
+     "role": "body",
+     "order": 34,
+     "text": "Bosnia and Herzegovina"
+    },
+    {
+     "role": "body",
+     "order": 35,
+     "text": "Botswana"
+    },
+    {
+     "role": "body",
+     "order": 36,
+     "text": "Bouvet Island"
+    },
+    {
+     "role": "body",
+     "order": 37,
+     "text": "Brazil"
+    },
+    {
+     "role": "body",
+     "order": 38,
+     "text": "British Indian Ocean Territory"
+    },
+    {
+     "role": "body",
+     "order": 39,
+     "text": "Brunei Darussalam"
+    },
+    {
+     "role": "body",
+     "order": 40,
+     "text": "Bulgaria"
+    },
+    {
+     "role": "body",
+     "order": 41,
+     "text": "Burkina Faso"
+    },
+    {
+     "role": "body",
+     "order": 42,
+     "text": "Burundi"
+    },
+    {
+     "role": "body",
+     "order": 43,
+     "text": "Cambodia"
+    },
+    {
+     "role": "body",
+     "order": 44,
+     "text": "Cameroon"
+    },
+    {
+     "role": "body",
+     "order": 45,
+     "text": "Canada"
+    },
+    {
+     "role": "body",
+     "order": 46,
+     "text": "Cape Verde"
+    },
+    {
+     "role": "body",
+     "order": 47,
+     "text": "Cayman Islands"
+    },
+    {
+     "role": "body",
+     "order": 48,
+     "text": "Central African Republic"
+    },
+    {
+     "role": "body",
+     "order": 49,
+     "text": "Chad"
+    },
+    {
+     "role": "body",
+     "order": 50,
+     "text": "Chile"
+    },
+    {
+     "role": "body",
+     "order": 51,
+     "text": "China"
+    },
+    {
+     "role": "body",
+     "order": 52,
+     "text": "Chinese Taipei"
+    },
+    {
+     "role": "body",
+     "order": 53,
+     "text": "Christmas Island"
+    },
+    {
+     "role": "body",
+     "order": 54,
+     "text": "Cocos (Keeling) Islands"
+    },
+    {
+     "role": "body",
+     "order": 55,
+     "text": "Colombia"
+    },
+    {
+     "role": "body",
+     "order": 56,
+     "text": "Comoros"
+    },
+    {
+     "role": "body",
+     "order": 57,
+     "text": "Congo"
+    },
+    {
+     "role": "body",
+     "order": 58,
+     "text": "Congo, the Democratic Republic of the"
+    },
+    {
+     "role": "body",
+     "order": 59,
+     "text": "Cook Islands"
+    },
+    {
+     "role": "body",
+     "order": 60,
+     "text": "Costa Rica"
+    },
+    {
+     "role": "body",
+     "order": 61,
+     "text": "Cote d'Ivoire"
+    },
+    {
+     "role": "body",
+     "order": 62,
+     "text": "Croatia"
+    },
+    {
+     "role": "body",
+     "order": 63,
+     "text": "Cuba"
+    },
+    {
+     "role": "body",
+     "order": 64,
+     "text": "Curaçao"
+    },
+    {
+     "role": "body",
+     "order": 65,
+     "text": "Cyprus"
+    },
+    {
+     "role": "body",
+     "order": 66,
+     "text": "Czech Republic"
+    },
+    {
+     "role": "body",
+     "order": 67,
+     "text": "Denmark"
+    },
+    {
+     "role": "body",
+     "order": 68,
+     "text": "Djibouti"
+    },
+    {
+     "role": "body",
+     "order": 69,
+     "text": "Dominica"
+    },
+    {
+     "role": "body",
+     "order": 70,
+     "text": "Dominican Republic"
+    },
+    {
+     "role": "body",
+     "order": 71,
+     "text": "Ecuador"
+    },
+    {
+     "role": "body",
+     "order": 72,
+     "text": "Egypt"
+    },
+    {
+     "role": "body",
+     "order": 73,
+     "text": "El Salvador"
+    },
+    {
+     "role": "body",
+     "order": 74,
+     "text": "Equatorial Guinea"
+    },
+    {
+     "role": "body",
+     "order": 75,
+     "text": "Eritrea"
+    },
+    {
+     "role": "body",
+     "order": 76,
+     "text": "Estonia"
+    },
+    {
+     "role": "body",
+     "order": 77,
+     "text": "Ethiopia"
+    },
+    {
+     "role": "body",
+     "order": 78,
+     "text": "Falkland Islands (Malvinas)"
+    },
+    {
+     "role": "body",
+     "order": 79,
+     "text": "Faroe Islands"
+    },
+    {
+     "role": "body",
+     "order": 80,
+     "text": "Fiji"
+    },
+    {
+     "role": "body",
+     "order": 81,
+     "text": "Finland"
+    },
+    {
+     "role": "body",
+     "order": 82,
+     "text": "France"
+    },
+    {
+     "role": "body",
+     "order": 83,
+     "text": "French Guiana"
+    },
+    {
+     "role": "body",
+     "order": 84,
+     "text": "French Polynesia"
+    },
+    {
+     "role": "body",
+     "order": 85,
+     "text": "French Southern Territories"
+    },
+    {
+     "role": "body",
+     "order": 86,
+     "text": "Gabon"
+    },
+    {
+     "role": "body",
+     "order": 87,
+     "text": "Gambia"
+    },
+    {
+     "role": "body",
+     "order": 88,
+     "text": "Georgia"
+    },
+    {
+     "role": "body",
+     "order": 89,
+     "text": "Germany"
+    },
+    {
+     "role": "body",
+     "order": 90,
+     "text": "Ghana"
+    },
+    {
+     "role": "body",
+     "order": 91,
+     "text": "Gibraltar"
+    },
+    {
+     "role": "body",
+     "order": 92,
+     "text": "Greece"
+    },
+    {
+     "role": "body",
+     "order": 93,
+     "text": "Greenland"
+    },
+    {
+     "role": "body",
+     "order": 94,
+     "text": "Grenada"
+    },
+    {
+     "role": "body",
+     "order": 95,
+     "text": "Guadeloupe"
+    },
+    {
+     "role": "body",
+     "order": 96,
+     "text": "Guatemala"
+    },
+    {
+     "role": "body",
+     "order": 97,
+     "text": "Guernsey"
+    },
+    {
+     "role": "body",
+     "order": 98,
+     "text": "Guinea"
+    },
+    {
+     "role": "body",
+     "order": 99,
+     "text": "Guinea-Bissau"
+    },
+    {
+     "role": "body",
+     "order": 100,
+     "text": "Guyana"
+    },
+    {
+     "role": "body",
+     "order": 101,
+     "text": "Haiti"
+    },
+    {
+     "role": "body",
+     "order": 102,
+     "text": "Heard Island and McDonald Islands"
+    },
+    {
+     "role": "body",
+     "order": 103,
+     "text": "Holy See (Vatican City State)"
+    },
+    {
+     "role": "body",
+     "order": 104,
+     "text": "Honduras"
+    },
+    {
+     "role": "body",
+     "order": 105,
+     "text": "Hungary"
+    },
+    {
+     "role": "body",
+     "order": 106,
+     "text": "Iceland"
+    },
+    {
+     "role": "body",
+     "order": 107,
+     "text": "India"
+    },
+    {
+     "role": "body",
+     "order": 108,
+     "text": "Indonesia"
+    },
+    {
+     "role": "body",
+     "order": 109,
+     "text": "Iran, Islamic Republic of"
+    },
+    {
+     "role": "body",
+     "order": 110,
+     "text": "Iraq"
+    },
+    {
+     "role": "body",
+     "order": 111,
+     "text": "Ireland"
+    },
+    {
+     "role": "body",
+     "order": 112,
+     "text": "Isle of Man"
+    },
+    {
+     "role": "body",
+     "order": 113,
+     "text": "Israel"
+    },
+    {
+     "role": "body",
+     "order": 114,
+     "text": "Italy"
+    },
+    {
+     "role": "body",
+     "order": 115,
+     "text": "Jamaica"
+    },
+    {
+     "role": "body",
+     "order": 116,
+     "text": "Japan"
+    },
+    {
+     "role": "body",
+     "order": 117,
+     "text": "Jersey"
+    },
+    {
+     "role": "body",
+     "order": 118,
+     "text": "Jordan"
+    },
+    {
+     "role": "body",
+     "order": 119,
+     "text": "Kazakhstan"
+    },
+    {
+     "role": "body",
+     "order": 120,
+     "text": "Kenya"
+    },
+    {
+     "role": "body",
+     "order": 121,
+     "text": "Kiribati"
+    },
+    {
+     "role": "body",
+     "order": 122,
+     "text": "Korea, Democratic People's Republic of"
+    },
+    {
+     "role": "body",
+     "order": 123,
+     "text": "Korea, Republic of"
+    },
+    {
+     "role": "body",
+     "order": 124,
+     "text": "Kuwait"
+    },
+    {
+     "role": "body",
+     "order": 125,
+     "text": "Kyrgyzstan"
+    },
+    {
+     "role": "body",
+     "order": 126,
+     "text": "Lao People's Democratic Republic"
+    },
+    {
+     "role": "body",
+     "order": 127,
+     "text": "Latvia"
+    },
+    {
+     "role": "body",
+     "order": 128,
+     "text": "Lebanon"
+    },
+    {
+     "role": "body",
+     "order": 129,
+     "text": "Lesotho"
+    },
+    {
+     "role": "body",
+     "order": 130,
+     "text": "Liberia"
+    },
+    {
+     "role": "body",
+     "order": 131,
+     "text": "Libyan Arab Jamahiriya"
+    },
+    {
+     "role": "body",
+     "order": 132,
+     "text": "Liechtenstein"
+    },
+    {
+     "role": "body",
+     "order": 133,
+     "text": "Lithuania"
+    },
+    {
+     "role": "body",
+     "order": 134,
+     "text": "Luxembourg"
+    },
+    {
+     "role": "body",
+     "order": 135,
+     "text": "Macao"
+    },
+    {
+     "role": "body",
+     "order": 136,
+     "text": "Macedonia, the former Yugoslav Republic of"
+    },
+    {
+     "role": "body",
+     "order": 137,
+     "text": "Madagascar"
+    },
+    {
+     "role": "body",
+     "order": 138,
+     "text": "Malawi"
+    },
+    {
+     "role": "body",
+     "order": 139,
+     "text": "Malaysia"
+    },
+    {
+     "role": "body",
+     "order": 140,
+     "text": "Maldives"
+    },
+    {
+     "role": "body",
+     "order": 141,
+     "text": "Mali"
+    },
+    {
+     "role": "body",
+     "order": 142,
+     "text": "Malta"
+    },
+    {
+     "role": "body",
+     "order": 143,
+     "text": "Martinique"
+    },
+    {
+     "role": "body",
+     "order": 144,
+     "text": "Mauritania"
+    },
+    {
+     "role": "body",
+     "order": 145,
+     "text": "Mauritius"
+    },
+    {
+     "role": "body",
+     "order": 146,
+     "text": "Mayotte"
+    },
+    {
+     "role": "body",
+     "order": 147,
+     "text": "Mexico"
+    },
+    {
+     "role": "body",
+     "order": 148,
+     "text": "Moldova, Republic of"
+    },
+    {
+     "role": "body",
+     "order": 149,
+     "text": "Monaco"
+    },
+    {
+     "role": "body",
+     "order": 150,
+     "text": "Mongolia"
+    },
+    {
+     "role": "body",
+     "order": 151,
+     "text": "Montenegro"
+    },
+    {
+     "role": "body",
+     "order": 152,
+     "text": "Montserrat"
+    },
+    {
+     "role": "body",
+     "order": 153,
+     "text": "Morocco"
+    },
+    {
+     "role": "body",
+     "order": 154,
+     "text": "Mozambique"
+    },
+    {
+     "role": "body",
+     "order": 155,
+     "text": "Myanmar"
+    },
+    {
+     "role": "body",
+     "order": 156,
+     "text": "Namibia"
+    },
+    {
+     "role": "body",
+     "order": 157,
+     "text": "Nauru"
+    },
+    {
+     "role": "body",
+     "order": 158,
+     "text": "Nepal"
+    },
+    {
+     "role": "body",
+     "order": 159,
+     "text": "Netherlands"
+    },
+    {
+     "role": "body",
+     "order": 160,
+     "text": "New Caledonia"
+    },
+    {
+     "role": "body",
+     "order": 161,
+     "text": "New Zealand"
+    },
+    {
+     "role": "body",
+     "order": 162,
+     "text": "Nicaragua"
+    },
+    {
+     "role": "body",
+     "order": 163,
+     "text": "Niger"
+    },
+    {
+     "role": "body",
+     "order": 164,
+     "text": "Nigeria"
+    },
+    {
+     "role": "body",
+     "order": 165,
+     "text": "Niue"
+    },
+    {
+     "role": "body",
+     "order": 166,
+     "text": "Norfolk Island"
+    },
+    {
+     "role": "body",
+     "order": 167,
+     "text": "Norway"
+    },
+    {
+     "role": "body",
+     "order": 168,
+     "text": "Oman"
+    },
+    {
+     "role": "body",
+     "order": 169,
+     "text": "Pakistan"
+    },
+    {
+     "role": "body",
+     "order": 170,
+     "text": "Palestinian Territory, Occupied"
+    },
+    {
+     "role": "body",
+     "order": 171,
+     "text": "Panama"
+    },
+    {
+     "role": "body",
+     "order": 172,
+     "text": "Papua New Guinea"
+    },
+    {
+     "role": "body",
+     "order": 173,
+     "text": "Paraguay"
+    },
+    {
+     "role": "body",
+     "order": 174,
+     "text": "Peru"
+    },
+    {
+     "role": "body",
+     "order": 175,
+     "text": "Philippines"
+    },
+    {
+     "role": "body",
+     "order": 176,
+     "text": "Pitcairn"
+    },
+    {
+     "role": "body",
+     "order": 177,
+     "text": "Poland"
+    },
+    {
+     "role": "body",
+     "order": 178,
+     "text": "Portugal"
+    },
+    {
+     "role": "body",
+     "order": 179,
+     "text": "Qatar"
+    },
+    {
+     "role": "body",
+     "order": 180,
+     "text": "Reunion"
+    },
+    {
+     "role": "body",
+     "order": 181,
+     "text": "Romania"
+    },
+    {
+     "role": "body",
+     "order": 182,
+     "text": "Russian Federation"
+    },
+    {
+     "role": "body",
+     "order": 183,
+     "text": "Rwanda"
+    },
+    {
+     "role": "body",
+     "order": 184,
+     "text": "Saint Barthélemy"
+    },
+    {
+     "role": "body",
+     "order": 185,
+     "text": "Saint Helena, Ascension and Tristan da Cunha"
+    },
+    {
+     "role": "body",
+     "order": 186,
+     "text": "Saint Kitts and Nevis"
+    },
+    {
+     "role": "body",
+     "order": 187,
+     "text": "Saint Lucia"
+    },
+    {
+     "role": "body",
+     "order": 188,
+     "text": "Saint Martin (French part)"
+    },
+    {
+     "role": "body",
+     "order": 189,
+     "text": "Saint Pierre and Miquelon"
+    },
+    {
+     "role": "body",
+     "order": 190,
+     "text": "Saint Vincent and the Grenadines"
+    },
+    {
+     "role": "body",
+     "order": 191,
+     "text": "Samoa"
+    },
+    {
+     "role": "body",
+     "order": 192,
+     "text": "San Marino"
+    },
+    {
+     "role": "body",
+     "order": 193,
+     "text": "Sao Tome and Principe"
+    },
+    {
+     "role": "body",
+     "order": 194,
+     "text": "Saudi Arabia"
+    },
+    {
+     "role": "body",
+     "order": 195,
+     "text": "Senegal"
+    },
+    {
+     "role": "body",
+     "order": 196,
+     "text": "Serbia"
+    },
+    {
+     "role": "body",
+     "order": 197,
+     "text": "Serbia"
+    },
+    {
+     "role": "body",
+     "order": 198,
+     "text": "Seychelles"
+    },
+    {
+     "role": "body",
+     "order": 199,
+     "text": "Sierra Leone"
+    },
+    {
+     "role": "body",
+     "order": 200,
+     "text": "Singapore"
+    },
+    {
+     "role": "body",
+     "order": 201,
+     "text": "Sint Maarten (Dutch part)"
+    },
+    {
+     "role": "body",
+     "order": 202,
+     "text": "Slovakia"
+    },
+    {
+     "role": "body",
+     "order": 203,
+     "text": "Slovenia"
+    },
+    {
+     "role": "body",
+     "order": 204,
+     "text": "Solomon Islands"
+    },
+    {
+     "role": "body",
+     "order": 205,
+     "text": "Somalia"
+    },
+    {
+     "role": "body",
+     "order": 206,
+     "text": "South Africa"
+    },
+    {
+     "role": "body",
+     "order": 207,
+     "text": "South Georgia and the South Sandwich Islands"
+    },
+    {
+     "role": "body",
+     "order": 208,
+     "text": "South Sudan"
+    },
+    {
+     "role": "body",
+     "order": 209,
+     "text": "Spain"
+    },
+    {
+     "role": "body",
+     "order": 210,
+     "text": "Sri Lanka"
+    },
+    {
+     "role": "body",
+     "order": 211,
+     "text": "Sudan"
+    },
+    {
+     "role": "body",
+     "order": 212,
+     "text": "Suriname"
+    },
+    {
+     "role": "body",
+     "order": 213,
+     "text": "Svalbard and Jan Mayen"
+    },
+    {
+     "role": "body",
+     "order": 214,
+     "text": "Swaziland"
+    },
+    {
+     "role": "body",
+     "order": 215,
+     "text": "Sweden"
+    },
+    {
+     "role": "body",
+     "order": 216,
+     "text": "Switzerland"
+    },
+    {
+     "role": "body",
+     "order": 217,
+     "text": "Syrian Arab Republic"
+    },
+    {
+     "role": "body",
+     "order": 218,
+     "text": "Tajikistan"
+    },
+    {
+     "role": "body",
+     "order": 219,
+     "text": "Tanzania, United Republic of"
+    },
+    {
+     "role": "body",
+     "order": 220,
+     "text": "Thailand"
+    },
+    {
+     "role": "body",
+     "order": 221,
+     "text": "Timor-Leste"
+    },
+    {
+     "role": "body",
+     "order": 222,
+     "text": "Togo"
+    },
+    {
+     "role": "body",
+     "order": 223,
+     "text": "Tokelau"
+    },
+    {
+     "role": "body",
+     "order": 224,
+     "text": "Tonga"
+    },
+    {
+     "role": "body",
+     "order": 225,
+     "text": "Trinidad and Tobago"
+    },
+    {
+     "role": "body",
+     "order": 226,
+     "text": "Tunisia"
+    },
+    {
+     "role": "body",
+     "order": 227,
+     "text": "Turkey"
+    },
+    {
+     "role": "body",
+     "order": 228,
+     "text": "Turkmenistan"
+    },
+    {
+     "role": "body",
+     "order": 229,
+     "text": "Turks and Caicos Islands"
+    },
+    {
+     "role": "body",
+     "order": 230,
+     "text": "Tuvalu"
+    },
+    {
+     "role": "body",
+     "order": 231,
+     "text": "Uganda"
+    },
+    {
+     "role": "body",
+     "order": 232,
+     "text": "Ukraine"
+    },
+    {
+     "role": "body",
+     "order": 233,
+     "text": "United Arab Emirates"
+    },
+    {
+     "role": "body",
+     "order": 234,
+     "text": "United Kingdom"
+    },
+    {
+     "role": "body",
+     "order": 235,
+     "text": "United States"
+    },
+    {
+     "role": "body",
+     "order": 236,
+     "text": "Uruguay"
+    },
+    {
+     "role": "body",
+     "order": 237,
+     "text": "Uzbekistan"
+    },
+    {
+     "role": "body",
+     "order": 238,
+     "text": "Vanuatu"
+    },
+    {
+     "role": "body",
+     "order": 239,
+     "text": "Venezuela, Bolivarian Republic of"
+    },
+    {
+     "role": "body",
+     "order": 240,
+     "text": "Viet Nam"
+    },
+    {
+     "role": "body",
+     "order": 241,
+     "text": "Virgin Islands, British"
+    },
+    {
+     "role": "body",
+     "order": 242,
+     "text": "Wallis and Futuna"
+    },
+    {
+     "role": "body",
+     "order": 243,
+     "text": "Western Sahara"
+    },
+    {
+     "role": "body",
+     "order": 244,
+     "text": "Yemen"
+    },
+    {
+     "role": "body",
+     "order": 245,
+     "text": "Zambia"
+    },
+    {
+     "role": "body",
+     "order": 246,
+     "text": "Zimbabwe"
+    },
+    {
+     "role": "body",
+     "order": 247,
+     "text": "*"
+    },
+    {
+     "role": "body",
+     "order": 248,
+     "text": "*"
+    },
+    {
+     "role": "body",
+     "order": 249,
+     "text": "I confirm, I have read and agree to and consent to sharing my information."
+    },
+    {
+     "role": "cta",
+     "order": 250,
+     "text": "Wipro's Privacy Policy",
+     "href": "https://www.wipro.com/privacy-statement/"
+    },
+    {
+     "role": "body",
+     "order": 251,
+     "text": "*"
+    },
+    {
+     "role": "body",
+     "order": 252,
+     "text": "I would like to receive alerts and updates from Wipro."
+    },
+    {
+     "role": "body",
+     "order": 253,
+     "text": "Submit"
+    },
+    {
+     "role": "body",
+     "order": 254,
+     "text": "to opt out of Wipro’s mailing lists."
+    },
+    {
+     "role": "cta",
+     "order": 255,
+     "text": "Click here",
+     "href": "https://go.wipro.com/UnsubscribePage.html"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 0,
+   "repeats": [
+    {
+     "unitSelector": "DIV.contact__row",
+     "count": 7,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "DIV.contact__check",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": false
+    }
+   ]
+  }
+ ]
+}

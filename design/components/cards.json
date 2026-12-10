@@ -1,0 +1,80 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "cards",
+  "title": "Cards",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "insights",
+      "class": "insights"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "card",
+      "selector": ".cards > ul > li",
+      "repeats": true,
+      "description": "one card per row; insights: colour and image side follow position"
+    },
+    {
+      "part": "image",
+      "selector": ".cards-card-image",
+      "description": "card image"
+    },
+    {
+      "part": "body",
+      "selector": ".cards-card-body",
+      "description": "insights: the colour tile"
+    },
+    {
+      "part": "title",
+      "selector": ".cards-card-title",
+      "description": "heading wrapper"
+    },
+    {
+      "part": "desc",
+      "selector": ".cards-card-desc",
+      "description": "description (hidden in insights, as on the source)"
+    },
+    {
+      "part": "action",
+      "selector": ".cards-card-action",
+      "description": "insights: the READ MORE ▶ bar"
+    }
+  ],
+  "properties": [
+    {
+      "name": "cards",
+      "type": "list",
+      "required": true,
+      "description": "one row per card",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true,
+          "part": "image"
+        },
+        {
+          "name": "title",
+          "type": "richtext",
+          "required": true,
+          "part": "title",
+          "description": "<h2>, bold via <strong>"
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "part": "desc"
+        },
+        {
+          "name": "link",
+          "type": "link",
+          "part": "action"
+        }
+      ]
+    }
+  ]
+}

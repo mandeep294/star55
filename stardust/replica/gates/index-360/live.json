@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://www.wipro.com/",
+  "width": 360,
+  "at": "2026-12-10T11:09:25.648Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-10T11:09:25.648Z",
+    "height": 7838
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "footer",
+  "title": "Footer",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "bar",
+      "selector": ".site-footer",
+      "description": "purple legal bar"
+    },
+    {
+      "part": "copy",
+      "selector": ".site-footer-copy"
+    },
+    {
+      "part": "links",
+      "selector": ".site-footer-links"
+    },
+    {
+      "part": "social",
+      "selector": ".site-footer-social"
+    }
+  ],
+  "properties": [
+    {
+      "name": "copyright",
+      "type": "text",
+      "required": true,
+      "part": "copy"
+    },
+    {
+      "name": "links",
+      "type": "list",
+      "part": "links",
+      "of": [
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "name": "social",
+      "type": "list",
+      "part": "social",
+      "of": [
+        {
+          "name": "link",
+          "type": "link"
+        },
+        {
+          "name": "icon",
+          "type": "image"
+        }
+      ]
+    }
+  ]
+}

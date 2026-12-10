@@ -1,0 +1,1151 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-09T09:09:25.742Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "index",
+  "url": "https://www.wipro.com/",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-09T09:09:25.742Z",
+  "finalUrl": "https://www.wipro.com/",
+  "title": "Wipro | Consulting-Led and AI-Powered Technology Services & Consulting Company",
+  "description": "As a global leader, Wipro blends consulting and AI expertise across design, engineering and operations to accelerate business transformation and deliver future-ready technology.",
+  "og": {
+    "title": " Wipro | Consulting-Led and AI-Powered Technology Services & Consulting Company",
+    "description": "As a global leader, Wipro blends consulting and AI expertise across design, engineering and operations to accelerate business transformation and deliver future-ready technology.",
+    "image": "https://www.wipro.com/content/dam/nexus/en/wipro-logo-new-og-502x263.jpg",
+    "type": "website"
+  },
+  "headings": [
+    {
+      "tag": "h4",
+      "text": "Perdue Farms Builds an AI-Ready Data Foundation with Wipro and Snowflake"
+    },
+    {
+      "tag": "h4",
+      "text": "Novartis Foundation Cardio4Cities Simulator: Supporting data-informed cardiovascular health planning in cities"
+    },
+    {
+      "tag": "h4",
+      "text": "A Partnership Built on Trust and Transformation"
+    },
+    {
+      "tag": "h2",
+      "text": "Adaptive Trust in the AI and Quantum Era"
+    },
+    {
+      "tag": "h2",
+      "text": "Embodied AI Robotics: From Hype to Real World Intelligence"
+    },
+    {
+      "tag": "h2",
+      "text": "GenAI in Finance: From Reconciliation to Continuous Control"
+    },
+    {
+      "tag": "h2",
+      "text": "Programmable Money – Powering the Next Generation of Intelligent Value Chains"
+    },
+    {
+      "tag": "h2",
+      "text": "The AI Act’s Longer Runway is an Opportunity to Build Governance that Lasts"
+    },
+    {
+      "tag": "h2",
+      "text": "Join Wipro at AWS re: Invent 2026"
+    },
+    {
+      "tag": "h4",
+      "text": "Sustainability Report 2025-26:"
+    }
+  ],
+  "body": [
+    "Skip to Content",
+    "Skip to Navigation",
+    "Skip to Footer",
+    "State of Agentic AI 2026",
+    "AI is Ready, but your Operating Model and Change Muscle are Not.",
+    "Our continuing sustainability journey",
+    "Every day, Wipro leverages AI-infused technologies to empower clients around the globe to build a more resilient, secure and sustainable future.How can we help you?",
+    "Disclaimer",
+    "Privacy",
+    "Modern Slavery Statement"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Skip to Content",
+      "href": "#accessContent"
+    },
+    {
+      "label": "Skip to Navigation",
+      "href": "#accessNavigation"
+    },
+    {
+      "label": "Skip to Footer",
+      "href": "#accessFooter"
+    },
+    {
+      "label": "What We Think",
+      "href": "/what-we-think/"
+    },
+    {
+      "label": "Careers",
+      "href": "https://careers.wipro.com"
+    },
+    {
+      "label": "Contact Us",
+      "href": "#contactUs"
+    },
+    {
+      "label": "EN",
+      "href": null
+    },
+    {
+      "label": "Watch Now",
+      "href": "/wipro-intelligence/videos/proof-is-what-clients-repeat/"
+    },
+    {
+      "label": "Watch Now",
+      "href": "/wipro-intelligence/videos/episode-3-talking-proof-with-srini-pallia/"
+    },
+    {
+      "label": "Perdue Farms Builds an AI-Ready Data Foundation with Wipro and Snowflake",
+      "href": "javascript:void(0)"
+    },
+    {
+      "label": "Novartis Foundation Cardio4Cities Simulator: Supporting data-informed cardiovascular health planning in cities",
+      "href": "javascript:void(0)"
+    },
+    {
+      "label": "A Partnership Built on Trust and Transformation",
+      "href": "javascript:void(0)"
+    },
+    {
+      "label": "READ MORE",
+      "href": "/cybersecurity/articles/adaptive-trust-in-the-ai-and-quantum-era/"
+    },
+    {
+      "label": "READ MORE",
+      "href": "/engineering/articles/embodied-ai-robotics-from-hype-to-real-world-intelligence/"
+    },
+    {
+      "label": "READ MORE",
+      "href": "/banking/articles/genai-in-finance-from-reconciliation-to-continuous-control/"
+    },
+    {
+      "label": "READ MORE",
+      "href": "/innovation/articles/programmable-money-powering-the-next-generation-of-intelligent-value-chains/"
+    },
+    {
+      "label": "READ MORE",
+      "href": "https://aijourn.com/the-ai-acts-longer-runway-is-an-opportunity-to-build-governance-that-lasts/"
+    },
+    {
+      "label": "READ MORE",
+      "href": "/events/join-wipro-at-aws-re-invent-2026/"
+    },
+    {
+      "label": "Learn More",
+      "href": "/analytics/reports/state-of-agentic-ai-2026/"
+    },
+    {
+      "label": "Learn More",
+      "href": "/analyst-speak/ai-is-ready-but-your-operating-model-and-change-muscle-are-not/"
+    },
+    {
+      "label": "Sustainability Report 2025-26: Our continuing sustainability journey",
+      "href": "/sustainability/"
+    },
+    {
+      "label": "Wipro's Privacy Policy",
+      "href": "https://www.wipro.com/privacy-statement/"
+    },
+    {
+      "label": "Submit",
+      "href": null
+    },
+    {
+      "label": "Click here",
+      "href": "https://go.wipro.com/UnsubscribePage.html"
+    },
+    {
+      "label": "Disclaimer",
+      "href": "/disclaimer/"
+    },
+    {
+      "label": "Privacy",
+      "href": "/privacy-statement/"
+    },
+    {
+      "label": "Modern Slavery Statement",
+      "href": "/content/dam/nexus/en/investor/corporate-governance/policies-and-guidelines/ethical-guidelines/wipros-anti-slavery-and-anti-human-trafficking-policy-statement.pdf"
+    }
+  ],
+  "links": [
+    "https://www.wipro.com/#accessContent",
+    "https://www.wipro.com/#accessNavigation",
+    "https://www.wipro.com/#accessFooter",
+    "https://www.wipro.com/en/",
+    "https://www.wipro.com/applications/",
+    "https://www.wipro.com/wipro-intelligence/",
+    "https://www.wipro.com/business-process/",
+    "https://www.wipro.com/cloud/",
+    "https://www.wipro.com/consulting/",
+    "https://www.wipro.com/cybersecurity/",
+    "https://www.wipro.com/analytics/",
+    "https://www.wipro.com/digital/",
+    "https://www.wipro.com/engineering/",
+    "https://www.wipro.com/global-capability-centre/wipro-gcc/",
+    "https://www.wipro.com/sustainability/",
+    "https://www.wipro.com/banking/",
+    "https://www.wipro.com/capital-markets/",
+    "https://www.wipro.com/insurance/",
+    "https://www.wipro.com/communications/",
+    "https://www.wipro.com/new-age-media/",
+    "https://www.wipro.com/consumer-packaged-goods/",
+    "https://www.wipro.com/education/",
+    "https://www.wipro.com/professional-services/",
+    "https://www.wipro.com/public-sector/",
+    "https://www.wipro.com/retail/",
+    "https://www.wipro.com/travel-and-transportation/",
+    "https://www.wipro.com/aerospace-and-defense/",
+    "https://www.wipro.com/automotive/",
+    "https://www.wipro.com/engineering-construction-operations/",
+    "https://www.wipro.com/process-and-industrial-manufacturing/",
+    "https://www.wipro.com/natural-resources/",
+    "https://www.wipro.com/oil-and-gas/",
+    "https://www.wipro.com/utilities/",
+    "https://www.wipro.com/network-edge-providers/",
+    "https://www.wipro.com/healthcare/",
+    "https://www.wipro.com/hi-tech/",
+    "https://www.wipro.com/pharmaceutical-and-life-sciences/",
+    "https://www.wipro.com/medical-devices/",
+    "https://www.wipro.com/platforms-and-software-products/",
+    "https://www.wipro.com/what-we-think/",
+    "https://www.wipro.com/about-us/",
+    "https://www.wipro.com/analyst-speak/",
+    "https://www.wipro.com/about-us/awards-and-recognitions/",
+    "https://www.wipro.com/case-studies/",
+    "https://www.wipro.com/corporate-sustainability/",
+    "https://www.wipro.com/events/",
+    "https://www.wipro.com/about-us/inclusion-and-belonging/",
+    "https://www.wipro.com/investors/",
+    "https://www.wipro.com/leadership/",
+    "https://www.wipro.com/locations/",
+    "https://www.wipro.com/newsroom/",
+    "https://www.wipro.com/partner-ecosystem/",
+    "https://www.wipro.com/about-us/privacy-at-wipro/",
+    "https://www.wipro.com/about-us/supplier-diversity/",
+    "https://www.wipro.com/innovation/",
+    "https://www.wipro.com/ventures/",
+    "https://www.wipro.com/about-us/wipro-well-being/",
+    "https://careers.wipro.com/",
+    "https://www.wipro.com/#contactUs",
+    "https://www.instagram.com/wiprolimited",
+    "https://www.wipro.com/en-benelux/",
+    "https://www.wipro.com/en-EU/",
+    "https://www.wipro.com/de-EU/",
+    "https://www.wipro.com/en-DE/",
+    "https://www.wipro.com/de-DE/",
+    "https://www.wipro.com/en-nordic/",
+    "https://www.wipro.com/en-Southern-EU/",
+    "https://www.wipro.com/fr-Southern-EU/",
+    "https://www.wipro.com/en-CH/",
+    "https://www.wipro.com/en-UKI/",
+    "https://www.wipro.com/en-BR/",
+    "https://www.wipro.com/pt-BR/",
+    "https://www.wipro.com/en-CA/",
+    "https://www.wipro.com/fr-CA/",
+    "https://www.wipro.com/en-latam/",
+    "https://www.wipro.com/en-MX/",
+    "https://www.wipro.com/es-MX/",
+    "https://www.wipro.com/en-US/",
+    "https://www.wipro.com/en-asean/",
+    "https://www.wipro.com/en-ANZ/",
+    "https://www.wipro.com/en-CN/",
+    "https://www.wipro.com/ja-JP/",
+    "https://www.wipro.com/en-JP/",
+    "https://www.wipro.com/en-KR/",
+    "https://www.wipro.com/en-TW/",
+    "https://www.wipro.com/en-IN/",
+    "https://www.wipro.com/en-ME/",
+    "https://www.wipro.com/en-africa/",
+    "https://www.wipro.com/wipro-intelligence/videos/proof-is-what-clients-repeat/",
+    "https://www.wipro.com/wipro-intelligence/videos/episode-3-talking-proof-with-srini-pallia/",
+    "javascript:void(0)",
+    "https://www.wipro.com/cybersecurity/articles/adaptive-trust-in-the-ai-and-quantum-era/",
+    "https://www.wipro.com/engineering/articles/embodied-ai-robotics-from-hype-to-real-world-intelligence/",
+    "https://www.wipro.com/banking/articles/genai-in-finance-from-reconciliation-to-continuous-control/",
+    "https://www.wipro.com/innovation/articles/programmable-money-powering-the-next-generation-of-intelligent-value-chains/",
+    "https://aijourn.com/the-ai-acts-longer-runway-is-an-opportunity-to-build-governance-that-lasts/",
+    "https://www.wipro.com/events/join-wipro-at-aws-re-invent-2026/",
+    "https://www.wipro.com/analytics/reports/state-of-agentic-ai-2026/",
+    "https://www.wipro.com/analyst-speak/ai-is-ready-but-your-operating-model-and-change-muscle-are-not/",
+    "https://www.wipro.com/newsroom/press-releases/2026/wipro-announces-results-for-the-quarter-ended-september-30-2026/",
+    "https://www.wipro.com/wipro-intelligence/proof-in-a-scoop/",
+    "https://www.wipro.com/privacy-statement/",
+    "https://go.wipro.com/UnsubscribePage.html",
+    "https://www.wipro.com/disclaimer/",
+    "https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/policies-and-guidelines/ethical-guidelines/wipros-anti-slavery-and-anti-human-trafficking-policy-statement.pdf",
+    "https://www.facebook.com/WiproLimited/",
+    "https://www.linkedin.com/company/wipro",
+    "https://www.youtube.com/user/Wiprovideos"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://www.wipro.com/content/dam/wipro/social-icons/wipro_new_logo.svg",
+        "alt": "Wipro Logo",
+        "w": 300,
+        "h": 120
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/wipro/icons/angle-up.svg",
+        "alt": "",
+        "w": 33,
+        "h": 19
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/wipro/icons/angle-up.svg",
+        "alt": "",
+        "w": 33,
+        "h": 19
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/wipro/icons/angle-up.svg",
+        "alt": "",
+        "w": 33,
+        "h": 19
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/wipro/icons/angle-up.svg",
+        "alt": "",
+        "w": 33,
+        "h": 19
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/wipro/icons/angle-up.svg",
+        "alt": "",
+        "w": 33,
+        "h": 19
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/wipro/social-icons/instagram.svg",
+        "alt": "Wipro IG",
+        "w": 24,
+        "h": 24
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/wipro/social-icons/linkedin.svg",
+        "alt": "Linkedin Wipro",
+        "w": 24,
+        "h": 24
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/en/country-flag/flag_none.svg",
+        "alt": "Geographies",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/wipro/icons/angle-up.svg",
+        "alt": "",
+        "w": 33,
+        "h": 19
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/en/en-new-banner-450x525.jpg",
+        "alt": "wipro intelligence",
+        "w": 675,
+        "h": 788
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/en/wipro-intelligence/tal-proof-3-960x721px.jpg",
+        "alt": "",
+        "w": 960,
+        "h": 721
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/images/share-icons/share-icon.png",
+        "alt": "microsites_play_icon",
+        "w": 113,
+        "h": 104
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/images/share-icons/share-icon.png",
+        "alt": "microsites_play_icon",
+        "w": 113,
+        "h": 104
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/en/homepage-testimonial-1.jpg",
+        "alt": "",
+        "w": 960,
+        "h": 810
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/images/share-icons/share-icon.png",
+        "alt": "microsites_play_icon",
+        "w": 113,
+        "h": 104
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/images/share-icons/share-icon.png",
+        "alt": "microsites_play_icon",
+        "w": 113,
+        "h": 104
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/en/service-lines/analytics/images/wip-home-tile-soha-960x810.jpg",
+        "alt": "",
+        "w": 960,
+        "h": 810
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/images/share-icons/share-icon.png",
+        "alt": "microsites_play_icon",
+        "w": 113,
+        "h": 104
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/images/share-icons/share-icon.png",
+        "alt": "microsites_play_icon",
+        "w": 113,
+        "h": 104
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/en/homepage-testimonial-2.jpg",
+        "alt": "",
+        "w": 960,
+        "h": 810
+      },
+      {
+        "src": "https://s7ap1.scene7.com/is/image/wiprolimited/homepage-resource-949X800-1",
+        "alt": "Adaptive Trust in the AI and Quantum Era",
+        "w": 949,
+        "h": 800
+      },
+      {
+        "src": "https://s7ap1.scene7.com/is/image/wiprolimited/homepage-resource-949X800-2",
+        "alt": "Embodied AI Robotics: From Hype to Real World Intelligence",
+        "w": 949,
+        "h": 800
+      },
+      {
+        "src": "https://s7ap1.scene7.com/is/image/wiprolimited/homepage-resource-949X800-3",
+        "alt": "GenAI in Finance: From Reconciliation to Continuous Control",
+        "w": 949,
+        "h": 800
+      },
+      {
+        "src": "https://s7ap1.scene7.com/is/image/wiprolimited/homepage-resource-949X800-4",
+        "alt": "Programmable Money – Powering the Next Generation of Intelligent Value Chains",
+        "w": 949,
+        "h": 800
+      },
+      {
+        "src": "https://s7ap1.scene7.com/is/image/wiprolimited/homepage-resource-949X800-5",
+        "alt": "The AI Act’s Longer Runway is an Opportunity to Build Governance that Lasts",
+        "w": 949,
+        "h": 800
+      },
+      {
+        "src": "https://s7ap1.scene7.com/is/image/wiprolimited/homepage-resource-949X800-6",
+        "alt": "Join Wipro at AWS re: Invent 2026.",
+        "w": 949,
+        "h": 800
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/images/share-icons/share-icon.png",
+        "alt": "microsites_play_icon",
+        "w": 113,
+        "h": 104
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/images/share-icons/share-icon.png",
+        "alt": "microsites_play_icon",
+        "w": 113,
+        "h": 104
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/en/hp-quicktile-q2fy27-bc.jpg",
+        "alt": "",
+        "w": 1389,
+        "h": 1172
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/images/share-icons/share-icon.png",
+        "alt": "microsites_play_icon",
+        "w": 113,
+        "h": 104
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/images/share-icons/share-icon.png",
+        "alt": "microsites_play_icon",
+        "w": 113,
+        "h": 104
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/en/wipro-intelligence/proof-in-a-scoop-homepage-new.jpg",
+        "alt": "",
+        "w": 1200,
+        "h": 1013
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/images/share-icons/share-icon.png",
+        "alt": "microsites_play_icon",
+        "w": 113,
+        "h": 104
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/images/share-icons/share-icon.png",
+        "alt": "microsites_play_icon",
+        "w": 113,
+        "h": 104
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/en/Sustainabilityquicktile640x540.jpg",
+        "alt": "",
+        "w": 960,
+        "h": 810
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/en/icon-facebook.png",
+        "alt": "Social media link",
+        "w": 48,
+        "h": 48
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/en/icon-Instagram.png",
+        "alt": "Social media link",
+        "w": 48,
+        "h": 48
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/en/icon-linkedin.png",
+        "alt": "Social media link",
+        "w": 48,
+        "h": 48
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/en/icon-youtube.png",
+        "alt": "Social media link",
+        "w": 48,
+        "h": 48
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/images/share-icons/share-icon.png",
+        "alt": "Share Icon",
+        "w": 113,
+        "h": 104
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/images/search/popup-close-white.png",
+        "alt": "popup-close-white.png",
+        "w": 23,
+        "h": 23
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/images/pop-up/popup-close.png",
+        "alt": "popup-close.png",
+        "w": 23,
+        "h": 23
+      },
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/images/search/loading.gif",
+        "alt": "loading.gif",
+        "w": 350,
+        "h": 350
+      }
+    ],
+    "allImgCount": 51,
+    "cssBackgrounds": [
+      "https://www.wipro.com/content/dam/nexus/en/state-of-agentic-ai-2026-home-page-960X810.jpg",
+      "https://www.wipro.com/content/dam/nexus/en/homepage-hfs.jpg"
+    ],
+    "modals": [
+      "Skip to Content Skip to Navigation Skip to Footer",
+      "Contact Wipro Please fill the required details to access the content _satellite.pageBottom();",
+      "Contact Wipro Please fill the required details to access the content"
+    ],
+    "videos": [
+      {
+        "src": "https://www.wipro.com/content/dam/nexus/en/five-Strengths-homepage-1920x750.mp4",
+        "poster": null,
+        "autoplay": true,
+        "loop": false,
+        "muted": true
+      },
+      {
+        "src": "https://www.wipro.com/undefined#t=0.1",
+        "poster": "https://www.wipro.com/content/dam/nexus/en/homepage-hfs.jpg",
+        "autoplay": false,
+        "loop": true,
+        "muted": true
+      }
+    ],
+    "iframes": []
+  },
+  "customProps": {
+    "--headingBgColor": "#206afe",
+    "--headingColor": "#fff",
+    "--scrollerColor": "#aaa",
+    "--bs-blue": "#0d6efd",
+    "--bs-indigo": "#6610f2",
+    "--bs-purple": "#6f42c1",
+    "--bs-pink": "#d63384",
+    "--bs-red": "#dc3545",
+    "--bs-orange": "#fd7e14",
+    "--bs-yellow": "#ffc107",
+    "--bs-green": "#198754",
+    "--bs-teal": "#20c997",
+    "--bs-cyan": "#0dcaf0",
+    "--bs-black": "#000",
+    "--bs-white": "#fff",
+    "--bs-gray": "#6c757d",
+    "--bs-gray-dark": "#343a40",
+    "--bs-gray-100": "#f8f9fa",
+    "--bs-gray-200": "#e9ecef",
+    "--bs-gray-300": "#dee2e6",
+    "--bs-gray-400": "#ced4da",
+    "--bs-gray-500": "#adb5bd",
+    "--bs-gray-600": "#6c757d",
+    "--bs-gray-700": "#495057",
+    "--bs-gray-800": "#343a40",
+    "--bs-gray-900": "#212529",
+    "--bs-primary": "#0d6efd",
+    "--bs-secondary": "#6c757d",
+    "--bs-success": "#198754",
+    "--bs-info": "#0dcaf0",
+    "--bs-warning": "#ffc107",
+    "--bs-danger": "#dc3545",
+    "--bs-light": "#f8f9fa",
+    "--bs-dark": "#212529",
+    "--bs-primary-rgb": "13,110,253",
+    "--bs-secondary-rgb": "108,117,125",
+    "--bs-success-rgb": "25,135,84",
+    "--bs-info-rgb": "13,202,240",
+    "--bs-warning-rgb": "255,193,7",
+    "--bs-danger-rgb": "220,53,69",
+    "--bs-light-rgb": "248,249,250",
+    "--bs-dark-rgb": "33,37,41",
+    "--bs-primary-text-emphasis": "#052c65",
+    "--bs-secondary-text-emphasis": "#2b2f32",
+    "--bs-success-text-emphasis": "#0a3622",
+    "--bs-info-text-emphasis": "#055160",
+    "--bs-warning-text-emphasis": "#664d03",
+    "--bs-danger-text-emphasis": "#58151c",
+    "--bs-light-text-emphasis": "#495057",
+    "--bs-dark-text-emphasis": "#495057",
+    "--bs-primary-bg-subtle": "#cfe2ff",
+    "--bs-secondary-bg-subtle": "#e2e3e5",
+    "--bs-success-bg-subtle": "#d1e7dd",
+    "--bs-info-bg-subtle": "#cff4fc",
+    "--bs-warning-bg-subtle": "#fff3cd",
+    "--bs-danger-bg-subtle": "#f8d7da",
+    "--bs-light-bg-subtle": "#fcfcfd",
+    "--bs-dark-bg-subtle": "#ced4da",
+    "--bs-primary-border-subtle": "#9ec5fe",
+    "--bs-secondary-border-subtle": "#c4c8cb",
+    "--bs-success-border-subtle": "#a3cfbb",
+    "--bs-info-border-subtle": "#9eeaf9",
+    "--bs-warning-border-subtle": "#ffe69c",
+    "--bs-danger-border-subtle": "#f1aeb5",
+    "--bs-light-border-subtle": "#e9ecef",
+    "--bs-dark-border-subtle": "#adb5bd",
+    "--bs-white-rgb": "255,255,255",
+    "--bs-black-rgb": "0,0,0",
+    "--bs-font-sans-serif": "system-ui,-apple-system,\"Segoe UI\",Roboto,\"Helvetica Neue\",\"Noto Sans\",\"Liberation Sans\",Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"",
+    "--bs-font-monospace": "SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Courier New\",monospace",
+    "--bs-gradient": "linear-gradient(180deg,rgba(255,255,255,0.15),rgba(255,255,255,0))",
+    "--bs-body-font-family": "system-ui,-apple-system,\"Segoe UI\",Roboto,\"Helvetica Neue\",\"Noto Sans\",\"Liberation Sans\",Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"",
+    "--bs-body-font-size": "1rem",
+    "--bs-body-font-weight": "400",
+    "--bs-body-line-height": "1.5",
+    "--bs-body-color": "#212529",
+    "--bs-body-color-rgb": "33,37,41",
+    "--bs-body-bg": "#fff",
+    "--bs-body-bg-rgb": "255,255,255",
+    "--bs-emphasis-color": "#000",
+    "--bs-emphasis-color-rgb": "0,0,0",
+    "--bs-secondary-color": "rgba(33,37,41,0.75)",
+    "--bs-secondary-color-rgb": "33,37,41",
+    "--bs-secondary-bg": "#e9ecef",
+    "--bs-secondary-bg-rgb": "233,236,239",
+    "--bs-tertiary-color": "rgba(33,37,41,0.5)",
+    "--bs-tertiary-color-rgb": "33,37,41",
+    "--bs-tertiary-bg": "#f8f9fa",
+    "--bs-tertiary-bg-rgb": "248,249,250",
+    "--bs-heading-color": "inherit",
+    "--bs-link-color": "#0d6efd",
+    "--bs-link-color-rgb": "13,110,253",
+    "--bs-link-decoration": "underline",
+    "--bs-link-hover-color": "#0a58ca",
+    "--bs-link-hover-color-rgb": "10,88,202",
+    "--bs-code-color": "#d63384",
+    "--bs-highlight-color": "#212529",
+    "--bs-highlight-bg": "#fff3cd",
+    "--bs-border-width": "1px",
+    "--bs-border-style": "solid",
+    "--bs-border-color": "#dee2e6",
+    "--bs-border-color-translucent": "rgba(0,0,0,0.175)",
+    "--bs-border-radius": ".375rem",
+    "--bs-border-radius-sm": ".25rem",
+    "--bs-border-radius-lg": ".5rem",
+    "--bs-border-radius-xl": "1rem",
+    "--bs-border-radius-xxl": "2rem",
+    "--bs-border-radius-2xl": "2rem",
+    "--bs-border-radius-pill": "50rem",
+    "--bs-box-shadow": "0 .5rem 1rem rgba(0,0,0,0.15)",
+    "--bs-box-shadow-sm": "0 .125rem .25rem rgba(0,0,0,0.075)",
+    "--bs-box-shadow-lg": "0 1rem 3rem rgba(0,0,0,0.175)",
+    "--bs-box-shadow-inset": "inset 0 1px 2px rgba(0,0,0,0.075)",
+    "--bs-focus-ring-width": ".25rem",
+    "--bs-focus-ring-opacity": ".25",
+    "--bs-focus-ring-color": "rgba(13,110,253,0.25)",
+    "--bs-form-valid-color": "#198754",
+    "--bs-form-valid-border-color": "#198754",
+    "--bs-form-invalid-color": "#dc3545",
+    "--bs-form-invalid-border-color": "#dc3545",
+    "--bs-breakpoint-xs": "0",
+    "--bs-breakpoint-sm": "576px",
+    "--bs-breakpoint-md": "768px",
+    "--bs-breakpoint-lg": "992px",
+    "--bs-breakpoint-xl": "1200px",
+    "--bs-breakpoint-xxl": "1400px",
+    "--pnbl": "'proxima_novablack'",
+    "--pneb": "'proxima_novaextrabold'",
+    "--pnb": "'proxima_novabold'",
+    "--pnr": "'proxima_novaregular'",
+    "--pnsb": "'proxima_novasemibold'",
+    "--pnt": "'proxima_novathin'",
+    "--pnl": "'proxima_novalight'",
+    "--pnm": "'proxima_novamedium'",
+    "--pni": "'proxima_novaitalic'",
+    "--bgLayerColor": "#000",
+    "--bglayerOpacity": "1",
+    "--geo-banner-height": "60px",
+    "--vh": "9px",
+    "--bgcolor": "#2b0060",
+    "--textcolor": "#fff",
+    "--buttonBg": "#fff",
+    "--buttonText": "#2b0060",
+    "--transformtitleprperty": "100%",
+    "--white": "#fff",
+    "--black": "#000",
+    "--greyf2f2f2": "#f2f2f2",
+    "--greyccc": "#ccc",
+    "--grey999": "#999",
+    "--grey777": "#777",
+    "--grey555": "#555",
+    "--grey333": "#333",
+    "--navyblue": "#0e3570",
+    "--skyblue": "#00a2e0",
+    "--cyan": "#0089cf",
+    "--blue": "#034ea2",
+    "--lightblue": "#728cf9",
+    "--green": "#a5cf4c",
+    "--applegreen": "#6dc24b",
+    "--parrotgreen": "#4aa471",
+    "--teal": "#00b49d",
+    "--orange": "#e08747",
+    "--darkorange": "#d26356",
+    "--yellow": "#fcb715",
+    "--sunnyyellow": "#ffda29",
+    "--darkpink": "#b12972",
+    "--lightviolet": "#a578e5",
+    "--violet": "#6f2c91",
+    "--dullviolet": "#7a6da2",
+    "--rubyred": "#ef3341",
+    "--textpaddingTop": "100px",
+    "--textpaddingBottom": "100px",
+    "--textfontHeading": "4.375rem",
+    "--textfontDesc": "2rem",
+    "--texttextAlign": "left",
+    "--form-width": "550px",
+    "--field-border-radius": "4px",
+    "--row-gap": "5px",
+    "--field-border-color": "#a1b2c4",
+    "--button-bg-color": "#2a163e",
+    "--text-color": "#656d74",
+    "--font-family": "Roboto,sans-serif",
+    "--field-height": "40px",
+    "--button-width": "200px",
+    "--button-height": "60px"
+  },
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 10,
+    "mainTextLen": 40618,
+    "realImageCount": 44,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 5435
+    }
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "cdn-apac.onetrust.com",
+        "path": "/consent/{uuid}/{uuid}.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-javascript",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn-apac.onetrust.com/consent/ecf13b30-0a99-4efe-a14c-5f405e5c43d6/ecf13b30-0a99-4efe-a14c-5f405e5c43d6.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "geolocation.onetrust.com",
+        "path": "/cookieconsentpub/v1/geo/location",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn-apac.onetrust.com",
+        "path": "/scripttemplates/202510.2.0/sri-hashes.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 618,
+        "hits": 1,
+        "example": "https://cdn-apac.onetrust.com/scripttemplates/202510.2.0/sri-hashes.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn-apac.onetrust.com",
+        "path": "/consent/{uuid}/{uuid}/en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/x-javascript",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn-apac.onetrust.com/consent/ecf13b30-0a99-4efe-a14c-5f405e5c43d6/019a97ea-1c9a-7b97-ac3e-38a1d2f1cf3e/en.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn-apac.onetrust.com",
+        "path": "/scripttemplates/202510.2.0/assets/otFlat.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 3145,
+        "hits": 1,
+        "example": "https://cdn-apac.onetrust.com/scripttemplates/202510.2.0/assets/otFlat.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn-apac.onetrust.com",
+        "path": "/scripttemplates/202510.2.0/assets/v2/otPcTab.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 13885,
+        "hits": 1,
+        "example": "https://cdn-apac.onetrust.com/scripttemplates/202510.2.0/assets/v2/otPcTab.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn-apac.onetrust.com",
+        "path": "/scripttemplates/202510.2.0/assets/otCommonStyles.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn-apac.onetrust.com/scripttemplates/202510.2.0/assets/otCommonStyles.css",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn-apac.onetrust.com",
+        "path": "/logos/static/ot_guard_logo.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn-apac.onetrust.com/logos/static/ot_guard_logo.svg",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "www.wipro.com",
+        "path": "/",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": 28558,
+        "hits": 1,
+        "example": "https://www.wipro.com/",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "app-ab39.marketo.com",
+        "path": "/cdn-cgi/rum",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://app-ab39.marketo.com/cdn-cgi/rum",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "cdn-apac.onetrust.com",
+        "count": 3
+      },
+      {
+        "host": "app-ab39.marketo.com",
+        "count": 2
+      },
+      {
+        "host": "ajax.googleapis.com",
+        "count": 1
+      },
+      {
+        "host": "static.cloudflareinsights.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [
+      "dataLayer"
+    ],
+    "frameworkHints": [
+      "marketo-forms",
+      "aem-sites"
+    ],
+    "forms": [
+      {
+        "action": "https://www.wipro.com/",
+        "hasAction": false,
+        "method": "get",
+        "sameOrigin": true,
+        "fieldCount": 9,
+        "fieldNames": [
+          "FirstName",
+          "LastName",
+          "Email",
+          "Title",
+          "Company",
+          "Country",
+          "tempNotes",
+          "GDPR_OPT_IN__c",
+          "Email_OPT_IN__c"
+        ],
+        "search": false
+      }
+    ],
+    "ariaLiveRegions": 4,
+    "triggers": [
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      },
+      {
+        "marker": "popup-video-share-link",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "popup-video-share-link",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "popup-video-share-link",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "popup-video-share-link",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "popup-video-share-link",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "popup-video-share-link",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "popup-video-share-link",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "popup-video-share-link",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      },
+      {
+        "marker": "social-image-popup",
+        "href": "javascript:void(0)"
+      }
+    ],
+    "mediaIds": [
+      "videoidsecond"
+    ],
+    "summary": {
+      "sameSiteEndpoints": 1,
+      "thirdPartyEndpoints": 9,
+      "thirdPartyScriptHosts": 4,
+      "inlineDataBlobs": 0,
+      "forms": 1,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/index.png",
+  "renderedHtml": "pages/index.html"
+}

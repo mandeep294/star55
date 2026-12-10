@@ -31,3 +31,109 @@
     order: unset;
   }
 }
+
+/* talking — the "Talking Proof" band (stardust/prototypes/index.css § talking proof) */
+.columns.talking {
+  background: #000;
+}
+
+.columns.talking > div {
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-end;
+  gap: 0;
+  margin: 0 32px;
+  padding: 40px 0;
+  background: #000;
+}
+
+.columns.talking > div > div {
+  flex: none;
+  order: unset;
+}
+
+.columns.talking .columns-text-col {
+  padding-left: 3px;
+}
+
+.columns.talking .columns-lead {
+  margin-right: 50px;
+  color: #fff;
+  font-family: var(--pnsb);
+  font-size: 40.5px;
+  line-height: 48.6px;
+}
+
+.columns.talking .columns-body {
+  width: auto;
+  margin-top: 20px;
+  color: #fff;
+  font-family: var(--pnr);
+  font-size: 20.25px;
+  line-height: 26.325px;
+}
+
+.columns.talking .columns-lead p,
+.columns.talking .columns-body p {
+  font: inherit;
+  color: inherit;
+}
+
+.columns.talking .columns-actions {
+  margin-top: 30px;
+}
+
+.columns.talking .columns-actions a:any-link {
+  padding: 15px 25px;
+  font-size: 18px;
+  line-height: 27px;
+}
+
+.columns.talking > div > .columns-img-col {
+  margin-top: 40px;
+}
+
+.columns.talking .columns-img-col img {
+  width: 100%;
+  height: auto;
+}
+
+@media (width >= 769px) {
+  .columns.talking > div {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .columns.talking > div > div {
+    flex: 0 0 50%;
+  }
+
+  .columns.talking .columns-text-col {
+    padding-left: 2%;
+  }
+
+  .columns.talking .columns-lead {
+    font-size: 36px;
+    line-height: 43.2px;
+  }
+
+  .columns.talking .columns-body {
+    width: 65.66%;
+    margin-top: 40px;
+    font-size: 25.2px;
+    line-height: 32.76px;
+  }
+
+  .columns.talking .columns-actions {
+    margin-top: 40px;
+  }
+
+  .columns.talking .columns-actions a:any-link {
+    font-size: 22.5px;
+    line-height: 33.75px;
+  }
+
+  .columns.talking > div > .columns-img-col {
+    margin-top: 0;
+  }
+}

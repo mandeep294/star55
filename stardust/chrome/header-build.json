@@ -1,0 +1,2851 @@
+{
+ "tool": "chrome-explore",
+ "url": "http://localhost:8791/index-proposed.html",
+ "at": "2026-12-10T10:56:27.439Z",
+ "shots": "stardust/.work/chrome/header-build",
+ "widths": {
+  "360": {
+   "root": "#accessNavigation",
+   "controls": [
+    {
+     "name": "Wipro Logo",
+     "key": "wipro logo",
+     "role": "link",
+     "kind": "link",
+     "sel": "#accessNavigation>a",
+     "href": "http://localhost:8791/en/",
+     "expanded": null,
+     "rect": [
+      18,
+      0,
+      164,
+      80
+     ],
+     "actions": {}
+    },
+    {
+     "name": "",
+     "key": "",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#accessNavigation>button:nth-of-type(2)",
+     "expanded": "false",
+     "rect": [
+      313,
+      30,
+      30,
+      30
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "What We Think",
+          "href": "http://localhost:8791/what-we-think/"
+         },
+         {
+          "text": "Careers",
+          "href": "https://careers.wipro.com/"
+         },
+         {
+          "text": "Contact Us",
+          "href": "http://localhost:8791/index-proposed.html#contactUs"
+         }
+        ],
+        "headings": [],
+        "images": 2,
+        "inputs": [],
+        "buttons": [
+         "What We Do",
+         "About Wipro"
+        ],
+        "options": 0,
+        "rect": [
+         139,
+         80,
+         221,
+         250
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "360-001-toggle-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "What We Think",
+          "href": "http://localhost:8791/what-we-think/"
+         },
+         {
+          "text": "Careers",
+          "href": "https://careers.wipro.com/"
+         },
+         {
+          "text": "Contact Us",
+          "href": "http://localhost:8791/index-proposed.html#contactUs"
+         }
+        ],
+        "headings": [],
+        "images": 2,
+        "inputs": [],
+        "buttons": [
+         "What We Do",
+         "About Wipro"
+        ],
+        "options": 0,
+        "rect": [
+         139,
+         80,
+         221,
+         250
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "360-002-toggle-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "What We Do",
+       "key": "what we do",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#accessNavigation>nav>ul>li:nth-of-type(1)>button",
+       "expanded": "false",
+       "rect": [
+        157,
+        90,
+        185,
+        30
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Applications",
+            "href": "http://localhost:8791/applications/"
+           },
+           {
+            "text": "Wipro Intelligence",
+            "href": "http://localhost:8791/wipro-intelligence/"
+           },
+           {
+            "text": "Business Process Services",
+            "href": "http://localhost:8791/business-process/"
+           },
+           {
+            "text": "Cloud",
+            "href": "http://localhost:8791/cloud/"
+           },
+           {
+            "text": "Consulting",
+            "href": "http://localhost:8791/consulting/"
+           },
+           {
+            "text": "Cybersecurity",
+            "href": "http://localhost:8791/cybersecurity/"
+           },
+           {
+            "text": "Data & Analytics",
+            "href": "http://localhost:8791/analytics/"
+           },
+           {
+            "text": "Digital Experiences",
+            "href": "http://localhost:8791/digital/"
+           },
+           {
+            "text": "Engineering",
+            "href": "http://localhost:8791/engineering/"
+           },
+           {
+            "text": "Global Capability Centers",
+            "href": "http://localhost:8791/global-capability-centre/wipro-gcc/"
+           },
+           {
+            "text": "Sustainability",
+            "href": "http://localhost:8791/sustainability/"
+           },
+           {
+            "text": "Healthcare",
+            "href": "http://localhost:8791/healthcare/"
+           },
+           {
+            "text": "Hi-Tech",
+            "href": "http://localhost:8791/hi-tech/"
+           },
+           {
+            "text": "Life Sciences & Pharma",
+            "href": "http://localhost:8791/pharmaceutical-and-life-sciences/"
+           },
+           {
+            "text": "Medical Devices",
+            "href": "http://localhost:8791/medical-devices/"
+           },
+           {
+            "text": "Platforms, Software Products and Gaming",
+            "href": "http://localhost:8791/platforms-and-software-products/"
+           }
+          ],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [
+           "Back",
+           "Banking & Financial Services",
+           "Comms, Media & Information Services",
+           "Consumer",
+           "Energy, Manufacturing and Resources",
+           "Technology Products and Services"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           360,
+           844
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "img.site-header__chevron"
+          }
+         ],
+         "shot": "360-003-What-We-Do-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Applications",
+            "href": "http://localhost:8791/applications/"
+           },
+           {
+            "text": "Wipro Intelligence",
+            "href": "http://localhost:8791/wipro-intelligence/"
+           },
+           {
+            "text": "Business Process Services",
+            "href": "http://localhost:8791/business-process/"
+           },
+           {
+            "text": "Cloud",
+            "href": "http://localhost:8791/cloud/"
+           },
+           {
+            "text": "Consulting",
+            "href": "http://localhost:8791/consulting/"
+           },
+           {
+            "text": "Cybersecurity",
+            "href": "http://localhost:8791/cybersecurity/"
+           },
+           {
+            "text": "Data & Analytics",
+            "href": "http://localhost:8791/analytics/"
+           },
+           {
+            "text": "Digital Experiences",
+            "href": "http://localhost:8791/digital/"
+           },
+           {
+            "text": "Engineering",
+            "href": "http://localhost:8791/engineering/"
+           },
+           {
+            "text": "Global Capability Centers",
+            "href": "http://localhost:8791/global-capability-centre/wipro-gcc/"
+           },
+           {
+            "text": "Sustainability",
+            "href": "http://localhost:8791/sustainability/"
+           },
+           {
+            "text": "Healthcare",
+            "href": "http://localhost:8791/healthcare/"
+           },
+           {
+            "text": "Hi-Tech",
+            "href": "http://localhost:8791/hi-tech/"
+           },
+           {
+            "text": "Life Sciences & Pharma",
+            "href": "http://localhost:8791/pharmaceutical-and-life-sciences/"
+           },
+           {
+            "text": "Medical Devices",
+            "href": "http://localhost:8791/medical-devices/"
+           },
+           {
+            "text": "Platforms, Software Products and Gaming",
+            "href": "http://localhost:8791/platforms-and-software-products/"
+           }
+          ],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [
+           "Back",
+           "Banking & Financial Services",
+           "Comms, Media & Information Services",
+           "Consumer",
+           "Energy, Manufacturing and Resources",
+           "Technology Products and Services"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           360,
+           844
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "img.site-header__chevron"
+          }
+         ],
+         "shot": "360-004-What-We-Do-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": true
+       },
+       "children": [
+        {
+         "name": "Back",
+         "key": "back",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#accessNavigation>button:nth-of-type(1)",
+         "expanded": null,
+         "rect": [
+          230,
+          20,
+          73,
+          29
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 23
+          },
+          "key": {
+           "opened": false,
+           "hides": 23
+          }
+         }
+        },
+        {
+         "name": "Banking & Financial Services",
+         "key": "banking financial services",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mega-0>div>div:nth-of-type(2)>ul>li:nth-of-type(1)>button",
+         "expanded": "false",
+         "rect": [
+          167,
+          714,
+          175,
+          51
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 21
+          },
+          "key": {
+           "opened": false,
+           "hides": 21
+          }
+         }
+        },
+        {
+         "name": "Comms, Media & Information Services",
+         "key": "comms media information services",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mega-0>div>div:nth-of-type(2)>ul>li:nth-of-type(2)>button",
+         "expanded": "false",
+         "rect": [
+          167,
+          772,
+          175,
+          51
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 21
+          },
+          "key": {
+           "opened": false,
+           "hides": 21
+          }
+         }
+        },
+        {
+         "name": "Consumer",
+         "key": "consumer",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mega-0>div>div:nth-of-type(2)>ul>li:nth-of-type(3)>button",
+         "expanded": "false",
+         "rect": [
+          167,
+          831,
+          175,
+          26
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 21
+          },
+          "key": {
+           "opened": false,
+           "hides": 21
+          }
+         }
+        },
+        {
+         "name": "Energy, Manufacturing and Resources",
+         "key": "energy manufacturing and resources",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mega-0>div>div:nth-of-type(2)>ul>li:nth-of-type(4)>button",
+         "expanded": "false",
+         "rect": [
+          167,
+          864,
+          175,
+          77
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 21
+          },
+          "key": {
+           "opened": false,
+           "hides": 21
+          }
+         }
+        },
+        {
+         "name": "Technology Products and Services",
+         "key": "technology products and services",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#mega-0>div>div:nth-of-type(2)>ul>li:nth-of-type(5)>button",
+         "expanded": "false",
+         "rect": [
+          167,
+          948,
+          175,
+          51
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 21
+          },
+          "key": {
+           "opened": false,
+           "hides": 21
+          }
+         }
+        }
+       ]
+      },
+      {
+       "name": "About Wipro",
+       "key": "about wipro",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#accessNavigation>nav>ul>li:nth-of-type(3)>button",
+       "expanded": "false",
+       "rect": [
+        157,
+        180,
+        185,
+        30
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "About Us",
+            "href": "http://localhost:8791/about-us/"
+           },
+           {
+            "text": "Analyst Speak",
+            "href": "http://localhost:8791/analyst-speak/"
+           },
+           {
+            "text": "Awards and Recognitions",
+            "href": "http://localhost:8791/about-us/awards-and-recognitions/"
+           },
+           {
+            "text": "Case Studies",
+            "href": "http://localhost:8791/case-studies/"
+           },
+           {
+            "text": "Corporate Sustainability",
+            "href": "http://localhost:8791/corporate-sustainability/"
+           },
+           {
+            "text": "Events",
+            "href": "http://localhost:8791/events/"
+           },
+           {
+            "text": "Inclusion and Belonging",
+            "href": "http://localhost:8791/about-us/inclusion-and-belonging/"
+           },
+           {
+            "text": "Investors",
+            "href": "http://localhost:8791/investors/"
+           },
+           {
+            "text": "Leadership",
+            "href": "http://localhost:8791/leadership/"
+           },
+           {
+            "text": "Locations",
+            "href": "http://localhost:8791/locations/"
+           },
+           {
+            "text": "News",
+            "href": "http://localhost:8791/newsroom/"
+           },
+           {
+            "text": "Partner Ecosystem",
+            "href": "http://localhost:8791/partner-ecosystem/"
+           },
+           {
+            "text": "Privacy at Wipro",
+            "href": "http://localhost:8791/about-us/privacy-at-wipro/"
+           },
+           {
+            "text": "Supplier Diversity",
+            "href": "http://localhost:8791/about-us/supplier-diversity/"
+           },
+           {
+            "text": "Wipro Innovation Network",
+            "href": "http://localhost:8791/innovation/"
+           },
+           {
+            "text": "Wipro Ventures",
+            "href": "http://localhost:8791/ventures/"
+           },
+           {
+            "text": "Wipro Wellbeing",
+            "href": "http://localhost:8791/about-us/wipro-well-being/"
+           }
+          ],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [
+           "Back"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           360,
+           844
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "img.site-header__chevron"
+          }
+         ],
+         "shot": "360-005-About-Wipro-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "About Us",
+            "href": "http://localhost:8791/about-us/"
+           },
+           {
+            "text": "Analyst Speak",
+            "href": "http://localhost:8791/analyst-speak/"
+           },
+           {
+            "text": "Awards and Recognitions",
+            "href": "http://localhost:8791/about-us/awards-and-recognitions/"
+           },
+           {
+            "text": "Case Studies",
+            "href": "http://localhost:8791/case-studies/"
+           },
+           {
+            "text": "Corporate Sustainability",
+            "href": "http://localhost:8791/corporate-sustainability/"
+           },
+           {
+            "text": "Events",
+            "href": "http://localhost:8791/events/"
+           },
+           {
+            "text": "Inclusion and Belonging",
+            "href": "http://localhost:8791/about-us/inclusion-and-belonging/"
+           },
+           {
+            "text": "Investors",
+            "href": "http://localhost:8791/investors/"
+           },
+           {
+            "text": "Leadership",
+            "href": "http://localhost:8791/leadership/"
+           },
+           {
+            "text": "Locations",
+            "href": "http://localhost:8791/locations/"
+           },
+           {
+            "text": "News",
+            "href": "http://localhost:8791/newsroom/"
+           },
+           {
+            "text": "Partner Ecosystem",
+            "href": "http://localhost:8791/partner-ecosystem/"
+           },
+           {
+            "text": "Privacy at Wipro",
+            "href": "http://localhost:8791/about-us/privacy-at-wipro/"
+           },
+           {
+            "text": "Supplier Diversity",
+            "href": "http://localhost:8791/about-us/supplier-diversity/"
+           },
+           {
+            "text": "Wipro Innovation Network",
+            "href": "http://localhost:8791/innovation/"
+           },
+           {
+            "text": "Wipro Ventures",
+            "href": "http://localhost:8791/ventures/"
+           },
+           {
+            "text": "Wipro Wellbeing",
+            "href": "http://localhost:8791/about-us/wipro-well-being/"
+           }
+          ],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [
+           "Back"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           360,
+           844
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "img.site-header__chevron"
+          }
+         ],
+         "shot": "360-006-About-Wipro-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "toggle": true
+       },
+       "children": [
+        {
+         "name": "Back",
+         "key": "back",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#accessNavigation>button:nth-of-type(1)",
+         "expanded": null,
+         "rect": [
+          230,
+          20,
+          73,
+          29
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 19
+          },
+          "key": {
+           "opened": false,
+           "hides": 19
+          }
+         }
+        }
+       ]
+      },
+      {
+       "name": "Contact Us",
+       "key": "contact us",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#accessNavigation>nav>ul>li:nth-of-type(5)>a",
+       "expanded": null,
+       "rect": [
+        157,
+        270,
+        185,
+        30
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 80,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 80,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 80,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 80,
+     "position": "fixed",
+     "inView": true
+    }
+   ],
+   "states": 6,
+   "truncated": null,
+   "loads": 21,
+   "requests": 693,
+   "maxRequests": 0,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "#accessNavigation",
+   "controls": [
+    {
+     "name": "Wipro Logo",
+     "key": "wipro logo",
+     "role": "link",
+     "kind": "link",
+     "sel": "#accessNavigation>a",
+     "href": "http://localhost:8791/en/",
+     "expanded": null,
+     "rect": [
+      100,
+      23,
+      160,
+      64
+     ],
+     "actions": {}
+    },
+    {
+     "name": "What We Do",
+     "key": "what we do",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#accessNavigation>nav>ul>li:nth-of-type(1)>button",
+     "expanded": "false",
+     "rect": [
+      399,
+      40,
+      130,
+      30
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Applications",
+          "href": "http://localhost:8791/applications/"
+         },
+         {
+          "text": "Wipro Intelligence",
+          "href": "http://localhost:8791/wipro-intelligence/"
+         },
+         {
+          "text": "Business Process Services",
+          "href": "http://localhost:8791/business-process/"
+         },
+         {
+          "text": "Cloud",
+          "href": "http://localhost:8791/cloud/"
+         },
+         {
+          "text": "Consulting",
+          "href": "http://localhost:8791/consulting/"
+         },
+         {
+          "text": "Cybersecurity",
+          "href": "http://localhost:8791/cybersecurity/"
+         },
+         {
+          "text": "Data & Analytics",
+          "href": "http://localhost:8791/analytics/"
+         },
+         {
+          "text": "Digital Experiences",
+          "href": "http://localhost:8791/digital/"
+         },
+         {
+          "text": "Engineering",
+          "href": "http://localhost:8791/engineering/"
+         },
+         {
+          "text": "Global Capability Centers",
+          "href": "http://localhost:8791/global-capability-centre/wipro-gcc/"
+         },
+         {
+          "text": "Sustainability",
+          "href": "http://localhost:8791/sustainability/"
+         },
+         {
+          "text": "Healthcare",
+          "href": "http://localhost:8791/healthcare/"
+         },
+         {
+          "text": "Hi-Tech",
+          "href": "http://localhost:8791/hi-tech/"
+         },
+         {
+          "text": "Life Sciences & Pharma",
+          "href": "http://localhost:8791/pharmaceutical-and-life-sciences/"
+         },
+         {
+          "text": "Medical Devices",
+          "href": "http://localhost:8791/medical-devices/"
+         },
+         {
+          "text": "Platforms, Software Products and Gaming",
+          "href": "http://localhost:8791/platforms-and-software-products/"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Banking & Financial Services",
+         "Comms, Media & Information Services",
+         "Consumer",
+         "Energy, Manufacturing and Resources",
+         "Technology Products and Services"
+        ],
+        "options": 0,
+        "rect": [
+         208,
+         100,
+         1024,
+         655
+        ]
+       },
+       "expanded": "false",
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "img.site-header__chevron"
+        }
+       ],
+       "shot": "1440-001-What-We-Do-hover.png"
+      },
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Applications",
+          "href": "http://localhost:8791/applications/"
+         },
+         {
+          "text": "Wipro Intelligence",
+          "href": "http://localhost:8791/wipro-intelligence/"
+         },
+         {
+          "text": "Business Process Services",
+          "href": "http://localhost:8791/business-process/"
+         },
+         {
+          "text": "Cloud",
+          "href": "http://localhost:8791/cloud/"
+         },
+         {
+          "text": "Consulting",
+          "href": "http://localhost:8791/consulting/"
+         },
+         {
+          "text": "Cybersecurity",
+          "href": "http://localhost:8791/cybersecurity/"
+         },
+         {
+          "text": "Data & Analytics",
+          "href": "http://localhost:8791/analytics/"
+         },
+         {
+          "text": "Digital Experiences",
+          "href": "http://localhost:8791/digital/"
+         },
+         {
+          "text": "Engineering",
+          "href": "http://localhost:8791/engineering/"
+         },
+         {
+          "text": "Global Capability Centers",
+          "href": "http://localhost:8791/global-capability-centre/wipro-gcc/"
+         },
+         {
+          "text": "Sustainability",
+          "href": "http://localhost:8791/sustainability/"
+         },
+         {
+          "text": "Healthcare",
+          "href": "http://localhost:8791/healthcare/"
+         },
+         {
+          "text": "Hi-Tech",
+          "href": "http://localhost:8791/hi-tech/"
+         },
+         {
+          "text": "Life Sciences & Pharma",
+          "href": "http://localhost:8791/pharmaceutical-and-life-sciences/"
+         },
+         {
+          "text": "Medical Devices",
+          "href": "http://localhost:8791/medical-devices/"
+         },
+         {
+          "text": "Platforms, Software Products and Gaming",
+          "href": "http://localhost:8791/platforms-and-software-products/"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Banking & Financial Services",
+         "Comms, Media & Information Services",
+         "Consumer",
+         "Energy, Manufacturing and Resources",
+         "Technology Products and Services"
+        ],
+        "options": 0,
+        "rect": [
+         208,
+         100,
+         1024,
+         655
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "img.site-header__chevron"
+        }
+       ],
+       "shot": "1440-002-What-We-Do-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Applications",
+          "href": "http://localhost:8791/applications/"
+         },
+         {
+          "text": "Wipro Intelligence",
+          "href": "http://localhost:8791/wipro-intelligence/"
+         },
+         {
+          "text": "Business Process Services",
+          "href": "http://localhost:8791/business-process/"
+         },
+         {
+          "text": "Cloud",
+          "href": "http://localhost:8791/cloud/"
+         },
+         {
+          "text": "Consulting",
+          "href": "http://localhost:8791/consulting/"
+         },
+         {
+          "text": "Cybersecurity",
+          "href": "http://localhost:8791/cybersecurity/"
+         },
+         {
+          "text": "Data & Analytics",
+          "href": "http://localhost:8791/analytics/"
+         },
+         {
+          "text": "Digital Experiences",
+          "href": "http://localhost:8791/digital/"
+         },
+         {
+          "text": "Engineering",
+          "href": "http://localhost:8791/engineering/"
+         },
+         {
+          "text": "Global Capability Centers",
+          "href": "http://localhost:8791/global-capability-centre/wipro-gcc/"
+         },
+         {
+          "text": "Sustainability",
+          "href": "http://localhost:8791/sustainability/"
+         },
+         {
+          "text": "Healthcare",
+          "href": "http://localhost:8791/healthcare/"
+         },
+         {
+          "text": "Hi-Tech",
+          "href": "http://localhost:8791/hi-tech/"
+         },
+         {
+          "text": "Life Sciences & Pharma",
+          "href": "http://localhost:8791/pharmaceutical-and-life-sciences/"
+         },
+         {
+          "text": "Medical Devices",
+          "href": "http://localhost:8791/medical-devices/"
+         },
+         {
+          "text": "Platforms, Software Products and Gaming",
+          "href": "http://localhost:8791/platforms-and-software-products/"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Banking & Financial Services",
+         "Comms, Media & Information Services",
+         "Consumer",
+         "Energy, Manufacturing and Resources",
+         "Technology Products and Services"
+        ],
+        "options": 0,
+        "rect": [
+         208,
+         100,
+         1024,
+         655
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "img.site-header__chevron"
+        }
+       ],
+       "shot": "1440-003-What-We-Do-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Banking & Financial Services",
+       "key": "banking financial services",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#mega-0>div>div:nth-of-type(2)>ul>li:nth-of-type(1)>button",
+       "expanded": "false",
+       "rect": [
+        521,
+        240,
+        270,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Banking",
+            "href": "http://localhost:8791/banking/"
+           },
+           {
+            "text": "Capital Markets",
+            "href": "http://localhost:8791/capital-markets/"
+           },
+           {
+            "text": "Insurance",
+            "href": "http://localhost:8791/insurance/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           521,
+           266,
+           270,
+           116
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-004-Banking-Financial-Services-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Banking",
+            "href": "http://localhost:8791/banking/"
+           },
+           {
+            "text": "Capital Markets",
+            "href": "http://localhost:8791/capital-markets/"
+           },
+           {
+            "text": "Insurance",
+            "href": "http://localhost:8791/insurance/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           521,
+           266,
+           270,
+           116
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-005-Banking-Financial-Services-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": true
+       },
+       "children": []
+      },
+      {
+       "name": "Comms, Media & Information Services",
+       "key": "comms media information services",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#mega-0>div>div:nth-of-type(2)>ul>li:nth-of-type(2)>button",
+       "expanded": "false",
+       "rect": [
+        521,
+        273,
+        270,
+        51
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Communications",
+            "href": "http://localhost:8791/communications/"
+           },
+           {
+            "text": "Media & Info Services",
+            "href": "http://localhost:8791/new-age-media/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           521,
+           324,
+           270,
+           79
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-006-Comms-Media-Information-Services-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Communications",
+            "href": "http://localhost:8791/communications/"
+           },
+           {
+            "text": "Media & Info Services",
+            "href": "http://localhost:8791/new-age-media/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           521,
+           324,
+           270,
+           79
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-007-Comms-Media-Information-Services-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": true
+       },
+       "children": []
+      },
+      {
+       "name": "Consumer",
+       "key": "consumer",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#mega-0>div>div:nth-of-type(2)>ul>li:nth-of-type(3)>button",
+       "expanded": "false",
+       "rect": [
+        521,
+        331,
+        270,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Consumer Packaged Goods",
+            "href": "http://localhost:8791/consumer-packaged-goods/"
+           },
+           {
+            "text": "Education",
+            "href": "http://localhost:8791/education/"
+           },
+           {
+            "text": "Professional Services",
+            "href": "http://localhost:8791/professional-services/"
+           },
+           {
+            "text": "Public Sector",
+            "href": "http://localhost:8791/public-sector/"
+           },
+           {
+            "text": "Retail",
+            "href": "http://localhost:8791/retail/"
+           },
+           {
+            "text": "Travel, Transportation, Hospitality and Services",
+            "href": "http://localhost:8791/travel-and-transportation/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           521,
+           357,
+           270,
+           257
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-008-Consumer-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Consumer Packaged Goods",
+            "href": "http://localhost:8791/consumer-packaged-goods/"
+           },
+           {
+            "text": "Education",
+            "href": "http://localhost:8791/education/"
+           },
+           {
+            "text": "Professional Services",
+            "href": "http://localhost:8791/professional-services/"
+           },
+           {
+            "text": "Public Sector",
+            "href": "http://localhost:8791/public-sector/"
+           },
+           {
+            "text": "Retail",
+            "href": "http://localhost:8791/retail/"
+           },
+           {
+            "text": "Travel, Transportation, Hospitality and Services",
+            "href": "http://localhost:8791/travel-and-transportation/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           521,
+           357,
+           270,
+           257
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-009-Consumer-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": true
+       },
+       "children": []
+      },
+      {
+       "name": "Energy, Manufacturing and Resources",
+       "key": "energy manufacturing and resources",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#mega-0>div>div:nth-of-type(2)>ul>li:nth-of-type(4)>button",
+       "expanded": "false",
+       "rect": [
+        521,
+        364,
+        270,
+        51
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Aerospace & Defense",
+            "href": "http://localhost:8791/aerospace-and-defense/"
+           },
+           {
+            "text": "Automotive",
+            "href": "http://localhost:8791/automotive/"
+           },
+           {
+            "text": "Engineering Construction Operations",
+            "href": "http://localhost:8791/engineering-construction-operations/"
+           },
+           {
+            "text": "Industrial & Process Manufacturing",
+            "href": "http://localhost:8791/process-and-industrial-manufacturing/"
+           },
+           {
+            "text": "Natural Resources",
+            "href": "http://localhost:8791/natural-resources/"
+           },
+           {
+            "text": "Oil & Gas",
+            "href": "http://localhost:8791/oil-and-gas/"
+           },
+           {
+            "text": "Utilities",
+            "href": "http://localhost:8791/utilities/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           521,
+           415,
+           270,
+           294
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-010-Energy-Manufacturing-and-Resources-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Aerospace & Defense",
+            "href": "http://localhost:8791/aerospace-and-defense/"
+           },
+           {
+            "text": "Automotive",
+            "href": "http://localhost:8791/automotive/"
+           },
+           {
+            "text": "Engineering Construction Operations",
+            "href": "http://localhost:8791/engineering-construction-operations/"
+           },
+           {
+            "text": "Industrial & Process Manufacturing",
+            "href": "http://localhost:8791/process-and-industrial-manufacturing/"
+           },
+           {
+            "text": "Natural Resources",
+            "href": "http://localhost:8791/natural-resources/"
+           },
+           {
+            "text": "Oil & Gas",
+            "href": "http://localhost:8791/oil-and-gas/"
+           },
+           {
+            "text": "Utilities",
+            "href": "http://localhost:8791/utilities/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           521,
+           415,
+           270,
+           294
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-011-Energy-Manufacturing-and-Resources-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": true
+       },
+       "children": []
+      },
+      {
+       "name": "Technology Products and Services",
+       "key": "technology products and services",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#mega-0>div>div:nth-of-type(2)>ul>li:nth-of-type(5)>button",
+       "expanded": "false",
+       "rect": [
+        521,
+        422,
+        270,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Network & Edge Providers",
+            "href": "http://localhost:8791/network-edge-providers/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           521,
+           448,
+           270,
+           42
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-012-Technology-Products-and-Services-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Network & Edge Providers",
+            "href": "http://localhost:8791/network-edge-providers/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           521,
+           448,
+           270,
+           42
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-013-Technology-Products-and-Services-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": true
+       },
+       "children": []
+      }
+     ]
+    },
+    {
+     "name": "What We Think",
+     "key": "what we think",
+     "role": "link",
+     "kind": "link",
+     "sel": "#accessNavigation>nav>ul>li:nth-of-type(2)>a",
+     "href": "http://localhost:8791/what-we-think/",
+     "expanded": null,
+     "rect": [
+      574,
+      40,
+      132,
+      30
+     ],
+     "actions": {}
+    },
+    {
+     "name": "About Wipro",
+     "key": "about wipro",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#accessNavigation>nav>ul>li:nth-of-type(3)>button",
+     "expanded": "false",
+     "rect": [
+      751,
+      40,
+      130,
+      30
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "About Us",
+          "href": "http://localhost:8791/about-us/"
+         },
+         {
+          "text": "Analyst Speak",
+          "href": "http://localhost:8791/analyst-speak/"
+         },
+         {
+          "text": "Awards and Recognitions",
+          "href": "http://localhost:8791/about-us/awards-and-recognitions/"
+         },
+         {
+          "text": "Case Studies",
+          "href": "http://localhost:8791/case-studies/"
+         },
+         {
+          "text": "Corporate Sustainability",
+          "href": "http://localhost:8791/corporate-sustainability/"
+         },
+         {
+          "text": "Events",
+          "href": "http://localhost:8791/events/"
+         },
+         {
+          "text": "Inclusion and Belonging",
+          "href": "http://localhost:8791/about-us/inclusion-and-belonging/"
+         },
+         {
+          "text": "Investors",
+          "href": "http://localhost:8791/investors/"
+         },
+         {
+          "text": "Leadership",
+          "href": "http://localhost:8791/leadership/"
+         },
+         {
+          "text": "Locations",
+          "href": "http://localhost:8791/locations/"
+         },
+         {
+          "text": "News",
+          "href": "http://localhost:8791/newsroom/"
+         },
+         {
+          "text": "Partner Ecosystem",
+          "href": "http://localhost:8791/partner-ecosystem/"
+         },
+         {
+          "text": "Privacy at Wipro",
+          "href": "http://localhost:8791/about-us/privacy-at-wipro/"
+         },
+         {
+          "text": "Supplier Diversity",
+          "href": "http://localhost:8791/about-us/supplier-diversity/"
+         },
+         {
+          "text": "Wipro Innovation Network",
+          "href": "http://localhost:8791/innovation/"
+         },
+         {
+          "text": "Wipro Ventures",
+          "href": "http://localhost:8791/ventures/"
+         },
+         {
+          "text": "Wipro Wellbeing",
+          "href": "http://localhost:8791/about-us/wipro-well-being/"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         208,
+         100,
+         1024,
+         427
+        ]
+       },
+       "expanded": "false",
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "img.site-header__chevron"
+        }
+       ],
+       "shot": "1440-014-About-Wipro-hover.png"
+      },
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "About Us",
+          "href": "http://localhost:8791/about-us/"
+         },
+         {
+          "text": "Analyst Speak",
+          "href": "http://localhost:8791/analyst-speak/"
+         },
+         {
+          "text": "Awards and Recognitions",
+          "href": "http://localhost:8791/about-us/awards-and-recognitions/"
+         },
+         {
+          "text": "Case Studies",
+          "href": "http://localhost:8791/case-studies/"
+         },
+         {
+          "text": "Corporate Sustainability",
+          "href": "http://localhost:8791/corporate-sustainability/"
+         },
+         {
+          "text": "Events",
+          "href": "http://localhost:8791/events/"
+         },
+         {
+          "text": "Inclusion and Belonging",
+          "href": "http://localhost:8791/about-us/inclusion-and-belonging/"
+         },
+         {
+          "text": "Investors",
+          "href": "http://localhost:8791/investors/"
+         },
+         {
+          "text": "Leadership",
+          "href": "http://localhost:8791/leadership/"
+         },
+         {
+          "text": "Locations",
+          "href": "http://localhost:8791/locations/"
+         },
+         {
+          "text": "News",
+          "href": "http://localhost:8791/newsroom/"
+         },
+         {
+          "text": "Partner Ecosystem",
+          "href": "http://localhost:8791/partner-ecosystem/"
+         },
+         {
+          "text": "Privacy at Wipro",
+          "href": "http://localhost:8791/about-us/privacy-at-wipro/"
+         },
+         {
+          "text": "Supplier Diversity",
+          "href": "http://localhost:8791/about-us/supplier-diversity/"
+         },
+         {
+          "text": "Wipro Innovation Network",
+          "href": "http://localhost:8791/innovation/"
+         },
+         {
+          "text": "Wipro Ventures",
+          "href": "http://localhost:8791/ventures/"
+         },
+         {
+          "text": "Wipro Wellbeing",
+          "href": "http://localhost:8791/about-us/wipro-well-being/"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         208,
+         100,
+         1024,
+         427
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "img.site-header__chevron"
+        }
+       ],
+       "shot": "1440-015-About-Wipro-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "About Us",
+          "href": "http://localhost:8791/about-us/"
+         },
+         {
+          "text": "Analyst Speak",
+          "href": "http://localhost:8791/analyst-speak/"
+         },
+         {
+          "text": "Awards and Recognitions",
+          "href": "http://localhost:8791/about-us/awards-and-recognitions/"
+         },
+         {
+          "text": "Case Studies",
+          "href": "http://localhost:8791/case-studies/"
+         },
+         {
+          "text": "Corporate Sustainability",
+          "href": "http://localhost:8791/corporate-sustainability/"
+         },
+         {
+          "text": "Events",
+          "href": "http://localhost:8791/events/"
+         },
+         {
+          "text": "Inclusion and Belonging",
+          "href": "http://localhost:8791/about-us/inclusion-and-belonging/"
+         },
+         {
+          "text": "Investors",
+          "href": "http://localhost:8791/investors/"
+         },
+         {
+          "text": "Leadership",
+          "href": "http://localhost:8791/leadership/"
+         },
+         {
+          "text": "Locations",
+          "href": "http://localhost:8791/locations/"
+         },
+         {
+          "text": "News",
+          "href": "http://localhost:8791/newsroom/"
+         },
+         {
+          "text": "Partner Ecosystem",
+          "href": "http://localhost:8791/partner-ecosystem/"
+         },
+         {
+          "text": "Privacy at Wipro",
+          "href": "http://localhost:8791/about-us/privacy-at-wipro/"
+         },
+         {
+          "text": "Supplier Diversity",
+          "href": "http://localhost:8791/about-us/supplier-diversity/"
+         },
+         {
+          "text": "Wipro Innovation Network",
+          "href": "http://localhost:8791/innovation/"
+         },
+         {
+          "text": "Wipro Ventures",
+          "href": "http://localhost:8791/ventures/"
+         },
+         {
+          "text": "Wipro Wellbeing",
+          "href": "http://localhost:8791/about-us/wipro-well-being/"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         208,
+         100,
+         1024,
+         427
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "img.site-header__chevron"
+        }
+       ],
+       "shot": "1440-016-About-Wipro-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "toggle": false
+     },
+     "children": []
+    },
+    {
+     "name": "Careers",
+     "key": "careers",
+     "role": "link",
+     "kind": "link",
+     "sel": "#accessNavigation>nav>ul>li:nth-of-type(4)>a",
+     "href": "https://careers.wipro.com/",
+     "expanded": null,
+     "rect": [
+      926,
+      40,
+      70,
+      30
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Contact Us",
+     "key": "contact us",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#accessNavigation>nav>ul>li:nth-of-type(5)>a",
+     "expanded": null,
+     "rect": [
+      1041,
+      40,
+      97,
+      30
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "EN",
+     "key": "en",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#accessNavigation>div:nth-of-type(2)>button",
+     "expanded": "false",
+     "rect": [
+      1266,
+      45,
+      85,
+      29
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Africa",
+          "href": "http://localhost:8791/en-africa/"
+         }
+        ],
+        "headings": [
+         "Europe ›",
+         "Americas ›",
+         "Asia & Pacific ›",
+         "India & Middle East ›",
+         "Africa"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         956,
+         110,
+         340,
+         358
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "img.site-header__geo-chevron"
+        }
+       ],
+       "shot": "1440-017-EN-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Africa",
+          "href": "http://localhost:8791/en-africa/"
+         }
+        ],
+        "headings": [
+         "Europe ›",
+         "Americas ›",
+         "Asia & Pacific ›",
+         "India & Middle East ›",
+         "Africa"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         956,
+         110,
+         340,
+         358
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "img.site-header__geo-chevron"
+        }
+       ],
+       "shot": "1440-018-EN-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": true,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Europe ›",
+       "key": "europe",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#geoMenu>div:nth-of-type(1)>div:nth-of-type(1)",
+       "expanded": "false",
+       "rect": [
+        961,
+        115,
+        330,
+        69
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-benelux/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-EU/"
+           },
+           {
+            "text": "de",
+            "href": "http://localhost:8791/de-EU/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-DE/"
+           },
+           {
+            "text": "de",
+            "href": "http://localhost:8791/de-DE/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-nordic/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-Southern-EU/"
+           },
+           {
+            "text": "fr",
+            "href": "http://localhost:8791/fr-Southern-EU/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-CH/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "‹ Back To Regions"
+          ],
+          "options": 0,
+          "rect": [
+           956,
+           110,
+           340,
+           361
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-019-Europe--click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-benelux/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-EU/"
+           },
+           {
+            "text": "de",
+            "href": "http://localhost:8791/de-EU/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-DE/"
+           },
+           {
+            "text": "de",
+            "href": "http://localhost:8791/de-DE/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-nordic/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-Southern-EU/"
+           },
+           {
+            "text": "fr",
+            "href": "http://localhost:8791/fr-Southern-EU/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-CH/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "‹ Back To Regions"
+          ],
+          "options": 0,
+          "rect": [
+           956,
+           110,
+           340,
+           361
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-020-Europe--key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "‹ Back To Regions",
+         "key": "back to regions",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#geo-menu-0>div:nth-of-type(2)>button",
+         "expanded": null,
+         "rect": [
+          971,
+          125,
+          148,
+          27
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": false,
+           "hides": 10
+          },
+          "key": {
+           "opened": false,
+           "hides": 10
+          }
+         }
+        }
+       ]
+      },
+      {
+       "name": "Americas ›",
+       "key": "americas",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#geoMenu>div:nth-of-type(2)>div:nth-of-type(1)",
+       "expanded": "false",
+       "rect": [
+        961,
+        184,
+        330,
+        69
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-BR/"
+           },
+           {
+            "text": "pt",
+            "href": "http://localhost:8791/pt-BR/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-CA/"
+           },
+           {
+            "text": "fr",
+            "href": "http://localhost:8791/fr-CA/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-latam/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-MX/"
+           },
+           {
+            "text": "es",
+            "href": "http://localhost:8791/es-MX/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-US/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "‹ Back To Regions"
+          ],
+          "options": 0,
+          "rect": [
+           956,
+           110,
+           340,
+           358
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-021-Americas--click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-BR/"
+           },
+           {
+            "text": "pt",
+            "href": "http://localhost:8791/pt-BR/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-CA/"
+           },
+           {
+            "text": "fr",
+            "href": "http://localhost:8791/fr-CA/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-latam/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-MX/"
+           },
+           {
+            "text": "es",
+            "href": "http://localhost:8791/es-MX/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-US/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "‹ Back To Regions"
+          ],
+          "options": 0,
+          "rect": [
+           956,
+           110,
+           340,
+           358
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-022-Americas--key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "‹ Back To Regions",
+         "key": "back to regions",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#geo-menu-1>div:nth-of-type(2)>button",
+         "expanded": null,
+         "rect": [
+          971,
+          125,
+          148,
+          27
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": false,
+           "hides": 9
+          },
+          "key": {
+           "opened": false,
+           "hides": 9
+          }
+         }
+        }
+       ]
+      },
+      {
+       "name": "Asia & Pacific ›",
+       "key": "asia pacific",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#geoMenu>div:nth-of-type(3)>div:nth-of-type(1)",
+       "expanded": "false",
+       "rect": [
+        961,
+        253,
+        330,
+        69
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-asean/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-ANZ/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-CN/"
+           },
+           {
+            "text": "ja",
+            "href": "http://localhost:8791/ja-JP/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-JP/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-KR/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-TW/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "‹ Back To Regions"
+          ],
+          "options": 0,
+          "rect": [
+           956,
+           110,
+           340,
+           361
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-023-Asia-Pacific--click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-asean/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-ANZ/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-CN/"
+           },
+           {
+            "text": "ja",
+            "href": "http://localhost:8791/ja-JP/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-JP/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-KR/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-TW/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "‹ Back To Regions"
+          ],
+          "options": 0,
+          "rect": [
+           956,
+           110,
+           340,
+           361
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-024-Asia-Pacific--key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "‹ Back To Regions",
+         "key": "back to regions",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#geo-menu-2>div:nth-of-type(2)>button",
+         "expanded": null,
+         "rect": [
+          971,
+          125,
+          148,
+          27
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": false,
+           "hides": 8
+          },
+          "key": {
+           "opened": false,
+           "hides": 8
+          }
+         }
+        }
+       ]
+      },
+      {
+       "name": "India & Middle East ›",
+       "key": "india middle east",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#geoMenu>div:nth-of-type(4)>div:nth-of-type(1)",
+       "expanded": "false",
+       "rect": [
+        961,
+        322,
+        330,
+        69
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-IN/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-ME/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "‹ Back To Regions"
+          ],
+          "options": 0,
+          "rect": [
+           956,
+           110,
+           340,
+           358
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-025-India-Middle-East--click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-IN/"
+           },
+           {
+            "text": "en",
+            "href": "http://localhost:8791/en-ME/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "‹ Back To Regions"
+          ],
+          "options": 0,
+          "rect": [
+           956,
+           110,
+           340,
+           358
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-026-India-Middle-East--key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "‹ Back To Regions",
+         "key": "back to regions",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#geo-menu-3>div:nth-of-type(2)>button",
+         "expanded": null,
+         "rect": [
+          971,
+          125,
+          148,
+          27
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": false,
+           "hides": 3
+          },
+          "key": {
+           "opened": false,
+           "hides": 3
+          }
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 110,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 110,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 110,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 110,
+     "position": "fixed",
+     "inView": true
+    }
+   ],
+   "states": 26,
+   "truncated": null,
+   "loads": 54,
+   "requests": 2003,
+   "maxRequests": 0,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": null
+}

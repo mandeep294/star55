@@ -1,0 +1,108 @@
+{
+  "containerMaxWidth": "1200px",
+  "probeWidth": 2560,
+  "shellMaxWidth": null,
+  "caps": [
+    {
+      "kind": "module",
+      "px": 1200,
+      "via": "max-width",
+      "selector": "div.aem-Grid.aem-Grid--12 > div.banner.teaser > div.cmp-teaser.geo-video-banner > div.cmp-teaser__content.cmp-teaser__theme-white",
+      "pages": [
+        "https://www.wipro.com/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1080,
+      "via": "fixed",
+      "selector": "#contactUs > div.cust_container > div.formContainer",
+      "pages": [
+        "https://www.wipro.com/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 648,
+      "via": "fixed",
+      "selector": "#contactUs > div.cust_container > div.formContainer > form.mktoForm.mktoHasWidth",
+      "pages": [
+        "https://www.wipro.com/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 570,
+      "via": "other",
+      "selector": "div > div.wipro-case-studies-bg > a.no-cursor > div.wipro-case-studies-bg-textBox",
+      "pages": [
+        "https://www.wipro.com/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 518,
+      "via": "fixed",
+      "selector": "form.mktoForm.mktoHasWidth > div.mktoFormRow > div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap.mktoRequiredField",
+      "pages": [
+        "https://www.wipro.com/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 448,
+      "via": "other",
+      "selector": "div.cmp-teaser__content-wrapper > h2.cmp-teaser__title > div.cmp-teaser__title > b",
+      "pages": [
+        "https://www.wipro.com/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 385,
+      "via": "fixed",
+      "selector": "div > div.wipro-case-studies-bg > a.cursor > div.wipro-case-studies-bg-textBox",
+      "pages": [
+        "https://www.wipro.com/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 241,
+      "via": "fixed",
+      "selector": "#tabPopup",
+      "pages": [
+        "https://www.wipro.com/"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "url": "https://www.wipro.com/",
+      "section": 0,
+      "selector": "#header-container",
+      "px": 241
+    },
+    {
+      "url": "https://www.wipro.com/",
+      "section": 1,
+      "selector": "#accessContent",
+      "px": 1200
+    },
+    {
+      "url": "https://www.wipro.com/",
+      "section": 2,
+      "selector": "#footer-container",
+      "px": null
+    }
+  ],
+  "capRegister": [],
+  "capProvenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-09T09:44:41.898Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.wipro.com/"
+    ]
+  }
+}

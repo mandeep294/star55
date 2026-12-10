@@ -1,0 +1,59 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "hero",
+  "title": "Hero",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "video",
+      "class": "video",
+      "description": "desktop banner video + mobile image + centred CTA pill (the homepage banner)"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "inner",
+      "selector": ".hero-inner",
+      "description": "positioned frame; overlaps the next band by 8px as on the source"
+    },
+    {
+      "part": "video",
+      "selector": ".hero-video",
+      "description": "desktop banner video, mounted 1.5s after window load (>= 769px only)"
+    },
+    {
+      "part": "media",
+      "selector": ".hero-media",
+      "description": "mobile banner image (420px tall, cover); eager + high priority"
+    },
+    {
+      "part": "actions",
+      "selector": ".hero-actions",
+      "description": "the white CTA pill, centred at the bottom edge"
+    }
+  ],
+  "properties": [
+    {
+      "name": "image",
+      "type": "image",
+      "required": true,
+      "part": "media",
+      "description": "mobile banner image; alt is the image description"
+    },
+    {
+      "name": "video",
+      "type": "link",
+      "part": "video",
+      "description": "link to the banner .mp4 (root-relative or https); never displayed"
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "required": true,
+      "part": "actions",
+      "description": "<strong><a> button; its aria-label is kept as authored"
+    }
+  ]
+}

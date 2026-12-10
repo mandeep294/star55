@@ -1,0 +1,108 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "header",
+  "title": "Header",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "bar",
+      "selector": ".site-header",
+      "description": "fixed bar, 110px desktop / 80px mobile"
+    },
+    {
+      "part": "logo",
+      "selector": ".site-header-logo"
+    },
+    {
+      "part": "menu",
+      "selector": ".site-header-menu",
+      "description": "top-level items"
+    },
+    {
+      "part": "mega",
+      "selector": ".mega",
+      "repeats": true,
+      "description": "mega-menu panel: title, columns, expandable groups"
+    },
+    {
+      "part": "geo",
+      "selector": ".site-header-geo",
+      "description": "language button + region/country picker"
+    },
+    {
+      "part": "burger",
+      "selector": ".site-header-burger",
+      "description": "mobile menu toggle"
+    },
+    {
+      "part": "back",
+      "selector": ".site-header-back",
+      "description": "mobile: closes an open sub-menu"
+    }
+  ],
+  "properties": [
+    {
+      "name": "logo",
+      "type": "link",
+      "required": true,
+      "part": "logo",
+      "description": "/nav section 1: logo image inside a link"
+    },
+    {
+      "name": "menu",
+      "type": "list",
+      "required": true,
+      "part": "menu",
+      "description": "/nav section 2: links, or label + nested list (mega menu)",
+      "of": [
+        {
+          "name": "label",
+          "type": "text"
+        },
+        {
+          "name": "link",
+          "type": "link"
+        },
+        {
+          "name": "items",
+          "type": "list",
+          "of": [
+            {
+              "name": "link",
+              "type": "link"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "social",
+      "type": "richtext",
+      "description": "/nav section 3: social image links (hidden, as on the source)"
+    },
+    {
+      "name": "regions",
+      "type": "list",
+      "part": "geo",
+      "description": "/nav section 3: flag + label item with the regions and countries nested",
+      "of": [
+        {
+          "name": "region",
+          "type": "text"
+        },
+        {
+          "name": "country",
+          "type": "text"
+        },
+        {
+          "name": "language",
+          "type": "link"
+        }
+      ]
+    }
+  ]
+}

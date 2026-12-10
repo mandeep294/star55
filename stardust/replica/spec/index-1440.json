@@ -1,0 +1,387 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-09T09:31:16.923Z",
+  "url": "https://www.wipro.com/",
+  "width": 1440,
+  "main": "#container-1146a61cdb",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.wipro.com/",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 5435,
+  "scrollWidth": 1440,
+  "root": "#container-1146a61cdb",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chromium-fallback"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "proxima-nova",
+    "n": 23
+   },
+   {
+    "stack": "proxima_novabold",
+    "n": 4
+   },
+   {
+    "stack": "proxima_novathin",
+    "n": 4
+   },
+   {
+    "stack": "Roboto, sans-serif",
+    "n": 2
+   },
+   {
+    "stack": "proxima_novaregular",
+    "n": 2
+   },
+   {
+    "stack": "proxima_novasemibold",
+    "n": 2
+   }
+  ],
+  "loadedFaces": [
+   "proxima_novabold 700 normal",
+   "proxima_novaregular 400 normal",
+   "proxima_novasemibold 600 normal",
+   "proxima_novathin 100 normal",
+   "proxima-nova 700 normal",
+   "proxima-nova 400 normal",
+   "proxima-nova 500 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "24/28.8 700 proxima-nova",
+    "fontSize": 24,
+    "lineHeight": 28.8,
+    "fontWeight": "700",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "h2": 6
+    },
+    "sample": "Adaptive Trust in the AI and Quantum Era"
+   },
+   {
+    "key": "20/30 400 proxima-nova",
+    "fontSize": 20,
+    "lineHeight": 30,
+    "fontWeight": "400",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "div": 2,
+     "link": 4
+    },
+    "sample": "What We Do"
+   },
+   {
+    "key": "18/27 700 proxima-nova",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "700",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "link": 6
+    },
+    "sample": "READ MORE"
+   },
+   {
+    "key": "18/23.4 400 proxima-nova",
+    "fontSize": 18,
+    "lineHeight": 23.4,
+    "fontWeight": "400",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "field": 6
+    },
+    "sample": "First Name"
+   },
+   {
+    "key": "24.75/37.13 500 proxima_novabold",
+    "fontSize": 24.75,
+    "lineHeight": 37.13,
+    "fontWeight": "500",
+    "fontFamily": "proxima_novabold",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "h4": 4
+    },
+    "sample": "Perdue Farms Builds an AI-Ready Data Foundation with Wipro and Snowflake"
+   },
+   {
+    "key": "18/27 400 proxima_novathin",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "400",
+    "fontFamily": "proxima_novathin",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "div": 1,
+     "link": 3
+    },
+    "sample": "© 2026 Wipro"
+   },
+   {
+    "key": "12/14 400 proxima-nova",
+    "fontSize": 12,
+    "lineHeight": 14,
+    "fontWeight": "400",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "label": 2,
+     "link": 1
+    },
+    "sample": "I confirm, I have read and agree to Wipro's Privacy Policy and consent to shari…"
+   },
+   {
+    "key": "13/19.5 400 Roboto",
+    "fontSize": 13,
+    "lineHeight": 19.5,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "div": 1,
+     "link": 1
+    },
+    "sample": "Click here to opt out of Wipro’s mailing lists."
+   },
+   {
+    "key": "36/43.2 400 proxima_novasemibold",
+    "fontSize": 36,
+    "lineHeight": 43.2,
+    "fontWeight": "400",
+    "fontFamily": "proxima_novasemibold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "Talking Proof"
+   },
+   {
+    "key": "25.2/32.76 400 proxima_novaregular",
+    "fontSize": 25.2,
+    "lineHeight": 32.76,
+    "fontWeight": "400",
+    "fontFamily": "proxima_novaregular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "Our branded platform for conversations to articulate and demonstrate Proof over…"
+   },
+   {
+    "key": "22.5/33.75 400 proxima_novasemibold",
+    "fontSize": 22.5,
+    "lineHeight": 33.75,
+    "fontWeight": "400",
+    "fontFamily": "proxima_novasemibold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Watch Now"
+   },
+   {
+    "key": "18/27 500 proxima-nova",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "500",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "EN"
+   },
+   {
+    "key": "18/27 400 proxima_novaregular",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "400",
+    "fontFamily": "proxima_novaregular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Our continuing sustainability journey"
+   },
+   {
+    "key": "16/20.8 400 proxima-nova",
+    "fontSize": 16,
+    "lineHeight": 20.8,
+    "fontWeight": "400",
+    "fontFamily": "proxima-nova",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "field": 1
+    },
+    "sample": "Country"
+   },
+   {
+    "key": "16/18 400 proxima-nova capitalize",
+    "fontSize": 16,
+    "lineHeight": 18,
+    "fontWeight": "400",
+    "fontFamily": "proxima-nova",
+    "textTransform": "capitalize",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Submit"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 24
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 16
+   },
+   {
+    "color": "rgb(32, 32, 32)",
+    "n": 2
+   },
+   {
+    "color": "rgb(43, 0, 96)",
+    "n": 1
+   },
+   {
+    "color": "rgb(51, 51, 51)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 12,
+   "right": 12,
+   "content": 1416,
+   "leftCommon": {
+    "x": 461,
+    "n": 7
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":110,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":0,"selectorHint":"header#accessNavigation.cmp-globalnavigation--801161509.cmp-globalnavigation-header","firstText":"What We Do"},
+  {"i":1,"region":"main","y":110,"h":555,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.banner.teaser","firstText":"Watch Now"},
+  {"i":2,"region":"main","y":665,"h":597,"background":"rgb(0, 0, 0)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.container.responsivegrid","firstText":"Talking Proof"},
+  {"i":3,"region":"main","y":1261,"h":20,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.separator.aem-GridColumn","firstText":""},
+  {"i":4,"region":"main","y":1281,"h":385,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.splitparsys.aem-GridColumn","firstText":"Perdue Farms Builds an AI-Ready Data Foundation with Wipro …"},
+  {"i":5,"region":"main","y":1666,"h":392,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.teaser.teaser--full-size","firstText":"Adaptive Trust in the AI and Quantum Era"},
+  {"i":6,"region":"main","y":1666,"h":392,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.teaser.teaser--full-size","firstText":"Embodied AI Robotics: From Hype to Real World Intelligence"},
+  {"i":7,"region":"main","y":2058,"h":392,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.teaser.teaser--full-size","firstText":"GenAI in Finance: From Reconciliation to Continuous Control"},
+  {"i":8,"region":"main","y":2058,"h":392,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.teaser.teaser--full-size","firstText":"Programmable Money – Powering the Next Generation of Intell…"},
+  {"i":9,"region":"main","y":2450,"h":392,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.teaser.teaser--full-size","firstText":"The AI Act’s Longer Runway is an Opportunity to Build Gover…"},
+  {"i":10,"region":"main","y":2450,"h":392,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.teaser.teaser--full-size","firstText":"Join Wipro at AWS re: Invent 2026"},
+  {"i":11,"region":"main","y":2842,"h":900,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.homepagetwocolumn.aem-GridColumn","firstText":""},
+  {"i":12,"region":"main","y":3742,"h":20,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.separator.aem-GridColumn","firstText":""},
+  {"i":13,"region":"main","y":3762,"h":395,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.splitparsys.aem-GridColumn","firstText":"Sustainability Report 2025-26:"},
+  {"i":14,"region":"main","y":4157,"h":284,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.sustainability-text.aem-GridColumn","firstText":""},
+  {"i":15,"region":"main","y":4441,"h":934,"background":"rgb(255, 255, 255) + image()","paddingTop":0,"paddingBottom":0,"selectorHint":"div.mktoform2.aem-GridColumn","firstText":"First Name"},
+  {"i":16,"region":"footer","y":5378,"h":57,"background":"rgb(27, 0, 86)","paddingTop":0,"paddingBottom":0,"selectorHint":"footer","firstText":"© 2026 Wipro"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"Wipro Logo","x":100,"y":23,"w":160,"h":64,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[300,120],"src":"https://www.wipro.com/content/dam/wipro/social-icons/wipro_new_logo.svg","href":"/en/","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"text","tag":"div","role":null,"text":"What We Do","x":399,"y":40,"w":129,"h":30,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"img","role":null,"text":"","x":513,"y":53,"w":15,"h":9,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[33,19],"src":"https://www.wipro.com/content/dam/wipro/icons/angle-up.svg","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"What We Think","x":574,"y":40,"w":132,"h":30,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/what-we-think/","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"text","tag":"div","role":null,"text":"About Wipro","x":751,"y":40,"w":129,"h":30,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"img","role":null,"text":"","x":865,"y":53,"w":15,"h":9,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[33,19],"src":"https://www.wipro.com/content/dam/wipro/icons/angle-up.svg","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Careers","x":926,"y":40,"w":70,"h":30,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://careers.wipro.com","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Contact Us","x":1041,"y":40,"w":97,"h":30,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"#contactUs","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"button","text":"Geographies","x":1272,"y":47,"w":25,"h":25,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[150,150],"src":"https://www.wipro.com/content/dam/nexus/en/country-flag/flag_none.svg","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"EN","x":1266,"y":46,"w":85,"h":29,"fontFamily":"proxima-nova","fontSize":18,"lineHeight":27,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 32, 32)","lines":1,"scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"button","text":"","x":1330,"y":47,"w":15,"h":25,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[33,19],"src":"https://www.wipro.com/content/dam/wipro/icons/angle-up.svg","scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"image","tag":"video","role":null,"text":"","x":0,"y":110,"w":1440,"h":563,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1920,750],"src":"https://www.wipro.com/content/dam/nexus/en/five-Strengths-homepage-1920x750.mp4"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Watch Now","x":628,"y":604,"w":184,"h":54,"fontFamily":"proxima-nova","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 32, 32)","lines":1,"href":"/wipro-intelligence/videos/proof-is-what-clients-repeat/"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Talking Proof","x":46,"y":771,"w":624,"h":43,"fontFamily":"proxima_novasemibold","fontSize":36,"lineHeight":43.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Our branded platform for conversations to articulate and demonstrate Proof over…","x":46,"y":854,"w":452,"h":197,"fontFamily":"proxima_novaregular","fontSize":25.2,"lineHeight":32.76,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":5},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Watch Now","x":46,"y":1091,"w":169,"h":64,"fontFamily":"proxima_novasemibold","fontSize":22.5,"lineHeight":33.75,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(43, 0, 96)","lines":1,"href":"/wipro-intelligence/videos/episode-3-talking-proof-with-srini-pallia/"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":720,"y":705,"w":688,"h":517,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[960,721],"src":"https://www.wipro.com/content/dam/nexus/en/wipro-intelligence/tal-proof-3-960x721px.jpg"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":12,"y":1281,"w":456,"h":385,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[960,810],"src":"https://www.wipro.com/content/dam/nexus/en/homepage-testimonial-1.jpg","href":"javascript:void(0)"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"h4","text":"Perdue Farms Builds an AI-Ready Data Foundation with Wipro and Snowflake","x":12,"y":1459,"w":456,"h":25,"fontFamily":"proxima_novabold","fontSize":24.75,"lineHeight":37.13,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":3,"href":"javascript:void(0)"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":492,"y":1281,"w":456,"h":385,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[960,810],"src":"https://www.wipro.com/content/dam/nexus/en/service-lines/analytics/images/wip-home-tile-soha-960x810.jpg","href":"javascript:void(0)"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"h4","text":"Novartis Foundation Cardio4Cities Simulator: Supporting data-informed cardiovas…","x":492,"y":1459,"w":456,"h":25,"fontFamily":"proxima_novabold","fontSize":24.75,"lineHeight":37.13,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":4,"href":"javascript:void(0)"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":972,"y":1281,"w":456,"h":385,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[960,810],"src":"https://www.wipro.com/content/dam/nexus/en/homepage-testimonial-2.jpg","href":"javascript:void(0)"},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"h4","text":"A Partnership Built on Trust and Transformation","x":972,"y":1459,"w":456,"h":25,"fontFamily":"proxima_novabold","fontSize":24.75,"lineHeight":37.13,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2,"href":"javascript:void(0)"},
+  {"section":5,"region":"main","kind":"text","tag":"div","role":"h2","text":"Adaptive Trust in the AI and Quantum Era","x":400,"y":1901,"w":280,"h":100,"fontFamily":"proxima-nova","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"READ MORE","x":400,"y":2010,"w":150,"h":48,"fontFamily":"proxima-nova","fontSize":18,"lineHeight":27,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/cybersecurity/articles/adaptive-trust-in-the-ai-and-quantum-era/"},
+  {"section":5,"region":"main","kind":"image","tag":"picture","role":null,"text":"Adaptive Trust in the AI and Quantum Era","x":0,"y":1666,"w":360,"h":392,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[949,800],"src":"https://s7ap1.scene7.com/is/image/wiprolimited/homepage-resource-949X800-1"},
+  {"section":6,"region":"main","kind":"text","tag":"div","role":"h2","text":"Embodied AI Robotics: From Hype to Real World Intelligence","x":1120,"y":1867,"w":280,"h":134,"fontFamily":"proxima-nova","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":3},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"link","text":"READ MORE","x":1120,"y":2010,"w":150,"h":48,"fontFamily":"proxima-nova","fontSize":18,"lineHeight":27,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/engineering/articles/embodied-ai-robotics-from-hype-to-real-world-intelligence/"},
+  {"section":6,"region":"main","kind":"image","tag":"picture","role":null,"text":"Embodied AI Robotics: From Hype to Real World Intelligence","x":720,"y":1666,"w":360,"h":392,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[949,800],"src":"https://s7ap1.scene7.com/is/image/wiprolimited/homepage-resource-949X800-2"},
+  {"section":7,"region":"main","kind":"text","tag":"div","role":"h2","text":"GenAI in Finance: From Reconciliation to Continuous Control","x":40,"y":2259,"w":280,"h":134,"fontFamily":"proxima-nova","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":3},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"READ MORE","x":40,"y":2402,"w":150,"h":48,"fontFamily":"proxima-nova","fontSize":18,"lineHeight":27,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/banking/articles/genai-in-finance-from-reconciliation-to-continuous-control/"},
+  {"section":7,"region":"main","kind":"image","tag":"picture","role":null,"text":"GenAI in Finance: From Reconciliation to Continuous Control","x":360,"y":2058,"w":360,"h":392,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[949,800],"src":"https://s7ap1.scene7.com/is/image/wiprolimited/homepage-resource-949X800-3"},
+  {"section":8,"region":"main","kind":"text","tag":"div","role":"h2","text":"Programmable Money – Powering the Next Generation of Intelligent Value Chains","x":760,"y":2226,"w":280,"h":167,"fontFamily":"proxima-nova","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":4},
+  {"section":8,"region":"main","kind":"control","tag":"a","role":"link","text":"READ MORE","x":760,"y":2402,"w":150,"h":48,"fontFamily":"proxima-nova","fontSize":18,"lineHeight":27,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/innovation/articles/programmable-money-powering-the-next-generation-of-intelligent-value-chains/"},
+  {"section":8,"region":"main","kind":"image","tag":"picture","role":null,"text":"Programmable Money – Powering the Next Generation of Intelligent Value Chains","x":1080,"y":2058,"w":360,"h":392,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[949,800],"src":"https://s7ap1.scene7.com/is/image/wiprolimited/homepage-resource-949X800-4"},
+  {"section":9,"region":"main","kind":"text","tag":"div","role":"h2","text":"The AI Act’s Longer Runway is an Opportunity to Build Governance that Lasts","x":400,"y":2618,"w":280,"h":167,"fontFamily":"proxima-nova","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":4},
+  {"section":9,"region":"main","kind":"control","tag":"a","role":"link","text":"READ MORE","x":400,"y":2794,"w":150,"h":48,"fontFamily":"proxima-nova","fontSize":18,"lineHeight":27,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://aijourn.com/the-ai-acts-longer-runway-is-an-opportunity-to-build-governance-that-lasts/"},
+  {"section":9,"region":"main","kind":"image","tag":"picture","role":null,"text":"The AI Act’s Longer Runway is an Opportunity to Build Governance that Lasts","x":0,"y":2450,"w":360,"h":392,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[949,800],"src":"https://s7ap1.scene7.com/is/image/wiprolimited/homepage-resource-949X800-5"},
+  {"section":10,"region":"main","kind":"text","tag":"div","role":"h2","text":"Join Wipro at AWS re: Invent 2026","x":1120,"y":2685,"w":280,"h":100,"fontFamily":"proxima-nova","fontSize":24,"lineHeight":28.8,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":10,"region":"main","kind":"control","tag":"a","role":"link","text":"READ MORE","x":1120,"y":2794,"w":150,"h":48,"fontFamily":"proxima-nova","fontSize":18,"lineHeight":27,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/events/join-wipro-at-aws-re-invent-2026/"},
+  {"section":10,"region":"main","kind":"image","tag":"picture","role":null,"text":"Join Wipro at AWS re: Invent 2026.","x":720,"y":2450,"w":360,"h":392,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[949,800],"src":"https://s7ap1.scene7.com/is/image/wiprolimited/homepage-resource-949X800-6"},
+  {"section":13,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":12,"y":3762,"w":456,"h":385,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1389,1172],"src":"https://www.wipro.com/content/dam/nexus/en/hp-quicktile-q2fy27-bc.jpg","href":"/newsroom/press-releases/2026/wipro-announces-results-for-the-quarter-ended-september-30-2026/"},
+  {"section":13,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":492,"y":3762,"w":456,"h":385,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1200,1013],"src":"https://www.wipro.com/content/dam/nexus/en/wipro-intelligence/proof-in-a-scoop-homepage-new.jpg","href":"/wipro-intelligence/proof-in-a-scoop/"},
+  {"section":13,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":972,"y":3762,"w":456,"h":385,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[960,810],"src":"https://www.wipro.com/content/dam/nexus/en/Sustainabilityquicktile640x540.jpg","href":"/sustainability/"},
+  {"section":13,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Sustainability Report 2025-26:","x":996,"y":4056,"w":338,"h":37,"fontFamily":"proxima_novabold","fontSize":24.75,"lineHeight":37.13,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/sustainability/"},
+  {"section":13,"region":"main","kind":"text","tag":"p","role":"link","text":"Our continuing sustainability journey","x":996,"y":4098,"w":338,"h":27,"fontFamily":"proxima_novaregular","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/sustainability/"},
+  {"section":15,"region":"main","kind":"image","tag":"div","role":null,"text":"","x":0,"y":4441,"w":1440,"h":934,"bg":true,"fit":"auto","src":""},
+  {"section":15,"region":"main","kind":"control","tag":"input","role":"field","text":"First Name","x":461,"y":4502,"w":518,"h":50,"fontFamily":"proxima-nova","fontSize":18,"lineHeight":23.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":15,"region":"main","kind":"control","tag":"input","role":"field","text":"Last Name","x":461,"y":4577,"w":518,"h":50,"fontFamily":"proxima-nova","fontSize":18,"lineHeight":23.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":15,"region":"main","kind":"control","tag":"input","role":"field","text":"Work Email","x":461,"y":4652,"w":518,"h":50,"fontFamily":"proxima-nova","fontSize":18,"lineHeight":23.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":15,"region":"main","kind":"control","tag":"input","role":"field","text":"Job Title","x":461,"y":4727,"w":518,"h":50,"fontFamily":"proxima-nova","fontSize":18,"lineHeight":23.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":15,"region":"main","kind":"control","tag":"input","role":"field","text":"Company","x":461,"y":4802,"w":518,"h":50,"fontFamily":"proxima-nova","fontSize":18,"lineHeight":23.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":15,"region":"main","kind":"control","tag":"select","role":"field","text":"Country","x":461,"y":4877,"w":518,"h":50,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":20.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(51, 51, 51)","lines":1},
+  {"section":15,"region":"main","kind":"control","tag":"textarea","role":"field","text":"Message","x":461,"y":4957,"w":518,"h":155,"fontFamily":"proxima-nova","fontSize":18,"lineHeight":23.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":15,"region":"main","kind":"text","tag":"label","role":null,"text":"I confirm, I have read and agree to Wipro's Privacy Policy and consent to shari…","x":510,"y":5133,"w":439,"h":28,"fontFamily":"proxima-nova","fontSize":12,"lineHeight":14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":2},
+  {"section":15,"region":"main","kind":"control","tag":"a","role":"link","text":"Wipro's Privacy Policy","x":695,"y":5131,"w":116,"h":17,"fontFamily":"proxima-nova","fontSize":12,"lineHeight":14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.wipro.com/privacy-statement/"},
+  {"section":15,"region":"main","kind":"text","tag":"label","role":null,"text":"I would like to receive alerts and updates from Wipro.","x":510,"y":5184,"w":306,"h":14,"fontFamily":"proxima-nova","fontSize":12,"lineHeight":14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":15,"region":"main","kind":"control","tag":"button","role":"button","text":"Submit","x":640,"y":5222,"w":160,"h":60,"fontFamily":"proxima-nova","fontSize":16,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"capitalize","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":15,"region":"main","kind":"text","tag":"div","role":null,"text":"Click here to opt out of Wipro’s mailing lists.","x":590,"y":5300,"w":260,"h":20,"fontFamily":"Roboto","fontSize":13,"lineHeight":19.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":15,"region":"main","kind":"control","tag":"a","role":"link","text":"Click here","x":594,"y":5302,"w":58,"h":15,"fontFamily":"Roboto","fontSize":13,"lineHeight":19.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://go.wipro.com/UnsubscribePage.html"},
+  {"section":16,"region":"footer","kind":"text","tag":"div","role":null,"text":"© 2026 Wipro","x":20,"y":5393,"w":114,"h":27,"fontFamily":"proxima_novathin","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":16,"region":"footer","kind":"control","tag":"a","role":"link","text":"Disclaimer","x":464,"y":5394,"w":83,"h":25,"fontFamily":"proxima_novathin","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/disclaimer/"},
+  {"section":16,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy","x":603,"y":5394,"w":58,"h":25,"fontFamily":"proxima_novathin","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/privacy-statement/"},
+  {"section":16,"region":"footer","kind":"control","tag":"a","role":"link","text":"Modern Slavery Statement","x":717,"y":5394,"w":214,"h":25,"fontFamily":"proxima_novathin","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/content/dam/nexus/en/investor/corporate-governance/policies-and-guidelines/ethical-guidelines/wipros-anti-slavery-and-anti-human-trafficking-policy-statement.pdf"},
+  {"section":16,"region":"footer","kind":"image","tag":"img","role":"link","text":"Social media link","x":1270,"y":5394,"w":25,"h":25,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[48,48],"src":"https://www.wipro.com/content/dam/nexus/en/icon-facebook.png","href":"https://www.facebook.com/WiproLimited/"},
+  {"section":16,"region":"footer","kind":"image","tag":"img","role":"link","text":"Social media link","x":1310,"y":5394,"w":25,"h":25,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[48,48],"src":"https://www.wipro.com/content/dam/nexus/en/icon-Instagram.png","href":"https://www.instagram.com/wiprolimited"},
+  {"section":16,"region":"footer","kind":"image","tag":"img","role":"link","text":"Social media link","x":1350,"y":5394,"w":25,"h":25,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[48,48],"src":"https://www.wipro.com/content/dam/nexus/en/icon-linkedin.png","href":"https://www.linkedin.com/company/wipro"},
+  {"section":16,"region":"footer","kind":"image","tag":"img","role":"link","text":"Social media link","x":1390,"y":5394,"w":25,"h":25,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[48,48],"src":"https://www.wipro.com/content/dam/nexus/en/icon-youtube.png","href":"https://www.youtube.com/user/Wiprovideos"}
+ ]
+}

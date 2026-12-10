@@ -1,0 +1,26 @@
+{
+  "_provenance": { "writtenBy": "stardust:replica", "writtenAt": "2026-12-10T11:16:39Z" },
+  "pages": {
+    "index": {
+      "type": "home",
+      "live": "https://www.wipro.com/",
+      "prototype": "stardust/prototypes/index-proposed.html",
+      "main": "#container-1146a61cdb",
+      "gates": {
+        "1440": { "round": "iter7", "pixel": "1.25% PASS", "heightDelta": 0, "contentDiff": "0 🔴 / 0 🟡 (164 owner-accepted)", "visualDiff": "none", "chromeParity": "pass", "clipped": 0, "overflow": "none" },
+        "360": { "round": "iter7", "pixel": "aligned 0.84% PASS (2 × 1px steps)", "heightDelta": 0, "contentDiff": "0 🔴 / 0 🟡 (164 owner-accepted)", "visualDiff": "none", "chromeParity": "pass", "clipped": 0, "overflow": "none" }
+      },
+      "headerContract": "closed: 1 instrument + 2 accept-residual (stardust/chrome/header-decisions.json), owner sign-off pending",
+      "capProbe": "2 of 14 rows residual at 2560 (empty hero overlay box 1200px; story text box module pairing)",
+      "motion": { "observed": ["transition height 300ms (insight image hover)", "transition opacity/transform 500ms (entrance reveal)", "class animate", "hero video playing"], "implemented": ["insight hover zoom", "entrance reveal (scroll)", "menu chevron 300ms", "hero video"], "dead": ["header scroll-morph"] },
+      "residuals": [
+        { "zone": "two-column feature 1440", "pct": "crop 14% before refresh", "class": "bg image sub-pixel position", "permanent": false },
+        { "zone": "insight tiles 360", "class": "live load race: tiles sometimes render light (#f1eef0) — nondeterministic on the source", "permanent": true },
+        { "zone": "hero video", "class": "frame timing", "permanent": true },
+        { "zone": "story tiles", "class": "source-spec pairs the inline anchor box; visual parity holds", "permanent": true }
+      ],
+      "decisions": "stardust/replica/accepted.json (owner 2026-12-10: one responsive menu, three video popups; labels mirrored verbatim)",
+      "sourceChange": "2026-12-10: two-column feature replaced on the live site (stardust/replica/capture/duo-live.json); prototype updated"
+    }
+  }
+}

@@ -1,0 +1,1591 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://www.wipro.com/",
+ "at": "2026-12-10T10:32:04.826Z",
+ "shots": "stardust/.work/chrome/header-contract",
+ "widths": {
+  "360": {
+   "root": "#accessNavigation",
+   "controls": [
+    {
+     "name": "",
+     "key": "",
+     "role": "link",
+     "kind": "link",
+     "sel": "#accessNavigation>div:nth-of-type(1)>a",
+     "href": "https://www.wipro.com/en/",
+     "expanded": null,
+     "rect": [
+      18,
+      0,
+      164,
+      80
+     ],
+     "actions": {}
+    },
+    {
+     "name": "",
+     "key": "",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#menu-toggle",
+     "expanded": null,
+     "rect": [
+      313,
+      30,
+      30,
+      31
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "What We Think",
+          "href": "https://www.wipro.com/what-we-think/"
+         },
+         {
+          "text": "Careers",
+          "href": "https://careers.wipro.com/"
+         },
+         {
+          "text": "Contact Us",
+          "href": "https://www.wipro.com/#contactUs"
+         },
+         {
+          "text": "",
+          "href": "https://www.instagram.com/wiprolimited"
+         }
+        ],
+        "headings": [],
+        "images": 5,
+        "inputs": [],
+        "buttons": [
+         "EN"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         80,
+         360,
+         764
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "rect.line"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 150,
+         "easing": "ease",
+         "target": "rect.line"
+        }
+       ],
+       "shot": "360-001-toggle-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "What We Think",
+          "href": "https://www.wipro.com/what-we-think/"
+         },
+         {
+          "text": "Careers",
+          "href": "https://careers.wipro.com/"
+         },
+         {
+          "text": "Contact Us",
+          "href": "https://www.wipro.com/#contactUs"
+         },
+         {
+          "text": "",
+          "href": "https://www.instagram.com/wiprolimited"
+         }
+        ],
+        "headings": [],
+        "images": 5,
+        "inputs": [],
+        "buttons": [
+         "EN"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         80,
+         360,
+         764
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "rect.line"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 200,
+         "delay": 150,
+         "easing": "ease",
+         "target": "rect.line"
+        }
+       ],
+       "shot": "360-002-toggle-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": null,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "What We Do",
+       "key": "what we do",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#globalnavigation-59c8604c32>div:nth-of-type(1)>div>div:nth-of-type(1)>div:nth-of-type(1)",
+       "expanded": "false",
+       "rect": [
+        20,
+        100,
+        320,
+        30
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Applications",
+            "href": "https://www.wipro.com/applications/"
+           },
+           {
+            "text": "Wipro Intelligence",
+            "href": "https://www.wipro.com/wipro-intelligence/"
+           },
+           {
+            "text": "Business Process Services",
+            "href": "https://www.wipro.com/business-process/"
+           },
+           {
+            "text": "Cloud",
+            "href": "https://www.wipro.com/cloud/"
+           },
+           {
+            "text": "Consulting",
+            "href": "https://www.wipro.com/consulting/"
+           },
+           {
+            "text": "Cybersecurity",
+            "href": "https://www.wipro.com/cybersecurity/"
+           },
+           {
+            "text": "Data & Analytics",
+            "href": "https://www.wipro.com/analytics/"
+           },
+           {
+            "text": "Digital Experiences",
+            "href": "https://www.wipro.com/digital/"
+           },
+           {
+            "text": "Engineering",
+            "href": "https://www.wipro.com/engineering/"
+           },
+           {
+            "text": "Global Capability Centers",
+            "href": "https://www.wipro.com/global-capability-centre/wipro-gcc/"
+           },
+           {
+            "text": "Sustainability",
+            "href": "https://www.wipro.com/sustainability/"
+           },
+           {
+            "text": "Banking",
+            "href": "https://www.wipro.com/banking/"
+           },
+           {
+            "text": "Capital Markets",
+            "href": "https://www.wipro.com/capital-markets/"
+           },
+           {
+            "text": "Insurance",
+            "href": "https://www.wipro.com/insurance/"
+           },
+           {
+            "text": "Communications",
+            "href": "https://www.wipro.com/communications/"
+           },
+           {
+            "text": "Media & Info Services",
+            "href": "https://www.wipro.com/new-age-media/"
+           },
+           {
+            "text": "Consumer Packaged Goods",
+            "href": "https://www.wipro.com/consumer-packaged-goods/"
+           },
+           {
+            "text": "Education",
+            "href": "https://www.wipro.com/education/"
+           },
+           {
+            "text": "Professional Services",
+            "href": "https://www.wipro.com/professional-services/"
+           },
+           {
+            "text": "Public Sector",
+            "href": "https://www.wipro.com/public-sector/"
+           },
+           {
+            "text": "Retail",
+            "href": "https://www.wipro.com/retail/"
+           },
+           {
+            "text": "Travel, Transportation, Hospitality and Services",
+            "href": "https://www.wipro.com/travel-and-transportation/"
+           },
+           {
+            "text": "Aerospace & Defense",
+            "href": "https://www.wipro.com/aerospace-and-defense/"
+           },
+           {
+            "text": "Automotive",
+            "href": "https://www.wipro.com/automotive/"
+           },
+           {
+            "text": "Engineering Construction Operations",
+            "href": "https://www.wipro.com/engineering-construction-operations/"
+           },
+           {
+            "text": "Industrial & Process Manufacturing",
+            "href": "https://www.wipro.com/process-and-industrial-manufacturing/"
+           },
+           {
+            "text": "Natural Resources",
+            "href": "https://www.wipro.com/natural-resources/"
+           },
+           {
+            "text": "Oil & Gas",
+            "href": "https://www.wipro.com/oil-and-gas/"
+           },
+           {
+            "text": "Utilities",
+            "href": "https://www.wipro.com/utilities/"
+           },
+           {
+            "text": "Network & Edge Providers",
+            "href": "https://www.wipro.com/network-edge-providers/"
+           },
+           {
+            "text": "Healthcare",
+            "href": "https://www.wipro.com/healthcare/"
+           },
+           {
+            "text": "Hi-Tech",
+            "href": "https://www.wipro.com/hi-tech/"
+           },
+           {
+            "text": "Life Sciences & Pharma",
+            "href": "https://www.wipro.com/pharmaceutical-and-life-sciences/"
+           },
+           {
+            "text": "Medical Devices",
+            "href": "https://www.wipro.com/medical-devices/"
+           },
+           {
+            "text": "Platforms, Software Products and Gaming",
+            "href": "https://www.wipro.com/platforms-and-software-products/"
+           }
+          ],
+          "headings": [],
+          "images": 3,
+          "inputs": [],
+          "buttons": [
+           "Back"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           360,
+           844
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "left",
+           "ms": 500,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "div.cmp-topnavmenuitem__dropdown-mob"
+          }
+         ],
+         "shot": "360-003-What-We-Do-click.png"
+        },
+        "key": null
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Back",
+         "key": "back",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#menu-back-toggle",
+         "expanded": null,
+         "rect": [
+          230,
+          20,
+          83,
+          41
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 39
+          },
+          "key": {
+           "opened": false,
+           "hides": 39
+          }
+         }
+        }
+       ]
+      },
+      {
+       "name": "About Wipro",
+       "key": "about wipro",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#globalnavigation-59c8604c32>div:nth-of-type(3)>div>div:nth-of-type(1)>div:nth-of-type(1)",
+       "expanded": "false",
+       "rect": [
+        20,
+        200,
+        320,
+        30
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "About Us",
+            "href": "https://www.wipro.com/about-us/"
+           },
+           {
+            "text": "Analyst Speak",
+            "href": "https://www.wipro.com/analyst-speak/"
+           },
+           {
+            "text": "Awards and Recognitions",
+            "href": "https://www.wipro.com/about-us/awards-and-recognitions/"
+           },
+           {
+            "text": "Case Studies",
+            "href": "https://www.wipro.com/case-studies/"
+           },
+           {
+            "text": "Corporate Sustainability",
+            "href": "https://www.wipro.com/corporate-sustainability/"
+           },
+           {
+            "text": "Events",
+            "href": "https://www.wipro.com/events/"
+           },
+           {
+            "text": "Inclusion and Belonging",
+            "href": "https://www.wipro.com/about-us/inclusion-and-belonging/"
+           },
+           {
+            "text": "Investors",
+            "href": "https://www.wipro.com/investors/"
+           },
+           {
+            "text": "Leadership",
+            "href": "https://www.wipro.com/leadership/"
+           },
+           {
+            "text": "Locations",
+            "href": "https://www.wipro.com/locations/"
+           },
+           {
+            "text": "News",
+            "href": "https://www.wipro.com/newsroom/"
+           },
+           {
+            "text": "Partner Ecosystem",
+            "href": "https://www.wipro.com/partner-ecosystem/"
+           },
+           {
+            "text": "Privacy at Wipro",
+            "href": "https://www.wipro.com/about-us/privacy-at-wipro/"
+           },
+           {
+            "text": "Supplier Diversity",
+            "href": "https://www.wipro.com/about-us/supplier-diversity/"
+           },
+           {
+            "text": "Wipro Innovation Network",
+            "href": "https://www.wipro.com/innovation/"
+           },
+           {
+            "text": "Wipro Ventures",
+            "href": "https://www.wipro.com/ventures/"
+           },
+           {
+            "text": "Wipro Wellbeing",
+            "href": "https://www.wipro.com/about-us/wipro-well-being/"
+           }
+          ],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [
+           "Back"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           360,
+           558
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "left",
+           "ms": 500,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "div.cmp-topnavmenuitem__dropdown-mob"
+          }
+         ],
+         "shot": "360-004-About-Wipro-click.png"
+        },
+        "key": null
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       }
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 80,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 80,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 80,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 80,
+     "position": "fixed",
+     "inView": true
+    }
+   ],
+   "states": 4,
+   "truncated": "request-budget",
+   "loads": 11,
+   "requests": 685,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "#accessNavigation",
+   "controls": [
+    {
+     "name": "",
+     "key": "",
+     "role": "link",
+     "kind": "link",
+     "sel": "#accessNavigation>div:nth-of-type(1)>a",
+     "href": "https://www.wipro.com/en/",
+     "expanded": null,
+     "rect": [
+      100,
+      23,
+      160,
+      64
+     ],
+     "actions": {}
+    },
+    {
+     "name": "What We Do",
+     "key": "what we do",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#globalnavigation-59c8604c32>div:nth-of-type(1)>div>div:nth-of-type(1)>div:nth-of-type(1)",
+     "expanded": "false",
+     "rect": [
+      399,
+      40,
+      129,
+      30
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Applications",
+          "href": "https://www.wipro.com/applications/"
+         },
+         {
+          "text": "Wipro Intelligence",
+          "href": "https://www.wipro.com/wipro-intelligence/"
+         },
+         {
+          "text": "Business Process Services",
+          "href": "https://www.wipro.com/business-process/"
+         },
+         {
+          "text": "Cloud",
+          "href": "https://www.wipro.com/cloud/"
+         },
+         {
+          "text": "Consulting",
+          "href": "https://www.wipro.com/consulting/"
+         },
+         {
+          "text": "Cybersecurity",
+          "href": "https://www.wipro.com/cybersecurity/"
+         },
+         {
+          "text": "Data & Analytics",
+          "href": "https://www.wipro.com/analytics/"
+         },
+         {
+          "text": "Digital Experiences",
+          "href": "https://www.wipro.com/digital/"
+         },
+         {
+          "text": "Engineering",
+          "href": "https://www.wipro.com/engineering/"
+         },
+         {
+          "text": "Global Capability Centers",
+          "href": "https://www.wipro.com/global-capability-centre/wipro-gcc/"
+         },
+         {
+          "text": "Sustainability",
+          "href": "https://www.wipro.com/sustainability/"
+         },
+         {
+          "text": "Healthcare",
+          "href": "https://www.wipro.com/healthcare/"
+         },
+         {
+          "text": "Hi-Tech",
+          "href": "https://www.wipro.com/hi-tech/"
+         },
+         {
+          "text": "Life Sciences & Pharma",
+          "href": "https://www.wipro.com/pharmaceutical-and-life-sciences/"
+         },
+         {
+          "text": "Medical Devices",
+          "href": "https://www.wipro.com/medical-devices/"
+         },
+         {
+          "text": "Platforms, Software Products and Gaming",
+          "href": "https://www.wipro.com/platforms-and-software-products/"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         208,
+         100,
+         1024,
+         644
+        ]
+       },
+       "expanded": "false",
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "img.cmp-topnavmenuitem__title-arrow"
+        }
+       ],
+       "shot": "1440-001-What-We-Do-hover.png"
+      },
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Applications",
+          "href": "https://www.wipro.com/applications/"
+         },
+         {
+          "text": "Wipro Intelligence",
+          "href": "https://www.wipro.com/wipro-intelligence/"
+         },
+         {
+          "text": "Business Process Services",
+          "href": "https://www.wipro.com/business-process/"
+         },
+         {
+          "text": "Cloud",
+          "href": "https://www.wipro.com/cloud/"
+         },
+         {
+          "text": "Consulting",
+          "href": "https://www.wipro.com/consulting/"
+         },
+         {
+          "text": "Cybersecurity",
+          "href": "https://www.wipro.com/cybersecurity/"
+         },
+         {
+          "text": "Data & Analytics",
+          "href": "https://www.wipro.com/analytics/"
+         },
+         {
+          "text": "Digital Experiences",
+          "href": "https://www.wipro.com/digital/"
+         },
+         {
+          "text": "Engineering",
+          "href": "https://www.wipro.com/engineering/"
+         },
+         {
+          "text": "Global Capability Centers",
+          "href": "https://www.wipro.com/global-capability-centre/wipro-gcc/"
+         },
+         {
+          "text": "Sustainability",
+          "href": "https://www.wipro.com/sustainability/"
+         },
+         {
+          "text": "Healthcare",
+          "href": "https://www.wipro.com/healthcare/"
+         },
+         {
+          "text": "Hi-Tech",
+          "href": "https://www.wipro.com/hi-tech/"
+         },
+         {
+          "text": "Life Sciences & Pharma",
+          "href": "https://www.wipro.com/pharmaceutical-and-life-sciences/"
+         },
+         {
+          "text": "Medical Devices",
+          "href": "https://www.wipro.com/medical-devices/"
+         },
+         {
+          "text": "Platforms, Software Products and Gaming",
+          "href": "https://www.wipro.com/platforms-and-software-products/"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         208,
+         100,
+         1024,
+         644
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "img.cmp-topnavmenuitem__title-arrow"
+        }
+       ],
+       "shot": "1440-002-What-We-Do-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Applications",
+          "href": "https://www.wipro.com/applications/"
+         },
+         {
+          "text": "Wipro Intelligence",
+          "href": "https://www.wipro.com/wipro-intelligence/"
+         },
+         {
+          "text": "Business Process Services",
+          "href": "https://www.wipro.com/business-process/"
+         },
+         {
+          "text": "Cloud",
+          "href": "https://www.wipro.com/cloud/"
+         },
+         {
+          "text": "Consulting",
+          "href": "https://www.wipro.com/consulting/"
+         },
+         {
+          "text": "Cybersecurity",
+          "href": "https://www.wipro.com/cybersecurity/"
+         },
+         {
+          "text": "Data & Analytics",
+          "href": "https://www.wipro.com/analytics/"
+         },
+         {
+          "text": "Digital Experiences",
+          "href": "https://www.wipro.com/digital/"
+         },
+         {
+          "text": "Engineering",
+          "href": "https://www.wipro.com/engineering/"
+         },
+         {
+          "text": "Global Capability Centers",
+          "href": "https://www.wipro.com/global-capability-centre/wipro-gcc/"
+         },
+         {
+          "text": "Sustainability",
+          "href": "https://www.wipro.com/sustainability/"
+         },
+         {
+          "text": "Healthcare",
+          "href": "https://www.wipro.com/healthcare/"
+         },
+         {
+          "text": "Hi-Tech",
+          "href": "https://www.wipro.com/hi-tech/"
+         },
+         {
+          "text": "Life Sciences & Pharma",
+          "href": "https://www.wipro.com/pharmaceutical-and-life-sciences/"
+         },
+         {
+          "text": "Medical Devices",
+          "href": "https://www.wipro.com/medical-devices/"
+         },
+         {
+          "text": "Platforms, Software Products and Gaming",
+          "href": "https://www.wipro.com/platforms-and-software-products/"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         208,
+         100,
+         1024,
+         644
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-003-What-We-Do-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": false
+     },
+     "children": []
+    },
+    {
+     "name": "What We Think",
+     "key": "what we think",
+     "role": "link",
+     "kind": "link",
+     "sel": "#globalnavigation-59c8604c32>div:nth-of-type(2)>div>div:nth-of-type(1)>a",
+     "href": "https://www.wipro.com/what-we-think/",
+     "expanded": null,
+     "rect": [
+      574,
+      40,
+      132,
+      30
+     ],
+     "actions": {}
+    },
+    {
+     "name": "About Wipro",
+     "key": "about wipro",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#globalnavigation-59c8604c32>div:nth-of-type(3)>div>div:nth-of-type(1)>div:nth-of-type(1)",
+     "expanded": "false",
+     "rect": [
+      751,
+      40,
+      129,
+      30
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "About Us",
+          "href": "https://www.wipro.com/about-us/"
+         },
+         {
+          "text": "Analyst Speak",
+          "href": "https://www.wipro.com/analyst-speak/"
+         },
+         {
+          "text": "Awards and Recognitions",
+          "href": "https://www.wipro.com/about-us/awards-and-recognitions/"
+         },
+         {
+          "text": "Case Studies",
+          "href": "https://www.wipro.com/case-studies/"
+         },
+         {
+          "text": "Corporate Sustainability",
+          "href": "https://www.wipro.com/corporate-sustainability/"
+         },
+         {
+          "text": "Events",
+          "href": "https://www.wipro.com/events/"
+         },
+         {
+          "text": "Inclusion and Belonging",
+          "href": "https://www.wipro.com/about-us/inclusion-and-belonging/"
+         },
+         {
+          "text": "Investors",
+          "href": "https://www.wipro.com/investors/"
+         },
+         {
+          "text": "Leadership",
+          "href": "https://www.wipro.com/leadership/"
+         },
+         {
+          "text": "Locations",
+          "href": "https://www.wipro.com/locations/"
+         },
+         {
+          "text": "News",
+          "href": "https://www.wipro.com/newsroom/"
+         },
+         {
+          "text": "Partner Ecosystem",
+          "href": "https://www.wipro.com/partner-ecosystem/"
+         },
+         {
+          "text": "Privacy at Wipro",
+          "href": "https://www.wipro.com/about-us/privacy-at-wipro/"
+         },
+         {
+          "text": "Supplier Diversity",
+          "href": "https://www.wipro.com/about-us/supplier-diversity/"
+         },
+         {
+          "text": "Wipro Innovation Network",
+          "href": "https://www.wipro.com/innovation/"
+         },
+         {
+          "text": "Wipro Ventures",
+          "href": "https://www.wipro.com/ventures/"
+         },
+         {
+          "text": "Wipro Wellbeing",
+          "href": "https://www.wipro.com/about-us/wipro-well-being/"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         208,
+         100,
+         1024,
+         392
+        ]
+       },
+       "expanded": "false",
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "img.cmp-topnavmenuitem__title-arrow"
+        }
+       ],
+       "shot": "1440-004-About-Wipro-hover.png"
+      },
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "About Us",
+          "href": "https://www.wipro.com/about-us/"
+         },
+         {
+          "text": "Analyst Speak",
+          "href": "https://www.wipro.com/analyst-speak/"
+         },
+         {
+          "text": "Awards and Recognitions",
+          "href": "https://www.wipro.com/about-us/awards-and-recognitions/"
+         },
+         {
+          "text": "Case Studies",
+          "href": "https://www.wipro.com/case-studies/"
+         },
+         {
+          "text": "Corporate Sustainability",
+          "href": "https://www.wipro.com/corporate-sustainability/"
+         },
+         {
+          "text": "Events",
+          "href": "https://www.wipro.com/events/"
+         },
+         {
+          "text": "Inclusion and Belonging",
+          "href": "https://www.wipro.com/about-us/inclusion-and-belonging/"
+         },
+         {
+          "text": "Investors",
+          "href": "https://www.wipro.com/investors/"
+         },
+         {
+          "text": "Leadership",
+          "href": "https://www.wipro.com/leadership/"
+         },
+         {
+          "text": "Locations",
+          "href": "https://www.wipro.com/locations/"
+         },
+         {
+          "text": "News",
+          "href": "https://www.wipro.com/newsroom/"
+         },
+         {
+          "text": "Partner Ecosystem",
+          "href": "https://www.wipro.com/partner-ecosystem/"
+         },
+         {
+          "text": "Privacy at Wipro",
+          "href": "https://www.wipro.com/about-us/privacy-at-wipro/"
+         },
+         {
+          "text": "Supplier Diversity",
+          "href": "https://www.wipro.com/about-us/supplier-diversity/"
+         },
+         {
+          "text": "Wipro Innovation Network",
+          "href": "https://www.wipro.com/innovation/"
+         },
+         {
+          "text": "Wipro Ventures",
+          "href": "https://www.wipro.com/ventures/"
+         },
+         {
+          "text": "Wipro Wellbeing",
+          "href": "https://www.wipro.com/about-us/wipro-well-being/"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         208,
+         100,
+         1024,
+         392
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "img.cmp-topnavmenuitem__title-arrow"
+        }
+       ],
+       "shot": "1440-005-About-Wipro-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "About Us",
+          "href": "https://www.wipro.com/about-us/"
+         },
+         {
+          "text": "Analyst Speak",
+          "href": "https://www.wipro.com/analyst-speak/"
+         },
+         {
+          "text": "Awards and Recognitions",
+          "href": "https://www.wipro.com/about-us/awards-and-recognitions/"
+         },
+         {
+          "text": "Case Studies",
+          "href": "https://www.wipro.com/case-studies/"
+         },
+         {
+          "text": "Corporate Sustainability",
+          "href": "https://www.wipro.com/corporate-sustainability/"
+         },
+         {
+          "text": "Events",
+          "href": "https://www.wipro.com/events/"
+         },
+         {
+          "text": "Inclusion and Belonging",
+          "href": "https://www.wipro.com/about-us/inclusion-and-belonging/"
+         },
+         {
+          "text": "Investors",
+          "href": "https://www.wipro.com/investors/"
+         },
+         {
+          "text": "Leadership",
+          "href": "https://www.wipro.com/leadership/"
+         },
+         {
+          "text": "Locations",
+          "href": "https://www.wipro.com/locations/"
+         },
+         {
+          "text": "News",
+          "href": "https://www.wipro.com/newsroom/"
+         },
+         {
+          "text": "Partner Ecosystem",
+          "href": "https://www.wipro.com/partner-ecosystem/"
+         },
+         {
+          "text": "Privacy at Wipro",
+          "href": "https://www.wipro.com/about-us/privacy-at-wipro/"
+         },
+         {
+          "text": "Supplier Diversity",
+          "href": "https://www.wipro.com/about-us/supplier-diversity/"
+         },
+         {
+          "text": "Wipro Innovation Network",
+          "href": "https://www.wipro.com/innovation/"
+         },
+         {
+          "text": "Wipro Ventures",
+          "href": "https://www.wipro.com/ventures/"
+         },
+         {
+          "text": "Wipro Wellbeing",
+          "href": "https://www.wipro.com/about-us/wipro-well-being/"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         208,
+         100,
+         1024,
+         392
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-006-About-Wipro-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": false
+     },
+     "children": []
+    },
+    {
+     "name": "Careers",
+     "key": "careers",
+     "role": "link",
+     "kind": "link",
+     "sel": "#globalnavigation-59c8604c32>div:nth-of-type(4)>div>div:nth-of-type(1)>a",
+     "href": "https://careers.wipro.com/",
+     "expanded": null,
+     "rect": [
+      926,
+      40,
+      70,
+      30
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Contact Us",
+     "key": "contact us",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#globalnavigation-59c8604c32>div:nth-of-type(5)>div>div:nth-of-type(1)>a",
+     "expanded": null,
+     "rect": [
+      1041,
+      40,
+      97,
+      30
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": false,
+       "hides": 41
+      },
+      "key": {
+       "opened": false,
+       "hides": 41
+      }
+     }
+    },
+    {
+     "name": "EN",
+     "key": "en",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#accessNavigation>div:nth-of-type(3)>div>div:nth-of-type(2)>div:nth-of-type(1)>button",
+     "expanded": "false",
+     "rect": [
+      1266,
+      46,
+      85,
+      29
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Africa",
+          "href": "https://www.wipro.com/en-africa/"
+         }
+        ],
+        "headings": [
+         "Europe ›",
+         "Americas ›",
+         "Asia & Pacific ›",
+         "India & Middle East ›",
+         "Africa"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         956,
+         110,
+         340,
+         358
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "img.cmp-globalnavigation__geo-arrow"
+        }
+       ],
+       "shot": "1440-007-EN-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Africa",
+          "href": "https://www.wipro.com/en-africa/"
+         }
+        ],
+        "headings": [
+         "Europe ›",
+         "Americas ›",
+         "Asia & Pacific ›",
+         "India & Middle East ›",
+         "Africa"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         956,
+         110,
+         340,
+         358
+        ]
+       },
+       "expanded": "false",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "img.cmp-globalnavigation__geo-arrow"
+        }
+       ],
+       "shot": "1440-008-EN-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Europe ›",
+       "key": "europe",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#geoMenu>div>div:nth-of-type(1)>div:nth-of-type(1)",
+       "expanded": "false",
+       "rect": [
+        961,
+        115,
+        330,
+        70
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "en",
+            "href": "https://www.wipro.com/en-benelux/"
+           },
+           {
+            "text": "en",
+            "href": "https://www.wipro.com/en-EU/"
+           },
+           {
+            "text": "de",
+            "href": "https://www.wipro.com/de-EU/"
+           },
+           {
+            "text": "en",
+            "href": "https://www.wipro.com/en-DE/"
+           },
+           {
+            "text": "de",
+            "href": "https://www.wipro.com/de-DE/"
+           },
+           {
+            "text": "en",
+            "href": "https://www.wipro.com/en-nordic/"
+           },
+           {
+            "text": "en",
+            "href": "https://www.wipro.com/en-Southern-EU/"
+           },
+           {
+            "text": "fr",
+            "href": "https://www.wipro.com/fr-Southern-EU/"
+           },
+           {
+            "text": "en",
+            "href": "https://www.wipro.com/en-CH/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "‹ Back To Regions"
+          ],
+          "options": 0,
+          "rect": [
+           956,
+           110,
+           340,
+           360
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-009-Europe--click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "en",
+            "href": "https://www.wipro.com/en-benelux/"
+           },
+           {
+            "text": "en",
+            "href": "https://www.wipro.com/en-EU/"
+           },
+           {
+            "text": "de",
+            "href": "https://www.wipro.com/de-EU/"
+           },
+           {
+            "text": "en",
+            "href": "https://www.wipro.com/en-DE/"
+           },
+           {
+            "text": "de",
+            "href": "https://www.wipro.com/de-DE/"
+           },
+           {
+            "text": "en",
+            "href": "https://www.wipro.com/en-nordic/"
+           },
+           {
+            "text": "en",
+            "href": "https://www.wipro.com/en-Southern-EU/"
+           },
+           {
+            "text": "fr",
+            "href": "https://www.wipro.com/fr-Southern-EU/"
+           },
+           {
+            "text": "en",
+            "href": "https://www.wipro.com/en-CH/"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "‹ Back To Regions"
+          ],
+          "options": 0,
+          "rect": [
+           956,
+           110,
+           340,
+           360
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "1440-010-Europe--key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "‹ Back To Regions",
+         "key": "back to regions",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#geo-menu-Europe>div:nth-of-type(2)>button",
+         "expanded": null,
+         "rect": [
+          971,
+          125,
+          150,
+          29
+         ],
+         "actions": {
+          "hover": null
+         },
+         "partial": "request-budget"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 110,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 110,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 110,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 110,
+     "position": "fixed",
+     "inView": true
+    }
+   ],
+   "states": 10,
+   "truncated": "request-budget",
+   "loads": 11,
+   "requests": 706,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": null
+}

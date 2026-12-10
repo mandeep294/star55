@@ -1,0 +1,240 @@
+/* contact-form — stardust/prototypes/index.css § statement + § contact form; mobile first */
+
+/* the section head: the statement paragraph authored above the widget */
+.contact-form-container .default-content-wrapper {
+  padding: 21.67px 20px 0;
+  text-align: center;
+}
+
+.contact-form-container .default-content-wrapper p {
+  margin: 0;
+  color: #000;
+  font-family: var(--pnsb);
+  font-size: 19px;
+  line-height: 20.9px;
+  letter-spacing: -0.19px;
+}
+
+/* source: ≤ 834 portrait drops the editorial line breaks */
+.contact-form-container .default-content-wrapper p br {
+  display: none;
+}
+
+.contact-form-container .default-content-wrapper.reveal {
+  opacity: 0;
+  transform: translate(0, 100px);
+  transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+}
+
+.contact-form-container .default-content-wrapper.reveal.animate {
+  opacity: 1;
+  transform: none;
+}
+
+.contact-form {
+  padding: 25px 10px 55px;
+  background: #fff;
+}
+
+.contact-form .contact-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.contact-form .contact-fields {
+  width: calc(100% - 49px);
+  margin: 0 auto;
+  padding-top: 0;
+  color: #333;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  line-height: 19.5px;
+}
+
+.contact-form .contact-row {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 75px;
+  padding-bottom: 5px;
+}
+
+.contact-form .contact-label,
+.contact-form .contact-check .contact-label {
+  display: none;
+}
+
+.contact-form .contact-row input,
+.contact-form .contact-row select,
+.contact-form .contact-row textarea {
+  display: block;
+  width: 100%;
+  margin: 10px auto;
+  padding: 10px 15px;
+  border: 1px solid var(--field-border);
+  border-radius: 10px;
+  background: #fff;
+  color: #000;
+  font-family: var(--pn);
+  font-size: 18px;
+  line-height: 23.4px;
+}
+
+.contact-form .contact-row input {
+  height: 50px;
+}
+
+.contact-form .contact-row input::placeholder,
+.contact-form .contact-row textarea::placeholder {
+  color: #000;
+  opacity: 1;
+}
+
+.contact-form .contact-row select {
+  height: 50px;
+  appearance: none;
+  background: #fff url('/images/arrow-down-bk.png') no-repeat 100% 50%;
+  color: #333;
+  font-size: 16px;
+  line-height: 20.8px;
+}
+
+.contact-form .contact-row-message {
+  height: auto;
+  margin-top: 5px;
+  padding-bottom: 0;
+}
+
+.contact-form .contact-row textarea {
+  height: 155px;
+  padding: 20px 15px 10px;
+  resize: vertical;
+}
+
+.contact-form .contact-check {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 262px;
+  margin: 5px auto 0;
+  padding: 3.9px;
+  border: 1px solid transparent;
+}
+
+.contact-form .contact-check input {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  margin: 0;
+  opacity: 0;
+}
+
+.contact-form .contact-check label {
+  display: block;
+  margin: 1.2px 0 7.2px 18px;
+  padding-right: 20px;
+  color: #000;
+  font-family: var(--pn);
+  font-size: 12px;
+  line-height: 14px;
+  user-select: none;
+}
+
+.contact-form .contact-check label::before {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  margin-left: -18px;
+  border: 1px solid #aeb0b6;
+  background: #fff;
+}
+
+.contact-form .contact-check input:checked + label::before {
+  content: "\2713";
+  color: #000;
+  font: 12px/12px Arial, sans-serif;
+  text-align: center;
+}
+
+.contact-form .contact-check input:focus-visible + label::before {
+  border-color: #888;
+}
+
+.contact-form .contact-check a:any-link {
+  white-space: nowrap;
+}
+
+.contact-form .contact-submit {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  height: 60px;
+  margin-top: 10px;
+}
+
+.contact-form .contact-submit button {
+  width: 160px;
+  height: 60px;
+  padding: 12px 50px;
+  border: 1px solid var(--button-dark);
+  border-radius: 53px;
+  background: var(--button-dark);
+  color: #fff;
+  font-family: var(--pn);
+  font-size: 16px;
+  line-height: 18px;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+
+.contact-form .contact-optout {
+  width: 270px;
+  margin: 20px auto 0;
+  color: #000;
+  font-family: Roboto, Arimo, sans-serif;
+  font-size: 13px;
+  line-height: 19.5px;
+  text-align: center;
+}
+
+.contact-form .contact-optout a:any-link {
+  text-decoration: underline;
+}
+
+@media (width >= 769px) {
+  .contact-form-container .default-content-wrapper {
+    padding: 65px 72px 10px;
+  }
+
+  .contact-form-container .default-content-wrapper p {
+    font-size: 38px;
+    line-height: 41.8px;
+    letter-spacing: -0.38px;
+  }
+
+  .contact-form .contact-fields {
+    width: 648px;
+    padding-top: 26px;
+  }
+
+  .contact-form .contact-row input,
+  .contact-form .contact-row select,
+  .contact-form .contact-row textarea {
+    width: 80%;
+  }
+
+  .contact-form .contact-check {
+    width: 467px;
+  }
+
+  .contact-form .contact-optout {
+    width: 260px;
+  }
+}
+
+@media (width >= 835px), (orientation: landscape) {
+  .contact-form-container .default-content-wrapper p br {
+    display: inline;
+  }
+}

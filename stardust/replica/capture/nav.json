@@ -1,0 +1,604 @@
+{
+ "nav": [
+  {
+   "label": "What We Do",
+   "href": null,
+   "sections": [
+    {
+     "title": "Services",
+     "items": [
+      {
+       "label": "Applications",
+       "href": "/applications/"
+      },
+      {
+       "label": "Wipro Intelligence",
+       "href": "/wipro-intelligence/"
+      },
+      {
+       "label": "Business Process Services",
+       "href": "/business-process/"
+      },
+      {
+       "label": "Cloud",
+       "href": "/cloud/"
+      },
+      {
+       "label": "Consulting",
+       "href": "/consulting/"
+      },
+      {
+       "label": "Cybersecurity",
+       "href": "/cybersecurity/"
+      },
+      {
+       "label": "Data & Analytics",
+       "href": "/analytics/"
+      },
+      {
+       "label": "Digital Experiences",
+       "href": "/digital/"
+      },
+      {
+       "label": "Engineering",
+       "href": "/engineering/"
+      },
+      {
+       "label": "Global Capability Centers",
+       "href": "/global-capability-centre/wipro-gcc/"
+      },
+      {
+       "label": "Sustainability",
+       "href": "/sustainability/"
+      }
+     ]
+    },
+    {
+     "title": "Industries",
+     "items": [
+      {
+       "label": "Banking & Financial Services ›",
+       "items": [
+        {
+         "label": "Banking",
+         "href": "/banking/"
+        },
+        {
+         "label": "Capital Markets",
+         "href": "/capital-markets/"
+        },
+        {
+         "label": "Insurance",
+         "href": "/insurance/"
+        }
+       ]
+      },
+      {
+       "label": "Comms, Media & Information Services ›",
+       "items": [
+        {
+         "label": "Communications",
+         "href": "/communications/"
+        },
+        {
+         "label": "Media & Info Services",
+         "href": "/new-age-media/"
+        }
+       ]
+      },
+      {
+       "label": "Consumer ›",
+       "items": [
+        {
+         "label": "Consumer Packaged Goods",
+         "href": "/consumer-packaged-goods/"
+        },
+        {
+         "label": "Education",
+         "href": "/education/"
+        },
+        {
+         "label": "Professional Services",
+         "href": "/professional-services/"
+        },
+        {
+         "label": "Public Sector",
+         "href": "/public-sector/"
+        },
+        {
+         "label": "Retail",
+         "href": "/retail/"
+        },
+        {
+         "label": "Travel, Transportation, Hospitality and Services",
+         "href": "/travel-and-transportation/"
+        }
+       ]
+      },
+      {
+       "label": "Energy, Manufacturing and Resources ›",
+       "items": [
+        {
+         "label": "Aerospace & Defense",
+         "href": "/aerospace-and-defense/"
+        },
+        {
+         "label": "Automotive",
+         "href": "/automotive/"
+        },
+        {
+         "label": "Engineering Construction Operations",
+         "href": "/engineering-construction-operations/"
+        },
+        {
+         "label": "Industrial & Process Manufacturing",
+         "href": "/process-and-industrial-manufacturing/"
+        },
+        {
+         "label": "Natural Resources",
+         "href": "/natural-resources/"
+        },
+        {
+         "label": "Oil & Gas",
+         "href": "/oil-and-gas/"
+        },
+        {
+         "label": "Utilities",
+         "href": "/utilities/"
+        }
+       ]
+      },
+      {
+       "label": "Technology Products and Services ›",
+       "items": [
+        {
+         "label": "Network & Edge Providers",
+         "href": "/network-edge-providers/"
+        }
+       ]
+      },
+      {
+       "label": "Healthcare",
+       "href": "/healthcare/"
+      },
+      {
+       "label": "Hi-Tech",
+       "href": "/hi-tech/"
+      },
+      {
+       "label": "Life Sciences & Pharma",
+       "href": "/pharmaceutical-and-life-sciences/"
+      },
+      {
+       "label": "Medical Devices",
+       "href": "/medical-devices/"
+      },
+      {
+       "label": "Platforms, Software Products and Gaming",
+       "href": "/platforms-and-software-products/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "What We Think",
+   "href": "/what-we-think/",
+   "sections": [],
+   "dropdownTitle": null
+  },
+  {
+   "label": "About Wipro",
+   "href": null,
+   "sections": [
+    {
+     "title": "",
+     "items": [
+      {
+       "label": "About Us",
+       "href": "/about-us/"
+      },
+      {
+       "label": "Analyst Speak",
+       "href": "/analyst-speak/"
+      },
+      {
+       "label": "Awards and Recognitions",
+       "href": "/about-us/awards-and-recognitions/"
+      },
+      {
+       "label": "Case Studies",
+       "href": "/case-studies/"
+      },
+      {
+       "label": "Corporate Sustainability",
+       "href": "/corporate-sustainability/"
+      },
+      {
+       "label": "Events",
+       "href": "/events/"
+      }
+     ]
+    },
+    {
+     "title": "",
+     "items": [
+      {
+       "label": "Inclusion and Belonging",
+       "href": "/about-us/inclusion-and-belonging/"
+      },
+      {
+       "label": "Investors",
+       "href": "/investors/"
+      },
+      {
+       "label": "Leadership",
+       "href": "/leadership/"
+      },
+      {
+       "label": "Locations",
+       "href": "/locations/"
+      },
+      {
+       "label": "News",
+       "href": "/newsroom/"
+      },
+      {
+       "label": "Partner Ecosystem",
+       "href": "/partner-ecosystem/"
+      }
+     ]
+    },
+    {
+     "title": "",
+     "items": [
+      {
+       "label": "Privacy at Wipro",
+       "href": "/about-us/privacy-at-wipro/"
+      },
+      {
+       "label": "Supplier Diversity",
+       "href": "/about-us/supplier-diversity/"
+      },
+      {
+       "label": "Wipro Innovation Network",
+       "href": "/innovation/"
+      },
+      {
+       "label": "Wipro Ventures",
+       "href": "/ventures/"
+      },
+      {
+       "label": "Wipro Wellbeing",
+       "href": "/about-us/wipro-well-being/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Careers",
+   "href": "https://careers.wipro.com",
+   "sections": [],
+   "dropdownTitle": null
+  },
+  {
+   "label": "Contact Us",
+   "href": "#contactUs",
+   "sections": [],
+   "dropdownTitle": null
+  }
+ ],
+ "mobGroups": [
+  "Applications",
+  "Wipro Intelligence",
+  "Business Process Services",
+  "Cloud",
+  "Consulting",
+  "Cybersecurity",
+  "Data & Analytics",
+  "Digital Experiences",
+  "Engineering",
+  "Global Capability Centers",
+  "Sustainability",
+  "Banking & Financial Services",
+  "Comms, Media & Information Services",
+  "Consumer",
+  "Energy, Manufacturing and Resources",
+  "Technology Products and Services",
+  "Healthcare",
+  "Hi-Tech",
+  "Life Sciences & Pharma",
+  "Medical Devices",
+  "Platforms, Software Products and Gaming",
+  "About Us",
+  "Analyst Speak",
+  "Awards and Recognitions",
+  "Case Studies",
+  "Corporate Sustainability",
+  "Events",
+  "Inclusion and Belonging",
+  "Investors",
+  "Leadership",
+  "Locations",
+  "News",
+  "Partner Ecosystem",
+  "Privacy at Wipro",
+  "Supplier Diversity",
+  "Wipro Innovation Network",
+  "Wipro Ventures",
+  "Wipro Wellbeing"
+ ],
+ "geo": {
+  "label": "EN",
+  "regions": [
+   {
+    "title": "Europe",
+    "countries": [
+     {
+      "name": "Benelux",
+      "links": [
+       {
+        "label": "en",
+        "href": "/en-benelux/"
+       }
+      ],
+      "sep": false
+     },
+     {
+      "name": "Europe",
+      "links": [
+       {
+        "label": "en",
+        "href": "/en-EU/"
+       },
+       {
+        "label": "de",
+        "href": "/de-EU/"
+       }
+      ],
+      "sep": true
+     },
+     {
+      "name": "Germany & Austria",
+      "links": [
+       {
+        "label": "en",
+        "href": "/en-DE/"
+       },
+       {
+        "label": "de",
+        "href": "/de-DE/"
+       }
+      ],
+      "sep": true
+     },
+     {
+      "name": "Nordic",
+      "links": [
+       {
+        "label": "en",
+        "href": "/en-nordic/"
+       }
+      ],
+      "sep": false
+     },
+     {
+      "name": "Southern Europe",
+      "links": [
+       {
+        "label": "en",
+        "href": "/en-Southern-EU/"
+       },
+       {
+        "label": "fr",
+        "href": "/fr-Southern-EU/"
+       }
+      ],
+      "sep": true
+     },
+     {
+      "name": "Switzerland",
+      "links": [
+       {
+        "label": "en",
+        "href": "/en-CH/"
+       }
+      ],
+      "sep": false
+     },
+     {
+      "name": "United Kingdom & Ireland",
+      "links": [
+       {
+        "label": "en",
+        "href": "/en-UKI/"
+       }
+      ],
+      "sep": false
+     }
+    ],
+    "direct": [],
+    "hasArrow": true
+   },
+   {
+    "title": "Americas",
+    "countries": [
+     {
+      "name": "Brazil",
+      "links": [
+       {
+        "label": "en",
+        "href": "/en-BR/"
+       },
+       {
+        "label": "pt",
+        "href": "/pt-BR/"
+       }
+      ],
+      "sep": true
+     },
+     {
+      "name": "Canada",
+      "links": [
+       {
+        "label": "en",
+        "href": "/en-CA/"
+       },
+       {
+        "label": "fr",
+        "href": "/fr-CA/"
+       }
+      ],
+      "sep": true
+     },
+     {
+      "name": "Latam",
+      "links": [
+       {
+        "label": "en",
+        "href": "/en-latam/"
+       }
+      ],
+      "sep": false
+     },
+     {
+      "name": "Mexico",
+      "links": [
+       {
+        "label": "en",
+        "href": "/en-MX/"
+       },
+       {
+        "label": "es",
+        "href": "/es-MX/"
+       }
+      ],
+      "sep": true
+     },
+     {
+      "name": "United States",
+      "links": [
+       {
+        "label": "en",
+        "href": "/en-US/"
+       }
+      ],
+      "sep": false
+     }
+    ],
+    "direct": [],
+    "hasArrow": true
+   },
+   {
+    "title": "Asia & Pacific",
+    "countries": [
+     {
+      "name": "Asean",
+      "links": [
+       {
+        "label": "en",
+        "href": "/en-asean/"
+       }
+      ],
+      "sep": false
+     },
+     {
+      "name": "Australia & New Zealand",
+      "links": [
+       {
+        "label": "en",
+        "href": "/en-ANZ/"
+       }
+      ],
+      "sep": false
+     },
+     {
+      "name": "China",
+      "links": [
+       {
+        "label": "en",
+        "href": "/en-CN/"
+       }
+      ],
+      "sep": false
+     },
+     {
+      "name": "Japan",
+      "links": [
+       {
+        "label": "ja",
+        "href": "/ja-JP/"
+       },
+       {
+        "label": "en",
+        "href": "/en-JP/"
+       }
+      ],
+      "sep": true
+     },
+     {
+      "name": "Korea",
+      "links": [
+       {
+        "label": "en",
+        "href": "/en-KR/"
+       }
+      ],
+      "sep": false
+     },
+     {
+      "name": "Taiwan",
+      "links": [
+       {
+        "label": "en",
+        "href": "/en-TW/"
+       }
+      ],
+      "sep": false
+     }
+    ],
+    "direct": [],
+    "hasArrow": true
+   },
+   {
+    "title": "India & Middle East",
+    "countries": [
+     {
+      "name": "India",
+      "links": [
+       {
+        "label": "en",
+        "href": "/en-IN/"
+       }
+      ],
+      "sep": false
+     },
+     {
+      "name": "Middle East",
+      "links": [
+       {
+        "label": "en",
+        "href": "/en-ME/"
+       }
+      ],
+      "sep": false
+     }
+    ],
+    "direct": [],
+    "hasArrow": true
+   },
+   {
+    "title": "Africa",
+    "countries": [],
+    "direct": [
+     {
+      "label": "Africa",
+      "href": "/en-africa/"
+     }
+    ],
+    "hasArrow": false
+   }
+  ]
+ }
+}

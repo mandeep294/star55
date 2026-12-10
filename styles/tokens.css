@@ -1,0 +1,22 @@
+/* Generated from design/tokens by design-tokens.mjs — edit design/tokens/tokens.json, never this file. */
+
+:root {
+  --pn: proxima-nova, arimo, sans-serif;
+  --pnr: proxima_novaregular, proxima-nova, arimo, sans-serif;
+  --pnsb: proxima_novasemibold, proxima-nova, arimo, sans-serif;
+  --pnb: proxima_novabold, proxima-nova, arimo, sans-serif;
+  --pnt: proxima_novathin, proxima-nova, arimo, sans-serif;
+  --text: #202020;
+  --purple: #2b0060;
+  --purple-ink: #372358;
+  --button-dark: #382356;
+  --footer-bg: #1b0056;
+  --field-border: #a1b2c4;
+  --nav-height: 81px;
+}
+
+@media (width >= 769px) {
+  :root {
+    --nav-height: 110px;
+  }
+}

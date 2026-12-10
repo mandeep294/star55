@@ -1,0 +1,85 @@
+{
+  "discovery": {
+    "fetchTechnique": "chromium-fallback",
+    "count": 1,
+    "selection": "pages",
+    "max": 1,
+    "concurrency": 4
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": {
+    "url": "https://www.wipro.com/content/dam/nexus/en/favicon.png",
+    "file": "assets/favicon.png"
+  },
+  "crawl": {
+    "failures": [
+      {
+        "url": "https://www.wipro.com/",
+        "slug": "index",
+        "errorClass": "Error",
+        "message": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
+        "at": "2026-12-10T10:27:57.728Z"
+      }
+    ],
+    "degraded": [],
+    "pageTimeoutMs": 60000
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "dynamicSurface": {
+    "pages": 0,
+    "pagesWithSameSiteData": 0,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 0,
+    "truncatedPages": 0,
+    "endpoints": [],
+    "thirdPartyScriptHosts": [],
+    "frameworkHints": [],
+    "globalState": [],
+    "formTargets": []
+  },
+  "runs": [
+    {
+      "at": "2026-12-09T09:09:25.805Z",
+      "discovery": {
+        "fetchTechnique": "chromium-fallback",
+        "count": 1,
+        "selection": "pages",
+        "max": 1,
+        "concurrency": 4
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "pageTimeoutMs": 60000
+      }
+    },
+    {
+      "at": "2026-12-10T10:27:57.746Z",
+      "discovery": {
+        "fetchTechnique": "chromium-fallback",
+        "count": 1,
+        "selection": "pages",
+        "max": 1,
+        "concurrency": 4
+      },
+      "crawl": {
+        "failures": [
+          {
+            "url": "https://www.wipro.com/",
+            "slug": "index",
+            "errorClass": "Error",
+            "message": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
+            "at": "2026-12-10T10:27:57.728Z"
+          }
+        ],
+        "degraded": [],
+        "pageTimeoutMs": 60000
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+✅ OpenFeature: resolved playwright-server-url flag (provider: GO Feature Flag, customerHash: ab99095b5c1acce3c86ec67d, url: ws://127.0.0.1:3200/) [reason: TARGETING_MATCH, errorCode: none] [environmentTier: experimental2, namespace: ns-team-adobe-aem-foundation--aem-experience-catalyst-bbf64df8]
+[live-session] WARNING: real Chrome (channel: chrome) failed to launch (EMA: no chrome channel on the remote Playwright server; its Chromium is used instead) — falling back to bundled Chromium (tier chromium-fallback); bot-managed origins may block this tier
+chrome-parity @ 1440px, tolerance 1px, font substitution roboto→arimo (±6%)
+  live:  https://www.wipro.com/ (live side from cache stardust/replica/gates/index-1440/chrome-live.json, probed 2026-12-09T09:12:52.692Z — delete the file to re-probe)
+  build: http://localhost:8791/index-proposed.html
+
+■ header: ✓ parity — 6 paired of 6/6 texts, 5/5 icons
+  region live:  header#accessNavigation.cmp-globalnavigation--801161509.cmp-globalnavigation-header — outermost <header>, box 0,0 1440×110; selector #accessNavigation
+  region build: header#accessNavigation.site-header — outermost <header>, box 0,0 1440×110; selector #accessNavigation
+
+■ footer: ✓ parity — 4 paired of 4/4 texts, 4/4 icons
+  region live:  footer — outermost <footer>, box 0,5378 1440×57; selector #footer-container > div:nth-of-type(1) > footer
+  region build: footer#accessFooter.site-footer — outermost <footer>, box 0,5378 1440×57; selector #accessFooter
+
+✓ chrome parity within tolerance — run crop-compare (pass bar item 5) to confirm in pixels.

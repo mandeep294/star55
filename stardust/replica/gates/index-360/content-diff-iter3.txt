@@ -1,0 +1,6 @@
+✅ OpenFeature: resolved playwright-server-url flag (provider: GO Feature Flag, customerHash: ab99095b5c1acce3c86ec67d, url: ws://127.0.0.1:3200/) [reason: TARGETING_MATCH, errorCode: none] [environmentTier: experimental2, namespace: ns-team-adobe-aem-foundation--aem-experience-catalyst-bbf64df8]
+[live-session] WARNING: real Chrome (channel: chrome) failed to launch (EMA: no chrome channel on the remote Playwright server; its Chromium is used instead) — falling back to bundled Chromium (tier chromium-fallback); bot-managed origins may block this tier
+[live-session] waiting to pace live navigations to www.wipro.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+[live-session] denial-page check skipped at https://www.wipro.com/: page.evaluate: page.waitForTimeout: page.evaluate: Target page, context or browser has been closed
+[live-session] WARNING: cannot save shared browser state for www.wipro.com: browserContext.storageState: page.evaluate: page.waitForTimeout: page.evaluate: Target page, context or browser has been closed
+content-diff error: page.waitForTimeout: browserContext.storageState: page.evaluate: page.waitForTimeout: page.evaluate: Target page, context or browser has been closed

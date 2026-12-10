@@ -1,0 +1,11 @@
+{
+  "runtime": "vanilla-eds",
+  "blockWrapperClass": "block",
+  "buttonClasses": ".button / .button.primary / .button.secondary / .button.accent, in p.button-wrapper",
+  "buttonization": "formatted-only",
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "emptySectionCollapse": true,
+  "widgets": "stock buildWidgetAutoBlocks + blocks/widget (a lone /widgets/ link becomes div.<stem>[data-block-name=widget])",
+  "localPreview": "aem up --html-folder content --prefer-plain-html: pages under /content/<path>; header/footer prefix /content to the fragment path on localhost only",
+  "verifiedFrom": ["scripts/scripts.js decorateButtons (requires <strong>/<em>)", "scripts/aem.js decorateBlock/wrapTextNodes", "rendered DOM at http://localhost:3000/content/index"]
+}

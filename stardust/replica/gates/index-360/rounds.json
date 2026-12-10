@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter6",
+          "at": "2026-12-10T11:11:02.722Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter7",
+          "at": "2026-12-10T11:13:31.886Z",
+          "verdict": "pass",
+          "kind": "fix"
+        }
+      ],
+      "decisions": []
+    }
+  },
+  "history": [
+    {
+      "stages": {
+        "prototype": {
+          "rounds": [
+            {
+              "label": "iter1",
+              "at": "2026-12-09T09:48:54.882Z",
+              "verdict": "fail",
+              "kind": "first"
+            },
+            {
+              "label": "iter2",
+              "at": "2026-12-09T10:04:52.953Z",
+              "verdict": "pass",
+              "kind": "fix"
+            },
+            {
+              "label": "iter3",
+              "at": "2026-12-09T10:06:32.870Z",
+              "verdict": "fail",
+              "kind": "fix"
+            },
+            {
+              "label": "iter4",
+              "at": "2026-12-09T10:09:35.770Z",
+              "verdict": "fail",
+              "kind": "fix"
+            }
+          ],
+          "decisions": [
+            {
+              "decision": "extend",
+              "reason": "iter3 FAIL came from probe ERRORs (browser closed: stardust/replica/gates/index-360/content-diff-iter3.txt), not a measured defect; pixel PASS held — one confirmation round",
+              "at": "2026-12-09T10:07:00.979Z",
+              "counted": 3
+            }
+          ]
+        }
+      },
+      "decision": {
+        "decision": "re-prototype",
+        "reason": "source changed 2026-12-10 (stardust/replica/capture/duo-live.json: two-column feature replaced); prototype updated to the current live content; owner decisions in stardust/replica/accepted.json",
+        "at": "2026-12-10T10:28:36.004Z",
+        "counted": 4,
+        "stage": "prototype"
+      }
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+[
+ {
+  "url": "https://www.wipro.com/etc.clientlibs/nexus/clientlib-videojs.lc-5eefd6d797f82f925b3e86d99e4216ca-lc.min.css",
+  "kind": "css",
+  "file": "stardust/current/assets/css/clientlib-videojs.lc-5eefd6d797f82f925b3e86d99e4216ca-lc.min.css",
+  "bytes": 40549,
+  "ct": "text/css;charset=utf-8"
+ },
+ {
+  "url": "https://www.wipro.com/etc.clientlibs/nexus/clientlib-foronly-globaltemplate.lc-2fe7e19875edac2f56624f0ca3840ead-lc.min.css",
+  "kind": "css",
+  "file": "stardust/current/assets/css/clientlib-foronly-globaltemplate.lc-2fe7e19875edac2f56624f0ca3840ead-lc.min.css",
+  "bytes": 167,
+  "ct": "text/css;charset=utf-8"
+ },
+ {
+  "url": "https://www.wipro.com/etc.clientlibs/nexus/clientlib-all.lc-31e8d37507587e1d1e34e2f9dfca2c43-lc.min.css",
+  "kind": "css",
+  "file": "stardust/current/assets/css/clientlib-all.lc-31e8d37507587e1d1e34e2f9dfca2c43-lc.min.css",
+  "bytes": 706961,
+  "ct": "text/css;charset=utf-8"
+ },
+ {
+  "url": "https://www.wipro.com/etc.clientlibs/wipro/clientlibs/clientlib-base.lc-5e7e9c2186af105173b6c90385b028ef-lc.min.css",
+  "kind": "css",
+  "file": "stardust/current/assets/css/clientlib-base.lc-5e7e9c2186af105173b6c90385b028ef-lc.min.css",
+  "bytes": 108676,
+  "ct": "text/css;charset=utf-8"
+ },
+ {
+  "url": "https://www.wipro.com/etc.clientlibs/wipro/clientlibs/clientlib-dependencies.lc-d41d8cd98f00b204e9800998ecf8427e-lc.min.css",
+  "kind": "css",
+  "file": "stardust/current/assets/css/clientlib-dependencies.lc-d41d8cd98f00b204e9800998ecf8427e-lc.min.css",
+  "bytes": 0,
+  "ct": "text/css;charset=utf-8"
+ },
+ {
+  "url": "https://www.wipro.com/etc.clientlibs/wipro/clientlibs/clientlib-site.lc-53cd4241e1f9016af9ef4518d31c23fd-lc.min.css",
+  "kind": "css",
+  "file": "stardust/current/assets/css/clientlib-site.lc-53cd4241e1f9016af9ef4518d31c23fd-lc.min.css",
+  "bytes": 258125,
+  "ct": "text/css;charset=utf-8"
+ },
+ {
+  "url": "https://www.wipro.com/content/dam/wipro/icons/angle-up.svg",
+  "kind": "media",
+  "file": "stardust/current/assets/media/angle-up.svg",
+  "bytes": 231,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "https://www.wipro.com/content/dam/wipro/social-icons/wipro_new_logo.svg",
+  "kind": "media",
+  "file": "stardust/current/assets/media/wipro_new_logo.svg",
+  "bytes": 3658,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "https://www.wipro.com/etc.clientlibs/nexus/clientlib-homepage-textandimage.lc-9ae5559b27f009f5e7eea737d9758b0b-lc.min.css",
+  "kind": "css",
+  "file": "stardust/current/assets/css/clientlib-homepage-textandimage.lc-9ae5559b27f009f5e7eea737d9758b0b-lc.min.css",
+  "bytes": 2854,
+  "ct": "text/css;charset=utf-8"
+ },
+ {
+  "url": "https://www.wipro.com/etc.clientlibs/nexus/clientlib-microsites.lc-2162b5caed7c89e9a1cbb13488488a27-lc.min.css",
+  "kind": "css",
+  "file": "stardust/current/assets/css/clientlib-microsites.lc-2162b5caed7c89e9a1cbb13488488a27-lc.min.css",
+  "bytes": 12152,
+  "ct": "text/css;charset=utf-8"
+ },
+ {
+  "url": "https://use.typekit.net/wrt3xlf.css",
+  "kind": "css",
+  "file": "stardust/current/assets/css/wrt3xlf.css",
+  "bytes": 34569,
+  "ct": "text/css;charset=utf-8"
+ },
+ {
+  "url": "https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css",
+  "kind": "css",
+  "file": "stardust/current/assets/css/font-awesome.min.css",
+  "bytes": 31000,
+  "ct": "text/css; charset=utf-8"
+ },
+ {
+  "url": "https://www.wipro.com/etc.clientlibs/nexus/clientlib-homepage-quicklinks.lc-204996149a802a78d3fc38453db6dbb3-lc.min.css",
+  "kind": "css",
+  "file": "stardust/current/assets/css/clientlib-homepage-quicklinks.lc-204996149a802a78d3fc38453db6dbb3-lc.min.css",
+  "bytes": 2884,
+  "ct": "text/css;charset=utf-8"
+ },
+ {
+  "url": "https://p.typekit.net/p.css?s=1&k=wrt3xlf&ht=tk&f=137.138.139.140.169.170.171.172.173.174.175.176.5474.5475.25136.25137.141.142.143.144.145.146.147.148.149.150.151.152.153.154.25138.25139.155.156.157.158.159.160.161.162.163.164.165.166.167.168.25140.25141&a=8173431&app=typekit&e=css",
+  "kind": "css",
+  "file": "stardust/current/assets/css/p.css",
+  "bytes": 5,
+  "ct": "text/css"
+ },
+ {
+  "url": "https://www.wipro.com/etc.clientlibs/nexus/clientlib-homepage-2-column.lc-d8538b61d4fded3f9114fbc8c1ee4f22-lc.min.css",
+  "kind": "css",
+  "file": "stardust/current/assets/css/clientlib-homepage-2-column.lc-d8538b61d4fded3f9114fbc8c1ee4f22-lc.min.css",
+  "bytes": 3344,
+  "ct": "text/css;charset=utf-8"
+ },
+ {
+  "url": "https://www.wipro.com/etc.clientlibs/nexus/clientlib-sustainability-text.lc-36ce4d87cf525f6e6dd279de62044ddc-lc.min.css",
+  "kind": "css",
+  "file": "stardust/current/assets/css/clientlib-sustainability-text.lc-36ce4d87cf525f6e6dd279de62044ddc-lc.min.css",
+  "bytes": 14532,
+  "ct": "text/css;charset=utf-8"
+ },
+ {
+  "url": "https://www.wipro.com/etc.clientlibs/nexus/clientlib-title-editable.lc-aa07ead758dcddb6d91be8297df69e1c-lc.min.css",
+  "kind": "css",
+  "file": "stardust/current/assets/css/clientlib-title-editable.lc-aa07ead758dcddb6d91be8297df69e1c-lc.min.css",
+  "bytes": 3696,
+  "ct": "text/css;charset=utf-8"
+ },
+ {
+  "url": "https://www.wipro.com/etc.clientlibs/nexus/clientlib-marketo-forms.lc-91b7faf09944e14da0dbc93573ad9c05-lc.min.css",
+  "kind": "css",
+  "file": "stardust/current/assets/css/clientlib-marketo-forms.lc-91b7faf09944e14da0dbc93573ad9c05-lc.min.css",
+  "bytes": 7741,
+  "ct": "text/css;charset=utf-8"
+ },
+ {
+  "url": "https://www.wipro.com/etc.clientlibs/nexus/clientlib-marketo-vertical.lc-b73da7b769198b506b25bcf409d7ccf3-lc.min.css",
+  "kind": "css",
+  "file": "stardust/current/assets/css/clientlib-marketo-vertical.lc-b73da7b769198b506b25bcf409d7ccf3-lc.min.css",
+  "bytes": 4128,
+  "ct": "text/css;charset=utf-8"
+ },
+ {
+  "url": "https://www.wipro.com/etc.clientlibs/nexus/clientlib-homepage-footer.lc-a23276967bc08e1d7b4f1d9a4ade10f6-lc.min.css",
+  "kind": "css",
+  "file": "stardust/current/assets/css/clientlib-homepage-footer.lc-a23276967bc08e1d7b4f1d9a4ade10f6-lc.min.css",
+  "bytes": 1202,
+  "ct": "text/css;charset=utf-8"
+ },
+ {
+  "url": "https://www.wipro.com/content/dam/nexus/en/icon-Instagram.png",
+  "kind": "media",
+  "file": "stardust/current/assets/media/icon-Instagram.png",
+  "bytes": 3895,
+  "ct": "image/png"
+ },
+ {
+  "url": "https://www.wipro.com/content/dam/nexus/en/en-new-banner-450x525.jpg",
+  "kind": "media",
+  "file": "stardust/current/assets/media/en-new-banner-450x525.jpg",
+  "bytes": 30916,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "https://www.wipro.com/content/dam/nexus/en/icon-youtube.png",
+  "kind": "media",
+  "file": "stardust/current/assets/media/icon-youtube.png",
+  "bytes": 3442,
+  "ct": "image/png"
+ },
+ {
+  "url": "https://www.wipro.com/content/dam/nexus/en/wipro-intelligence/tal-proof-3-960x721px.jpg",
+  "kind": "media",
+  "file": "stardust/current/assets/media/tal-proof-3-960x721px.jpg",
+  "bytes": 139766,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "https://www.wipro.com/content/dam/wipro/social-icons/linkedin.svg",
+  "kind": "media",
+  "file": "stardust/current/assets/media/linkedin.svg",
+  "bytes": 602,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "https://www.wipro.com/content/dam/nexus/images/share-icons/share-icon.png",
+  "kind": "media",
+  "file": "stardust/current/assets/media/share-icon.png",
+  "bytes": 3241,
+  "ct": "image/png"
+ },
+ {
+  "url": "https://www.wipro.com/content/dam/nexus/en/icon-linkedin.png",
+  "kind": "media",
+  "file": "stardust/current/assets/media/icon-linkedin.png",
+  "bytes": 5833,
+  "ct": "image/png"
+ },
+ {
+  "url": "https://www.wipro.com/content/dam/nexus/en/country-flag/flag_none.svg",
+  "kind": "media",
+  "file": "stardust/current/assets/media/flag_none.svg",
+  "bytes": 1988,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "https://www.wipro.com/content/dam/wipro/social-icons/instagram.svg",
+  "kind": "media",
+  "file": "stardust/current/assets/media/instagram.svg",
+  "bytes": 563,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "https://www.wipro.com/content/dam/nexus/images/pop-up/popup-close.png",
+  "kind": "media",
+  "file": "stardust/current/assets/media/popup-close.png",
+  "bytes": 2879,
+  "ct": "image/png"
+ },
+ {
+  "url": "https://www.wipro.com/content/dam/nexus/en/icon-facebook.png",
+  "kind": "media",
+  "file": "stardust/current/assets/media/icon-facebook.png",
+  "bytes": 3385,
+  "ct": "image/png"
+ },
+ {
+  "url": "https://www.wipro.com/content/dam/nexus/images/search/loading.gif",
+  "kind": "media",
+  "file": "stardust/current/assets/media/loading.gif",
+  "bytes": 33210,
+  "ct": "image/gif"
+ },
+ {
+  "url": "https://www.wipro.com/content/dam/nexus/images/search/popup-close-white.png",
+  "kind": "media",
+  "file": "stardust/current/assets/media/popup-close-white.png",
+  "bytes": 1276,
+  "ct": "image/png"
+ },
+ {
+  "url": "https://use.typekit.net/af/efe4a5/00000000000000007735e609/30/l?primer=f592e0a4b9356877842506ce344308576437e4f677d7c9b78ca2162e6cad991a&fvd=n4&v=3",
+  "kind": "fonts",
+  "file": "stardust/current/assets/fonts/proxima-nova-400.woff2",
+  "bytes": 76212,
+  "ct": "application/font-woff2"
+ },
+ {
+  "url": "https://use.typekit.net/af/23e139/00000000000000007735e605/30/l?primer=f592e0a4b9356877842506ce344308576437e4f677d7c9b78ca2162e6cad991a&fvd=n5&v=3",
+  "kind": "fonts",
+  "file": "stardust/current/assets/fonts/proxima-nova-500.woff2",
+  "bytes": 76896,
+  "ct": "application/font-woff2"
+ },
+ {
+  "url": "https://use.typekit.net/af/78aca8/00000000000000007735e60d/30/l?primer=f592e0a4b9356877842506ce344308576437e4f677d7c9b78ca2162e6cad991a&fvd=n6&v=3",
+  "kind": "fonts",
+  "file": "stardust/current/assets/fonts/proxima-nova-600.woff2",
+  "bytes": 76060,
+  "ct": "application/font-woff2"
+ },
+ {
+  "url": "https://www.wipro.com/content/dam/nexus/en/homepage-testimonial-1.jpg",
+  "kind": "media",
+  "file": "stardust/current/assets/media/homepage-testimonial-1.jpg",
+  "bytes": 92755,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "https://www.wipro.com/content/dam/nexus/en/service-lines/analytics/images/wip-home-tile-soha-960x810.jpg",
+  "kind": "media",
+  "file": "stardust/current/assets/media/wip-home-tile-soha-960x810.jpg",
+  "bytes": 53952,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "https://use.typekit.net/af/2555e1/00000000000000007735e603/30/l?primer=f592e0a4b9356877842506ce344308576437e4f677d7c9b78ca2162e6cad991a&fvd=n7&v=3",
+  "kind": "fonts",
+  "file": "stardust/current/assets/fonts/proxima-nova-700.woff2",
+  "bytes": 78988,
+  "ct": "application/font-woff2"
+ },
+ {
+  "url": "https://www.wipro.com/content/dam/nexus/en/homepage-testimonial-2.jpg",
+  "kind": "media",
+  "file": "stardust/current/assets/media/homepage-testimonial-2.jpg",
+  "bytes": 56369,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "https://s7ap1.scene7.com/is/image/wiprolimited/homepage-resource-949X800-1",
+  "kind": "media",
+  "file": "stardust/current/assets/media/homepage-resource-949X800-1.jpg",
+  "bytes": 87191,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "https://s7ap1.scene7.com/is/image/wiprolimited/homepage-resource-949X800-2",
+  "kind": "media",
+  "file": "stardust/current/assets/media/homepage-resource-949X800-2.jpg",
+  "bytes": 191393,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "https://s7ap1.scene7.com/is/image/wiprolimited/homepage-resource-949X800-4",
+  "kind": "media",
+  "file": "stardust/current/assets/media/homepage-resource-949X800-4.webp",
+  "bytes": 234992,
+  "ct": "image/webp"
+ },
+ {
+  "url": "https://s7ap1.scene7.com/is/image/wiprolimited/homepage-resource-949X800-5",
+  "kind": "media",
+  "file": "stardust/current/assets/media/homepage-resource-949X800-5.avif",
+  "bytes": 135426,
+  "ct": "image/avif"
+ },
+ {
+  "url": "https://s7ap1.scene7.com/is/image/wiprolimited/homepage-resource-949X800-3",
+  "kind": "media",
+  "file": "stardust/current/assets/media/homepage-resource-949X800-3.jpg",
+  "bytes": 183975,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "https://s7ap1.scene7.com/is/image/wiprolimited/homepage-resource-949X800-6",
+  "kind": "media",
+  "file": "stardust/current/assets/media/homepage-resource-949X800-6.jpg",
+  "bytes": 340549,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "https://www.wipro.com/content/dam/nexus/en/wipro-intelligence/proof-in-a-scoop-homepage-new.jpg",
+  "kind": "media",
+  "file": "stardust/current/assets/media/proof-in-a-scoop-homepage-new.jpg",
+  "bytes": 173415,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "https://www.wipro.com/content/dam/nexus/en/hp-quicktile-q2fy27-bc.jpg",
+  "kind": "media",
+  "file": "stardust/current/assets/media/hp-quicktile-q2fy27-bc.jpg",
+  "bytes": 160014,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "https://www.wipro.com/content/dam/nexus/en/Sustainabilityquicktile640x540.jpg",
+  "kind": "media",
+  "file": "stardust/current/assets/media/Sustainabilityquicktile640x540.jpg",
+  "bytes": 95337,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "https://www.wipro.com/content/dam/nexus/en/homepage-hfs.jpg",
+  "kind": "media",
+  "file": "stardust/current/assets/media/homepage-hfs.jpg",
+  "bytes": 58362,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "https://www.wipro.com/content/dam/nexus/en/state-of-agentic-ai-2026-home-page-960X810.jpg",
+  "kind": "media",
+  "file": "stardust/current/assets/media/state-of-agentic-ai-2026-home-page-960X810.jpg",
+  "bytes": 55238,
+  "ct": "image/jpeg"
+ },
+ {
+  "url": "https://app-ab39.marketo.com/js/forms2/css/forms2.css",
+  "kind": "css",
+  "file": "stardust/current/assets/css/forms2.css",
+  "bytes": 13506,
+  "ct": "text/css"
+ },
+ {
+  "url": "https://app-ab39.marketo.com/js/forms2/css/forms2-theme-shadow.css",
+  "kind": "css",
+  "file": "stardust/current/assets/css/forms2-theme-shadow.css",
+  "bytes": 3460,
+  "ct": "text/css"
+ },
+ {
+  "url": "https://cdn-apac.onetrust.com/scripttemplates/202510.2.0/assets/otCommonStyles.css",
+  "kind": "css",
+  "file": "stardust/current/assets/css/otCommonStyles.css",
+  "bytes": 26749,
+  "ct": "text/css"
+ },
+ {
+  "url": "https://app-ab39.marketo.com/js/forms2/images/arrow-down-bk.png",
+  "kind": "media",
+  "file": "stardust/current/assets/media/arrow-down-bk.png",
+  "bytes": 1045,
+  "ct": "image/png"
+ },
+ {
+  "url": "https://cdn-apac.onetrust.com/logos/static/ot_close.svg",
+  "kind": "media",
+  "file": "stardust/current/assets/media/ot_close.svg",
+  "bytes": 651,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "https://cdn-apac.onetrust.com/logos/static/powered_by_logo.svg",
+  "kind": "media",
+  "file": "stardust/current/assets/media/powered_by_logo.svg",
+  "bytes": 5445,
+  "ct": "image/svg+xml"
+ },
+ {
+  "url": "https://cdn-apac.onetrust.com/logos/b28536b7-b232-4f89-9f9a-8d10fcd9ff75/fac0c175-cf41-4c13-beea-31cc83a21fa5/ed918c9d-32e6-4e61-b236-8bc9ff1cc13c/Wipro-Logo-w88X70h-Px.png",
+  "kind": "media",
+  "file": "stardust/current/assets/media/Wipro-Logo-w88X70h-Px.png",
+  "bytes": 7182,
+  "ct": "image/png"
+ },
+ {
+  "url": "https://cdn-apac.onetrust.com/logos/static/ot_guard_logo.svg",
+  "kind": "media",
+  "file": "stardust/current/assets/media/ot_guard_logo.svg",
+  "bytes": 497,
+  "ct": "image/svg+xml"
+ }
+]

@@ -1,0 +1,77 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "columns",
+  "title": "Columns",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "talking",
+      "class": "talking"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "row",
+      "selector": ".columns > div",
+      "repeats": true,
+      "description": "one flex row per authored row"
+    },
+    {
+      "part": "image-col",
+      "selector": ".columns-img-col",
+      "description": "a cell holding only an image"
+    },
+    {
+      "part": "text-col",
+      "selector": ".columns-text-col",
+      "description": "a text cell"
+    },
+    {
+      "part": "lead",
+      "selector": ".columns-lead",
+      "description": "first text line of a text cell (talking: the band title)"
+    },
+    {
+      "part": "body",
+      "selector": ".columns-body",
+      "description": "remaining paragraphs"
+    },
+    {
+      "part": "actions",
+      "selector": ".columns-actions",
+      "description": "CTA paragraphs (button convention)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "columns",
+      "type": "list",
+      "required": true,
+      "description": "one cell per column",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "part": "image-col"
+        },
+        {
+          "name": "lead",
+          "type": "text",
+          "part": "lead"
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "part": "body"
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "part": "actions"
+        }
+      ]
+    }
+  ]
+}

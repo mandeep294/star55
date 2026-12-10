@@ -1,0 +1,465 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:replica",
+  "writtenAt": "2026-12-10T10:26:52.315Z",
+  "decidedBy": "owner"
+ },
+ "accepted": [
+  {
+   "kind": "MISSING CTA",
+   "text": "Applications",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Wipro Intelligence",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Business Process Services",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Cloud",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Consulting",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Cybersecurity",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Data & Analytics",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Digital Experiences",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Engineering",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Global Capability Centers",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Sustainability",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Banking",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Capital Markets",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Insurance",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Communications",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Media & Info Services",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Consumer Packaged Goods",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Education",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Professional Services",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Public Sector",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Retail",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Travel, Transportation, Hospitality and Services",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Aerospace & Defense",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Automotive",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Engineering Construction Operations",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Industrial & Process Manufacturing",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Natural Resources",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Oil & Gas",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Utilities",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Network & Edge Providers",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Healthcare",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Hi-Tech",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Life Sciences & Pharma",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Medical Devices",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Platforms, Software Products and Gaming",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "About Us",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Analyst Speak",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Awards and Recognitions",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Case Studies",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Corporate Sustainability",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Events",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Inclusion and Belonging",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Investors",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Leadership",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Locations",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "News",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Partner Ecosystem",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Privacy at Wipro",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Supplier Diversity",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Wipro Innovation Network",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Wipro Ventures",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Wipro Wellbeing",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Services",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Industries",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Banking & Financial Services",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Comms, Media & Information Services",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Consumer",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Energy, Manufacturing and Resources",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Technology Products and Services",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "services",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "industries",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "ICON MOVED",
+   "text": "button#1",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "ICON MOVED",
+   "text": "en europe › europe sub menu opened ‹ bac",
+   "root": "header",
+   "reason": "Owner decision 2026-12-10 \"One responsive menu\": the source ships the whole menu twice (desktop + mobile copies); the build has one menu for both widths with the same links and labels."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "share on linkedin",
+   "root": "#container-1146a61cdb",
+   "reason": "Owner decision 2026-12-10 \"Three video popups\": the source has 12 hidden video popups (a duplicate per video tile plus unused ones on the 3 link tiles); the build has one working popup per video tile with the same share links and close control."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "share on facebook",
+   "root": "#container-1146a61cdb",
+   "reason": "Owner decision 2026-12-10 \"Three video popups\": the source has 12 hidden video popups (a duplicate per video tile plus unused ones on the 3 link tiles); the build has one working popup per video tile with the same share links and close control."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "share on twitter",
+   "root": "#container-1146a61cdb",
+   "reason": "Owner decision 2026-12-10 \"Three video popups\": the source has 12 hidden video popups (a duplicate per video tile plus unused ones on the 3 link tiles); the build has one working popup per video tile with the same share links and close control."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "email",
+   "root": "#container-1146a61cdb",
+   "reason": "Owner decision 2026-12-10 \"Three video popups\": the source has 12 hidden video popups (a duplicate per video tile plus unused ones on the 3 link tiles); the build has one working popup per video tile with the same share links and close control."
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Share on Twitter",
+   "root": "#container-1146a61cdb",
+   "reason": "Owner decision 2026-12-10 \"Three video popups\": the source has 12 hidden video popups (a duplicate per video tile plus unused ones on the 3 link tiles); the build has one working popup per video tile with the same share links and close control."
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Share on Facebook",
+   "root": "#container-1146a61cdb",
+   "reason": "Owner decision 2026-12-10 \"Three video popups\": the source has 12 hidden video popups (a duplicate per video tile plus unused ones on the 3 link tiles); the build has one working popup per video tile with the same share links and close control."
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Share on LinkedIn",
+   "root": "#container-1146a61cdb",
+   "reason": "Owner decision 2026-12-10 \"Three video popups\": the source has 12 hidden video popups (a duplicate per video tile plus unused ones on the 3 link tiles); the build has one working popup per video tile with the same share links and close control."
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Email",
+   "root": "#container-1146a61cdb",
+   "reason": "Owner decision 2026-12-10 \"Three video popups\": the source has 12 hidden video popups (a duplicate per video tile plus unused ones on the 3 link tiles); the build has one working popup per video tile with the same share links and close control."
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Close the video",
+   "root": "#container-1146a61cdb",
+   "reason": "Owner decision 2026-12-10 \"Three video popups\": the source has 12 hidden video popups (a duplicate per video tile plus unused ones on the 3 link tiles); the build has one working popup per video tile with the same share links and close control."
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Play",
+   "root": "#container-1146a61cdb",
+   "reason": "Owner decision 2026-12-10 \"Three video popups\": the source has 12 hidden video popups (a duplicate per video tile plus unused ones on the 3 link tiles); the build has one working popup per video tile with the same share links and close control."
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Close",
+   "root": "#container-1146a61cdb",
+   "reason": "Owner decision 2026-12-10 \"Three video popups\": the source has 12 hidden video popups (a duplicate per video tile plus unused ones on the 3 link tiles); the build has one working popup per video tile with the same share links and close control."
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Share",
+   "root": "#container-1146a61cdb",
+   "reason": "Owner decision 2026-12-10 \"Three video popups\": the source has 12 hidden video popups (a duplicate per video tile plus unused ones on the 3 link tiles); the build has one working popup per video tile with the same share links and close control."
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "X",
+   "root": "#container-1146a61cdb",
+   "reason": "Owner decision 2026-12-10 \"Three video popups\": the source has 12 hidden video popups (a duplicate per video tile plus unused ones on the 3 link tiles); the build has one working popup per video tile with the same share links and close control."
+  }
+ ]
+}

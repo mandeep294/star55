@@ -1,0 +1,178 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout site-index.mjs",
+    "writtenAt": "2026-12-10T11:46:27.094Z"
+  },
+  "pages": [
+    {
+      "path": "/footer.plain",
+      "slug": null,
+      "file": "content/footer.plain.html",
+      "blocks": []
+    },
+    {
+      "path": "/index.plain",
+      "slug": null,
+      "file": "content/index.plain.html",
+      "blocks": [
+        {
+          "name": "hero",
+          "variants": [
+            "video"
+          ]
+        },
+        {
+          "name": "columns",
+          "variants": [
+            "talking"
+          ]
+        },
+        {
+          "name": "tiles",
+          "variants": [
+            "stories"
+          ]
+        },
+        {
+          "name": "cards",
+          "variants": [
+            "insights"
+          ]
+        },
+        {
+          "name": "duo",
+          "variants": []
+        },
+        {
+          "name": "tiles",
+          "variants": [
+            "quick"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/nav.plain",
+      "slug": null,
+      "file": "content/nav.plain.html",
+      "blocks": []
+    }
+  ],
+  "other": [],
+  "blocks": {
+    "cards": {
+      "pages": [
+        "/index.plain"
+      ],
+      "variants": {
+        "insights": 1
+      },
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": true
+    },
+    "columns": {
+      "pages": [
+        "/index.plain"
+      ],
+      "variants": {
+        "talking": 1
+      },
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": true
+    },
+    "duo": {
+      "pages": [
+        "/index.plain"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "footer": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "fragment": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "header": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "hero": {
+      "pages": [
+        "/index.plain"
+      ],
+      "variants": {
+        "video": 1
+      },
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": true
+    },
+    "tiles": {
+      "pages": [
+        "/index.plain"
+      ],
+      "variants": {
+        "stories": 1,
+        "quick": 1
+      },
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": true
+    },
+    "widget": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    }
+  },
+  "repo": {
+    "hlxIgnoresStardust": true,
+    "npmDeps": [
+      {
+        "script": "lint:tokens",
+        "command": "node stardust/scripts/stardust/design-tokens.mjs check"
+      },
+      {
+        "script": "lint:breakpoints",
+        "command": "node stardust/scripts/replica/breakpoint-lint.mjs"
+      }
+    ],
+    "workflows": []
+  }
+}

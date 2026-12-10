@@ -1,0 +1,7 @@
+{
+  "decisions": [
+    { "finding": "control-missing@360 menu", "class": "instrument", "reason": "Both records hold an unnamed menu toggle that opens on click (stardust/chrome/header-contract.json widths.360 controls[1] #menu-toggle; stardust/chrome/header-build.json widths.360 controls[1]); the comparer pairs by the empty name and the source's unnamed logo link takes the pairing.", "at": "2026-12-10T11:06:38Z" },
+    { "finding": "panel-visual@1440 What We Do [hover]", "class": "accept-residual", "reason": "Open mega-menu panel spacing rebuilt from the source's open-state crop (3.6% vs 2% bar, height 655 vs 644); content, links, box and position match. Pending the site owner's sign-off.", "at": "2026-12-10T11:06:38Z" },
+    { "finding": "panel-visual@1440 About Wipro [hover]", "class": "accept-residual", "reason": "Open About panel spacing rebuilt from the source's open-state crop (10.2% vs 2% bar, height 427 vs 392); content, links, box and position match. Pending the site owner's sign-off.", "at": "2026-12-10T11:06:38Z" }
+  ]
+}

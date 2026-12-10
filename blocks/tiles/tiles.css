@@ -1,0 +1,222 @@
+/* tiles — stardust/prototypes/index.css § image tiles + § video modal; mobile first */
+.tiles {
+  display: grid;
+  grid-template-columns: 1fr;
+  column-gap: 24px;
+  margin-top: 20px; /* the source's authored 20px separator above each tile row */
+  padding: 0 12px;
+}
+
+.tiles .tile {
+  position: relative;
+  display: block;
+  overflow: hidden;
+}
+
+.tiles.quick .tile {
+  margin-bottom: 10px;
+}
+
+.tiles .tile picture {
+  display: block;
+}
+
+.tiles .tile img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.tiles .tile-shadow {
+  position: absolute;
+  inset: 0;
+  box-shadow: inset 0 -100px 170px -5px rgb(0 0 0 / 75%);
+  pointer-events: none;
+}
+
+.tiles .tile-play-wrap {
+  display: contents;
+}
+
+.tiles .tile-play {
+  position: absolute;
+  top: calc(50% - 32.5px);
+  left: calc(50% - 25px);
+  width: 65px;
+  height: 65px;
+  padding: 0;
+  border: 2px solid #fff;
+  border-radius: 50px;
+  background: transparent;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+
+.tiles .tile-play:hover {
+  background-color: #000;
+}
+
+.tiles .tile-play::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateY(-50%) translateX(-27%);
+  border-style: solid;
+  border-width: 13.5px 0 13.5px 22px;
+  border-color: transparent transparent transparent #fff;
+}
+
+.tiles .tile-text {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 0 23px 12px 24px;
+  color: #fff;
+}
+
+.tiles .tile-text h4 {
+  margin: 10px 0 5px;
+  color: #fff;
+  font-family: var(--pnb);
+  font-size: 24.75px;
+  font-weight: 500;
+  line-height: 37.125px;
+}
+
+.tiles .tile-text p {
+  margin: 0;
+  font-family: var(--pnr);
+  font-size: 13.5px;
+  line-height: 20.25px;
+}
+
+@media (width >= 769px) {
+  .tiles {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .tiles.quick {
+    padding-bottom: 10px;
+  }
+
+  .tiles.quick .tile {
+    margin-bottom: 0;
+  }
+
+  .tiles .tile-text h4 {
+    margin-top: 15px;
+  }
+
+  .tiles .tile-text:not(:has(p)) h4 {
+    margin-bottom: 15px;
+  }
+
+  .tiles .tile-text p {
+    margin: 0 0 10px;
+    font-size: 18px;
+    line-height: 27px;
+  }
+
+  .tiles.quick .tile-text {
+    right: auto;
+    width: 385px;
+  }
+}
+
+/* video modal (source: .micrositeModal) */
+.tiles .video-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  overflow: hidden;
+  background: rgb(0 0 0 / 80%);
+}
+
+.tiles .video-modal[hidden] {
+  display: none;
+}
+
+.tiles .video-modal-dialog {
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  width: 85%;
+  max-width: 800px;
+  margin: 6% auto;
+  border-top: 45px solid #0e3570;
+  border-bottom: 45px solid #0e3570;
+  transform: translate(-50%, -50%);
+}
+
+.tiles .video-modal-share {
+  position: absolute;
+  top: -44px;
+  right: 7%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tiles .video-modal-share-toggle {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.tiles .video-modal-share-links {
+  display: flex;
+  gap: 10px;
+  color: #fff;
+  font-size: 18px;
+}
+
+.tiles .video-modal-share-links a:any-link {
+  color: #fff;
+}
+
+.tiles .video-modal .fa {
+  display: inline-block;
+  font: normal normal normal 14px/1 FontAwesome, sans-serif;
+  font-size: inherit;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tiles .video-modal .fa-twitter::before { content: "\f099"; }
+.tiles .video-modal .fa-facebook::before { content: "\f09a"; }
+.tiles .video-modal .fa-linkedin::before { content: "\f0e1"; }
+.tiles .video-modal .fa-envelope::before { content: "\f0e0"; }
+
+.tiles .video-modal-close {
+  position: absolute;
+  top: -45px;
+  right: 1px;
+  z-index: 9;
+  width: 30px;
+  padding: 3px;
+  border: 1px solid #fff;
+  background: none;
+  color: #fff;
+  font-family: var(--pnr);
+  font-size: 1.25rem;
+  font-weight: 100;
+  cursor: pointer;
+}
+
+.tiles .video-modal-frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+
+.tiles .video-modal-frame iframe,
+.tiles .video-modal-frame video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}

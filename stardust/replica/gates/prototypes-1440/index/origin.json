@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.wipro.com/",
+  "reference": {
+    "dir": "stardust/replica/gates/index-1440",
+    "capturedAt": "2026-12-10T10:29:51.930Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 1.56,
+    "variableRows": 376,
+    "maskArg": "1652:376"
+  },
+  "note": "reused stardust/replica/gates/index-1440/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-10T11:15:02.995Z"
+}

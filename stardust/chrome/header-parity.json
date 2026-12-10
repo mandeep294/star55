@@ -1,0 +1,95 @@
+{
+ "tool": "chrome-compare",
+ "at": "2026-12-10T11:06:39.125Z",
+ "source": "https://www.wipro.com/",
+ "build": "http://localhost:8791/index-proposed.html",
+ "profile": "replica",
+ "bar": 0.02,
+ "widths": [
+  360,
+  1440
+ ],
+ "stage": "prototype",
+ "capped": true,
+ "counts": {
+  "error": 3,
+  "warn": 4,
+  "decided": 0,
+  "classed": 3
+ },
+ "findings": [
+  {
+   "key": "control-missing@360 menu",
+   "width": 360,
+   "path": "menu",
+   "id": "control-missing",
+   "severity": "error",
+   "detail": "the source menu control opens on click; the build has no control named \"\"",
+   "classed": {
+    "class": "instrument",
+    "reason": "Both records hold an unnamed menu toggle that opens on click (stardust/chrome/header-contract.json widths.360 controls[1] #menu-toggle; stardust/chrome/header-build.json widths.360 controls[1]); the comparer pairs by the empty name and the source's unnamed logo link takes the pairing.",
+    "at": "2026-12-10T11:06:38Z"
+   }
+  },
+  {
+   "key": "link-text@360 (header)",
+   "width": 360,
+   "path": "(header)",
+   "id": "link-text",
+   "severity": "warn",
+   "detail": "1 link(s) paired by address, with text on one side only: /en (\"Wipro Logo\" on the build only)"
+  },
+  {
+   "key": "budget-truncated@360 (source)",
+   "width": 360,
+   "path": "(source)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the source record stopped at request-budget: raise --max-states/--max-depth for full coverage"
+  },
+  {
+   "key": "link-text@1440 (header)",
+   "width": 1440,
+   "path": "(header)",
+   "id": "link-text",
+   "severity": "warn",
+   "detail": "1 link(s) paired by address, with text on one side only: /en (\"Wipro Logo\" on the build only)"
+  },
+  {
+   "key": "budget-truncated@1440 (source)",
+   "width": 1440,
+   "path": "(source)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the source record stopped at request-budget: raise --max-states/--max-depth for full coverage"
+  },
+  {
+   "key": "panel-visual@1440 What We Do [hover]",
+   "width": 1440,
+   "path": "What We Do",
+   "action": "hover",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 3.6% (bar 2%; source 1024×644, build 1024×655; texture 27% thick)",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "Open mega-menu panel spacing rebuilt from the source's open-state crop (3.6% vs 2% bar, height 655 vs 644); content, links, box and position match. Pending the site owner's sign-off.",
+    "at": "2026-12-10T11:06:38Z"
+   }
+  },
+  {
+   "key": "panel-visual@1440 About Wipro [hover]",
+   "width": 1440,
+   "path": "About Wipro",
+   "action": "hover",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 10.2% (bar 2%; source 1024×392, build 1024×427; texture 19% thick)",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "Open About panel spacing rebuilt from the source's open-state crop (10.2% vs 2% bar, height 427 vs 392); content, links, box and position match. Pending the site owner's sign-off.",
+    "at": "2026-12-10T11:06:38Z"
+   }
+  }
+ ]
+}

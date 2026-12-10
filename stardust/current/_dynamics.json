@@ -1,0 +1,1299 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics detect",
+  "writtenAt": "2026-12-09T09:10:34.824Z",
+  "settleMs": 5000,
+  "width": 1440,
+  "urls": [
+   "https://www.wipro.com/"
+  ],
+  "reachSource": "stardust/current/pages"
+ },
+ "pages": {
+  "/": {
+   "url": "https://www.wipro.com/",
+   "status": 200,
+   "host": "www.wipro.com",
+   "title": "Wipro | Consulting-Led and AI-Powered Technology Services & Consulting Company",
+   "forms": [
+    {
+     "name": "mktoForm_1755",
+     "action": null,
+     "method": "get",
+     "role": "",
+     "inChrome": false,
+     "fields": 9,
+     "signature": [
+      "text:FirstName",
+      "text:LastName",
+      "email:Email",
+      "text:Title",
+      "text:Company",
+      "select:Country",
+      "textarea:tempNotes",
+      "checkbox:GDPR_OPT_IN__c",
+      "checkbox:Email_OPT_IN__c"
+     ],
+     "hidden": [
+      "UTM_Source__c",
+      "UTM_Medium__c",
+      "UTM_Campaign__c",
+      "UTM_Keyword__c",
+      "UTM_ID__c",
+      "UTM_Team__c",
+      "mostRecentReferralURL",
+      "mostRecentCurrentURL",
+      "promoCode",
+      "formid",
+      "munchkinId"
+     ],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    },
+    {
+     "name": "mktoForm",
+     "action": null,
+     "method": "get",
+     "role": "",
+     "inChrome": false,
+     "fields": 0,
+     "signature": [],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "EN",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "popup-video-share-link",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "input",
+      "heading": "",
+      "textLen": 0,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "popup-video-share-link",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "input",
+      "heading": "",
+      "textLen": 0,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "popup-video-share-link",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "input",
+      "heading": "",
+      "textLen": 0,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "popup-video-share-link",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "input",
+      "heading": "",
+      "textLen": 0,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "popup-video-share-link",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "input",
+      "heading": "",
+      "textLen": 0,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "popup-video-share-link",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "input",
+      "heading": "",
+      "textLen": 0,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "popup-video-share-link",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "input",
+      "heading": "",
+      "textLen": 0,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "popup-video-share-link",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "",
+     "href": "javascript:void(0)",
+     "marker": "social-image-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "",
+     "textLen": 49,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "",
+     "textLen": 1,
+     "hasForm": false,
+     "hasIframe": true,
+     "hasVideo": false
+    },
+    {
+     "role": "document",
+     "heading": "",
+     "textLen": 1,
+     "hasForm": false,
+     "hasIframe": true,
+     "hasVideo": false
+    },
+    {
+     "role": "div",
+     "heading": "",
+     "textLen": 1,
+     "hasForm": false,
+     "hasIframe": true,
+     "hasVideo": false
+    },
+    {
+     "role": "div",
+     "heading": "",
+     "textLen": 1,
+     "hasForm": false,
+     "hasIframe": true,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "",
+     "textLen": 1,
+     "hasForm": false,
+     "hasIframe": true,
+     "hasVideo": false
+    },
+    {
+     "role": "document",
+     "heading": "",
+     "textLen": 1,
+     "hasForm": false,
+     "hasIframe": true,
+     "hasVideo": false
+    },
+    {
+     "role": "div",
+     "heading": "",
+     "textLen": 1,
+     "hasForm": false,
+     "hasIframe": true,
+     "hasVideo": false
+    },
+    {
+     "role": "div",
+     "heading": "",
+     "textLen": 1,
+     "hasForm": false,
+     "hasIframe": true,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "",
+     "textLen": 1,
+     "hasForm": false,
+     "hasIframe": true,
+     "hasVideo": false
+    },
+    {
+     "role": "document",
+     "heading": "",
+     "textLen": 1,
+     "hasForm": false,
+     "hasIframe": true,
+     "hasVideo": false
+    },
+    {
+     "role": "div",
+     "heading": "",
+     "textLen": 1,
+     "hasForm": false,
+     "hasIframe": true,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 34,
+   "media": [
+    {
+     "tag": "video",
+     "src": "/content/dam/nexus/en/five-Strengths-homepage-1920x750.mp4",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "video",
+     "src": "undefined#t=0.1",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "iframe",
+     "src": " ",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": true
+    },
+    {
+     "tag": "iframe",
+     "src": "https://app-ab39.marketo.com/index.php/form/XDFrame",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": null,
+     "title": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": null,
+     "title": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": null,
+     "title": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": null,
+     "title": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": null,
+     "title": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": null,
+     "title": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": " ",
+     "title": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "https://app-ab39.marketo.com/index.php/form/XDFrame",
+     "title": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": null,
+     "title": "onetrust-text-resize",
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": [
+     "https://www.wipro.com/en/",
+     "https://www.wipro.com/en-EU/",
+     "https://www.wipro.com/de-EU/",
+     "https://www.wipro.com/en-DE/",
+     "https://www.wipro.com/de-DE/"
+    ]
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "push"
+    ],
+    "CQ": [
+     "CoreComponents"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "adobe",
+    "_satellite",
+    "OneTrust",
+    "Optanon",
+    "google_tag_manager",
+    "gtag",
+    "Munchkin",
+    "videojs",
+    "Vimeo",
+    "hj",
+    "clarity",
+    "MktoForms2"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 24,
+   "inlineFetch": false,
+   "mainText": 4591,
+   "domAddedAfterLoad": 0,
+   "hosts": {
+    "www.wipro.com": 117,
+    "maxcdn.bootstrapcdn.com": 2,
+    "cdn-apac.onetrust.com": 25,
+    "ajax.googleapis.com": 2,
+    "use.typekit.net": 10,
+    "p.typekit.net": 2,
+    "geolocation.onetrust.com": 2,
+    "go.wipro.com": 4,
+    "s7ap1.scene7.com": 12,
+    "app-ab39.marketo.com": 14,
+    "static.cloudflareinsights.com": 2,
+    "assets.adobedtm.com": 14,
+    "player.vimeo.com": 2,
+    "www.googletagmanager.com": 4,
+    "j.6sc.co": 3,
+    "snap.licdn.com": 1,
+    "www.google.com": 5,
+    "googleads.g.doubleclick.net": 2,
+    "px.ads.linkedin.com": 2,
+    "www.clarity.ms": 1,
+    "secure.adnxs.com": 1,
+    "munchkin.marketo.net": 2,
+    "static.hotjar.com": 1,
+    "ipv6.6sc.co": 1,
+    "c.6sc.co": 3,
+    "stats.g.doubleclick.net": 1,
+    "analytics.google.com": 1,
+    "823-vdb-175.mktoresp.com": 1,
+    "scripts.clarity.ms": 1,
+    "epsilon.6sense.com": 1,
+    "b.6sc.co": 10,
+    "k.clarity.ms": 4,
+    "wiprolimited.sc.omtrdc.net": 1,
+    "c.clarity.ms": 2,
+    "c.bing.com": 1
+   },
+   "thirdPartyHosts": [
+    "maxcdn.bootstrapcdn.com",
+    "cdn-apac.onetrust.com",
+    "ajax.googleapis.com",
+    "use.typekit.net",
+    "p.typekit.net",
+    "geolocation.onetrust.com",
+    "s7ap1.scene7.com",
+    "app-ab39.marketo.com",
+    "static.cloudflareinsights.com",
+    "assets.adobedtm.com",
+    "player.vimeo.com",
+    "www.googletagmanager.com",
+    "j.6sc.co",
+    "snap.licdn.com",
+    "www.google.com",
+    "googleads.g.doubleclick.net",
+    "px.ads.linkedin.com",
+    "www.clarity.ms",
+    "secure.adnxs.com",
+    "munchkin.marketo.net",
+    "static.hotjar.com",
+    "ipv6.6sc.co",
+    "c.6sc.co",
+    "stats.g.doubleclick.net",
+    "analytics.google.com",
+    "823-vdb-175.mktoresp.com",
+    "scripts.clarity.ms",
+    "epsilon.6sense.com",
+    "b.6sc.co",
+    "k.clarity.ms",
+    "wiprolimited.sc.omtrdc.net",
+    "c.clarity.ms",
+    "c.bing.com"
+   ],
+   "scripts": [
+    "https://www.wipro.com/.rum/@adobe/helix-rum-js@%5E2/dist/micro.js",
+    "https://www.wipro.com/etc.clientlibs/nexus/clientlib-microsites.lc-a2aedd3d813bec88fa521a63d4a36b20-lc.min.js",
+    "https://www.wipro.com/etc.clientlibs/nexus/clientlib-homepage-quicklinks.lc-d41d8cd98f00b204e9800998ecf8427e-lc.min.js",
+    "https://cdn-apac.onetrust.com/consent/ecf13b30-0a99-4efe-a14c-5f405e5c43d6/otSDKStub.js",
+    "https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js",
+    "https://cdn-apac.onetrust.com/consent/ecf13b30-0a99-4efe-a14c-5f405e5c43d6/OtAutoBlock.js",
+    "https://www.wipro.com/etc.clientlibs/nexus/clientlib-homepage-2-column.lc-c9506bac9da7473ce4d24afe075a2da4-lc.min.js",
+    "https://www.wipro.com/etc.clientlibs/nexus/clientlib-marketo-forms.lc-1ff4ba762f43188f9d9d6fe598f956be-lc.min.js",
+    "https://www.wipro.com/etc.clientlibs/core/wcm/components/commons/site/clientlibs/container.lc-0a6aff292f5cc42142779cde92054524-lc.min.js",
+    "https://www.wipro.com/etc.clientlibs/wipro/clientlibs/clientlib-base.lc-da0f7810e4aadc74ba8464197654ca6c-lc.min.js",
+    "https://www.wipro.com/etc.clientlibs/wipro/clientlibs/clientlib-dependencies.lc-d41d8cd98f00b204e9800998ecf8427e-lc.min.js",
+    "https://www.wipro.com/etc.clientlibs/wipro/clientlibs/clientlib-site.lc-bc97d3a8b726f36925f17d4c46e41f03-lc.min.js",
+    "https://www.wipro.com/etc.clientlibs/nexus/clientlib-homepage-footer.lc-d41d8cd98f00b204e9800998ecf8427e-lc.min.js",
+    "https://www.wipro.com/etc.clientlibs/nexus/clientlib-videojs.lc-0e7402342fb2ebc31f72f39de08edbc8-lc.min.js",
+    "https://go.wipro.com/js/forms2/js/forms2.min.js",
+    "https://www.wipro.com/etc.clientlibs/nexus/clientlib-all.lc-e11a3391fd9b6949a5eac6d97284ef9c-lc.min.js",
+    "https://cdn-apac.onetrust.com/scripttemplates/202510.2.0/otBannerSdk.js",
+    "https://app-ab39.marketo.com/index.php/form/getForm?munchkinId=823-VDB-175&form=1755&url=https%3A%2F%2Fwww.wipro.com%2F&callback=jQuery371024290425200041532_1796807436329&_=1796807436330",
+    "https://go.wipro.com/rs/823-VDB-175/images/SourceTracking_050824.js?version=0",
+    "https://app-ab39.marketo.com/js/forms2/js/forms2.min.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://assets.adobedtm.com/5ec3e42aa334/b755a995e0f5/launch-e76477606650.min.js",
+    "https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement_Module_ActivityMap.min.js",
+    "https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement.min.js",
+    "https://player.vimeo.com/api/player.js",
+    "https://www.googletagmanager.com/gtag/js?id=AW-433314865",
+    "https://j.6sc.co/j/10ddedf7-05b8-4f44-bb50-04a8d7807c25.js",
+    "https://assets.adobedtm.com/5ec3e42aa334/b755a995e0f5/fb74366e5f29/RCb24732f7d7e347398393c1100f6cdcab-source.min.js",
+    "https://assets.adobedtm.com/5ec3e42aa334/b755a995e0f5/fb74366e5f29/RCbc7ac81a64c941f498511d1226943420-source.min.js",
+    "https://assets.adobedtm.com/5ec3e42aa334/b755a995e0f5/fb74366e5f29/RC8f68ab250693498bbd82923bbe01b0f6-source.min.js",
+    "https://app-ab39.marketo.com/index.php/form/getForm?munchkinId=823-VDB-175&form=1755&url=https%3A%2F%2Fwww.wipro.com%2F&callback=jQuery37108208624574210956_1796807439444&_=1796807439445",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-WMLXTQK",
+    "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+    "https://j.6sc.co/6si.min.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-75TS6XVRDT&cx=c&gtm=4e6c71h1",
+    "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/433314865/?random=1796807440418&cv=11&fst=1796807440418&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c71v9104633537za208zd91046335",
+    "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/433314865/?random=1796807440450&cv=11&fst=1796807440450&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c71v9104633537za208zd91046335",
+    "https://www.clarity.ms/tag/ric1fiz1ru",
+    "https://munchkin.marketo.net/munchkin.js",
+    "https://static.hotjar.com/c/hotjar-2371718.js?sv=6",
+    "https://munchkin.marketo.net/165/munchkin.js",
+    "https://scripts.clarity.ms/0.8.78/clarity.js",
+    "https://assets.adobedtm.com/5ec3e42aa334/b755a995e0f5/fb74366e5f29/RC307c19b3cc374c849588407a3ecccd2d-source.min.js",
+    "https://assets.adobedtm.com/5ec3e42aa334/b755a995e0f5/fb74366e5f29/RC91aec584fec649f6932cf78f946d8ec1-source.min.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "www.wipro.com",
+     "path": "/",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://www.wipro.com/"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET cdn-apac.onetrust.com/consent/ecf13b30-0a99-4efe-a14c-5f405e5c43d6/ecf13b30-0a99-4efe-a14c-5f405e5c43",
+    "GET geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+    "GET cdn-apac.onetrust.com/scripttemplates/202510.2.0/sri-hashes.json",
+    "GET cdn-apac.onetrust.com/consent/ecf13b30-0a99-4efe-a14c-5f405e5c43d6/019a97ea-1c9a-7b97-ac3e-38a1d2f1cf",
+    "GET cdn-apac.onetrust.com/scripttemplates/202510.2.0/assets/v2/otPcTab.json",
+    "GET cdn-apac.onetrust.com/scripttemplates/202510.2.0/assets/otFlat.json",
+    "GET cdn-apac.onetrust.com/scripttemplates/202510.2.0/assets/otCommonStyles.css",
+    "GET cdn-apac.onetrust.com/logos/static/ot_guard_logo.svg",
+    "POST app-ab39.marketo.com/cdn-cgi/rum",
+    "POST www.google.com/rmkt/collect/433314865/",
+    "POST www.google.com/ccm/collect",
+    "GET secure.adnxs.com/getuidj",
+    "GET ipv6.6sc.co/",
+    "GET c.6sc.co/",
+    "GET c.6sc.co/refresh",
+    "POST analytics.google.com/g/collect",
+    "POST px.ads.linkedin.com/wa/",
+    "GET epsilon.6sense.com/v3/company/details",
+    "POST k.clarity.ms/collect"
+   ],
+   "postBodies": [
+    {
+     "url": "https://app-ab39.marketo.com/cdn-cgi/rum?",
+     "body": "{\"startTime\":1796807436940,\"pageloadId\":\"3864eeb1-53ec-4029-8436-cc3cbc4ce289\",\"eventType\":1,\"nt\":\"navigate\",\"location\":\"https://app-ab39.marketo.com/index.php/form/XDFrame\",\"referrer\":\"https://www.wipro.com/\",\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.10.1\",\"timings\":2},\"bi\":{\"be\":\"Blink\",\"bev\":\"158\",\"bv\":\"158\"},\"memory\":{\"totalJSHeapSize\":31200000,\"usedJSHeapSize\":21700000,\"jsHeapSizeLimit\":3760000"
+    },
+    {
+     "url": "https://www.google.com/rmkt/collect/433314865/?random=1796807438574&cv=11&fst=1796807438574&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c71v9104633537za208zd9104633537xecxf1&gcd=13l3l3l3l1",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=3&frm=0&apvc=1&auid=1466272064.1796807439&dt=Wipro%20%7C%20Consulting-Led%20and%20AI-Powered%20Technology%20Services%20%26%20Consulting%20Company&tid=AW-43331486",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/rmkt/collect/433314865/?random=1796807440418&cv=11&fst=1796807440418&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c71v9104633537za208zd9104633537xecxf1&gcd=13l3l3l3l1",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/rmkt/collect/433314865/?random=1796807440450&cv=11&fst=1796807440450&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c71v9104633537za208zd9104633537xecxf1&gcd=13l3l3l3l1",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=15&frm=0&apvc=1&auid=1466272064.1796807439&dt=Wipro%20%7C%20Consulting-Led%20and%20AI-Powered%20Technology%20Services%20%26%20Consulting%20Company&tid=AW-4333148",
+     "body": ""
+    },
+    {
+     "url": "https://app-ab39.marketo.com/cdn-cgi/rum?",
+     "body": "{\"startTime\":1796807439916,\"pageloadId\":\"75f87964-c02f-4159-b290-df4d0ae0a0bd\",\"eventType\":1,\"nt\":\"navigate\",\"location\":\"https://app-ab39.marketo.com/index.php/form/XDFrame\",\"referrer\":\"https://www.wipro.com/\",\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.10.1\",\"timings\":2},\"bi\":{\"be\":\"Blink\",\"bev\":\"158\",\"bv\":\"158\"},\"memory\":{\"totalJSHeapSize\":31200000,\"usedJSHeapSize\":21700000,\"jsHeapSizeLimit\":3760000"
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-75TS6XVRDT&gtm=45je6c71h1v9127079562za20ozb835246861zd835246861xf1&_p=1796807439938&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGAC&cid=344409768.1796",
+     "body": ""
+    },
+    {
+     "url": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+     "body": "H4sIAAAAAAAAA01Qy4rbMBT9FXMXXVmNYkuWpV0Y2sGQxdCY6aKUosd1IirLqqU0hOn8e8mkDF0eDuf5Asm7DOpbJ7u+5d9ryHb1qTzjmv0SQW0ppZTTGoqfEdRWyK6ngjEqG1qDW2btIyi4+LQuH+0yQw3nNYCCUykpq83mndlADRc02Rc8+GPU4Qv+OmMugwMFxvCJcccIl6YhqLcNQWl6wrpGGtE409gJakj6iPtFu7uGia43LZJW2pawSfREtlNLxNSioUJjKzjU4PO46piDLuhATTpkrCH4z/qeDDfw6HUsdzD7bEG9QMrmUHRBUIS93lz2Pv5EN8RdSu82tz6jLwFBwdfb0OpP9bDEfA7FxyPZo6t0dNVuIE/LBVd01Yj2FJewHK/VAdff"
+    },
+    {
+     "url": "https://k.clarity.ms/collect",
+     "body": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003�RMO�@\u0010�+�9T \r���Û�Ds(\b�*%�J+\u000b�d�\u0015�\u001d�N\r��W�$j{hO�^���Λ��\u001b\u0004�z��Kr\u0007H(�r���%��Wj��@z�\u0006\n����K�+�\u0003�}��i:\fC2�M�$�f�B�P��{R萴�h�2\u0005zk�h\u0017�H�\u000bd\u000e�@σ�F�ݞ�\u0001=H@�P�3<��U�\u001a��LM\"��\u0017���2��g������t���M���}jT�(+�.�\u0016W�(��\u0014�ǰ|j��Y(WU��c۬CJ�%2q��\t91/��6�ۡ@B��5�%\u0015z���.fM�m�>�\u000f'�a%�z%N�O>7Ch�J,��n���E�C�5.C'���#f�zS�/P�\u0004=���z��\fz���Ӷ�\u001ds��j\bw]�\u0003�d�������\u0007�E��Qи]��q�����C[֫�L\u0003U\u0005fL�\u0018��A?0r�\u0001\n�&{����Ō�9�\u000e����˪�e5"
+    },
+    {
+     "url": "https://k.clarity.ms/collect",
+     "body": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003ܽ\u000br�8�(x\u0015n��Z��\f��Q��^wu�t٫�Xw��f,S��`0$V2�0�!�:��\u0018{����\u001eeO����\u0000\b�`HYݳӓ*\t\u0004\u001c\u000e��pw�;>o��ͻ��M�I��}�K\u0002��#{�U�w���u獽�§��+��\u0018�E��=�E��<\fé���~zz�>U���\u0016��zsgo��ͻw\u00000�=�\u000bC׎� ¿e�k��k�u��\u001fw�;?Km�\u000e<��f�T^{8{?o�����4���;?h7w��\u000b�پ\u001dy�\u001d�^\n��vd��\u001f��ݝ�9�A\u0004vd���7��؛&?��\u000fñ�؛�yWW�\u000f�ۍ����<��\u0003\u0004t�ǟ������ys[6Pex��[�y|���ӧ�\u001b;�\u0003{��?�\u0016\u0000��w��ɴ#\u001bfq�6��}��ر\r8m~���������!w�2��m��\u0019���ӹ�.�덝@�\u001f���؛��o��i���a\f\u000f]yPv\f3���"
+    },
+    {
+     "url": "https://k.clarity.ms/collect",
+     "body": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003�UM�\u001b)\u0010�+-.I�2n�?h\u001f\u0013�\u000fD{����\u001a�1\r\b豽Q���{�v&�=%��\u0010UT�{�(��\u0004�fKJ*i+\t\b��\u0004^�\u0015�h4{2��8\u0012 �:�3�锇�т\u0000�r^�sH���|>ӳ\t�S�5�\u0001Qd��\n^\u0001�͋��5T�\u0001V�\u0006x��\u0005�\t\u000e%p)gl�^�\u0004ȑ\u0013�n+ଫd��-�\u0002��|R��\\DT}\u0011�\u000f\u0018��T���\u0016�\u000b�\u000eŻ\u0003�~t���\u001at�\u000b���\u0003\u0001Ƥ耷@��\u0006�\u001c����W��튢(T.~�\u0017̚�9ܚ}Z;��i}w�����\u00152����S�훮�T�J7}�rY�S�WV��8��6��\ro︽IAe},��)\u0006%g|Sɺ\u0015\u000f�/��\\o�O�hX-?����ߍJ���$T�tWU\tu%��SW�����痷\tN�\u001c\u0018T�%o�\u0011 �Y]����E\u0015LZ��w+\u0015���a�cʋP\u0017�;��>�\u001cU��כ1!�׀'���L�\u001c�"
+    }
+   ],
+   "textAtLoad": 1454,
+   "mainEmptyAtLoad": false
+  }
+ },
+ "findings": [
+  {
+   "id": "a-unknown-third-party-host-www-google-com",
+   "class": "A",
+   "feature": "unknown third-party host www.google.com",
+   "hint": "inspect",
+   "evidence": [
+    "www.google.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-px-ads-linkedin-com",
+   "class": "A",
+   "feature": "unknown third-party host px.ads.linkedin.com",
+   "hint": "inspect",
+   "evidence": [
+    "px.ads.linkedin.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ipv6-6sc-co",
+   "class": "A",
+   "feature": "unknown third-party host ipv6.6sc.co",
+   "hint": "inspect",
+   "evidence": [
+    "ipv6.6sc.co"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-c-6sc-co",
+   "class": "A",
+   "feature": "unknown third-party host c.6sc.co",
+   "hint": "inspect",
+   "evidence": [
+    "c.6sc.co"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-epsilon-6sense-com",
+   "class": "A",
+   "feature": "unknown third-party host epsilon.6sense.com",
+   "hint": "inspect",
+   "evidence": [
+    "epsilon.6sense.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-cms-app-settings-object-datalayer",
+   "class": "A",
+   "feature": "CMS / app settings object dataLayer",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-cms-app-settings-object-cq",
+   "class": "A",
+   "feature": "CMS / app settings object CQ",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "f-form-mktoform-1755-no-action-js-wired-9-fields",
+   "class": "F",
+   "feature": "form \"mktoForm_1755\" → no action (JS-wired) (9 fields)",
+   "signature": [
+    "text:FirstName",
+    "text:LastName",
+    "email:Email",
+    "text:Title",
+    "text:Company",
+    "select:Country",
+    "textarea:tempNotes",
+    "checkbox:GDPR_OPT_IN__c",
+    "checkbox:Email_OPT_IN__c"
+   ],
+   "hint": "client-compute?",
+   "evidence": [
+    "text:FirstName,text:LastName,email:Email,text:Title,text:Company,select:Country,textarea:tempNotes,checkbox:GDPR_OPT_IN__c,checkbox:Email_OPT_IN__c",
+    "UTM_Source__c,UTM_Medium__c,UTM_Campaign__c,UTM_Keyword__c,UTM_ID__c,UTM_Team__c,mostRecentReferralURL,mostRecentCurrentURL,promoCode,formid,munchkinId"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "i18n-locale-variants-en-en-eu-de-eu-en-de-de-de",
+   "class": "I18N",
+   "feature": "locale variants en,en-EU,de-EU,en-DE,de-DE",
+   "hint": "locale",
+   "evidence": [
+    "https://www.wipro.com/en/",
+    "https://www.wipro.com/en-EU/",
+    "https://www.wipro.com/de-EU/"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "m-modal-trigger-aria-haspopup-chrome-only-target-outside-dom",
+   "class": "M",
+   "feature": "modal trigger aria-haspopup (chrome only) → target outside DOM at capture",
+   "hint": "chrome-interaction",
+   "evidence": [
+    "EN"
+   ],
+   "pages": [
+    "/"
+   ],
+   "reach": {
+    "pages": 1,
+    "of": 1
+   }
+  },
+  {
+   "id": "m-modal-trigger-popup-video-share-link-target-outside-dom-at",
+   "class": "M",
+   "feature": "modal trigger popup-video-share-link → target outside DOM at capture",
+   "hint": "modal",
+   "evidence": [
+    "javascript:void(0)"
+   ],
+   "pages": [
+    "/"
+   ],
+   "reach": {
+    "pages": 8,
+    "of": 1
+   }
+  },
+  {
+   "id": "m-modal-trigger-social-image-popup-input-content",
+   "class": "M",
+   "feature": "modal trigger social-image-popup → input:content",
+   "hint": "modal",
+   "evidence": [
+    "javascript:void(0)"
+   ],
+   "pages": [
+    "/"
+   ],
+   "reach": {
+    "pages": 31,
+    "of": 1
+   }
+  },
+  {
+   "id": "t-consent-onetrust",
+   "class": "T",
+   "feature": "consent: OneTrust",
+   "role": "consent: OneTrust",
+   "hint": "tags",
+   "evidence": [
+    "cdn-apac.onetrust.com",
+    "geolocation.onetrust.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-ajax-googleapis-com",
+   "class": "T",
+   "feature": "unknown third-party host ajax.googleapis.com",
+   "hint": "inspect",
+   "evidence": [
+    "ajax.googleapis.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-s7ap1-scene7-com",
+   "class": "T",
+   "feature": "unknown third-party host s7ap1.scene7.com",
+   "hint": "inspect",
+   "evidence": [
+    "s7ap1.scene7.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-marketing-marketo-munchkin",
+   "class": "T",
+   "feature": "marketing: Marketo Munchkin",
+   "role": "marketing: Marketo Munchkin",
+   "hint": "tags",
+   "evidence": [
+    "app-ab39.marketo.com",
+    "munchkin.marketo.net",
+    "823-vdb-175.mktoresp.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-static-cloudflareinsights-com",
+   "class": "T",
+   "feature": "unknown third-party host static.cloudflareinsights.com",
+   "hint": "inspect",
+   "evidence": [
+    "static.cloudflareinsights.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-tag-manager-adobe-launch",
+   "class": "T",
+   "feature": "tag manager: Adobe Launch",
+   "role": "tag manager: Adobe Launch",
+   "hint": "tags",
+   "evidence": [
+    "assets.adobedtm.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-tag-manager-google-tag-manager",
+   "class": "T",
+   "feature": "tag manager: Google Tag Manager",
+   "role": "tag manager: Google Tag Manager",
+   "hint": "tags",
+   "evidence": [
+    "www.googletagmanager.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-j-6sc-co",
+   "class": "T",
+   "feature": "unknown third-party host j.6sc.co",
+   "hint": "inspect",
+   "evidence": [
+    "j.6sc.co"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-marketing-ad-retargeting-pixel",
+   "class": "T",
+   "feature": "marketing: ad / retargeting pixel",
+   "role": "marketing: ad / retargeting pixel",
+   "hint": "tags",
+   "evidence": [
+    "snap.licdn.com",
+    "googleads.g.doubleclick.net",
+    "secure.adnxs.com",
+    "stats.g.doubleclick.net"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-analytics-session-replay",
+   "class": "T",
+   "feature": "analytics: session replay",
+   "role": "analytics: session replay",
+   "hint": "tags",
+   "evidence": [
+    "www.clarity.ms",
+    "static.hotjar.com",
+    "scripts.clarity.ms",
+    "k.clarity.ms",
+    "c.clarity.ms"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-analytics-google-analytics-ads",
+   "class": "T",
+   "feature": "analytics: Google Analytics / Ads",
+   "role": "analytics: Google Analytics / Ads",
+   "hint": "tags",
+   "evidence": [
+    "analytics.google.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-b-6sc-co",
+   "class": "T",
+   "feature": "unknown third-party host b.6sc.co",
+   "hint": "inspect",
+   "evidence": [
+    "b.6sc.co"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-analytics-adobe-analytics-experience-cloud-id",
+   "class": "T",
+   "feature": "analytics: Adobe Analytics / Experience Cloud ID",
+   "role": "analytics: Adobe Analytics / Experience Cloud ID",
+   "hint": "tags",
+   "evidence": [
+    "wiprolimited.sc.omtrdc.net"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-c-bing-com",
+   "class": "T",
+   "feature": "unknown third-party host c.bing.com",
+   "hint": "inspect",
+   "evidence": [
+    "c.bing.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "v-video-vimeo",
+   "class": "V",
+   "feature": "video: Vimeo",
+   "role": "video: Vimeo",
+   "hint": "media",
+   "evidence": [
+    "player.vimeo.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "v-iframe-without-src-runtime-injected-embed",
+   "class": "V",
+   "feature": "iframe without src (runtime-injected embed)",
+   "hint": "embed-runtime",
+   "evidence": [
+    "0×0",
+    "onetrust-text-resize"
+   ],
+   "pages": [
+    "/"
+   ]
+  }
+ ],
+ "reach": {
+  "pagesWithEvidence": 1,
+  "of": 1,
+  "endpoints": {
+   "GET cdn-apac.onetrust.com/consent/{uuid}/{uuid}.json": 1,
+   "GET geolocation.onetrust.com/cookieconsentpub/v1/geo/location": 1,
+   "GET cdn-apac.onetrust.com/scripttemplates/202510.2.0/sri-hashes.json": 1,
+   "GET cdn-apac.onetrust.com/consent/{uuid}/{uuid}/en.json": 1,
+   "GET cdn-apac.onetrust.com/scripttemplates/202510.2.0/assets/otFlat.json": 1,
+   "GET cdn-apac.onetrust.com/scripttemplates/202510.2.0/assets/v2/otPcTab.json": 1,
+   "GET cdn-apac.onetrust.com/scripttemplates/202510.2.0/assets/otCommonStyles.css": 1,
+   "GET cdn-apac.onetrust.com/logos/static/ot_guard_logo.svg": 1,
+   "GET www.wipro.com/": 1,
+   "POST app-ab39.marketo.com/cdn-cgi/rum": 1
+  },
+  "searchFormPages": 0,
+  "formPages": 1,
+  "triggerPages": {
+   "aria-haspopup": 1,
+   "popup-video-share-link": 8,
+   "social-image-popup": 31
+  }
+ }
+}

@@ -1,0 +1,562 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-09T10:12:37.823Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.wipro.com/",
+      "http://localhost:8791/index-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.wipro.com/",
+    "http://localhost:8791/index-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "div.cmp-container > div.aem-Grid.aem-Grid--12 > div.container.responsivegrid > div.cmp-container",
+      "isBody": false,
+      "leaves": 35,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1200,
+        "via": "max-width",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.banner.teaser > div.cmp-teaser.geo-video-banner > div.cmp-teaser__content.cmp-teaser__theme-white",
+        "tier": 4,
+        "share": 0,
+        "section": 0,
+        "w1": 1200,
+        "maxWidth": "1200px"
+      },
+      {
+        "kind": "module",
+        "px": 570,
+        "via": "other",
+        "selector": "div > div.wipro-case-studies-bg > a.no-cursor > div.wipro-case-studies-bg-textBox",
+        "tier": 14,
+        "share": 0.03,
+        "section": 2,
+        "w1": 456,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 448,
+        "via": "other",
+        "selector": "div.cmp-teaser__content-wrapper > h2.cmp-teaser__title > div.cmp-teaser__title > b",
+        "tier": 8,
+        "share": 0.03,
+        "section": 3,
+        "w1": 252,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 440,
+        "via": "other",
+        "selector": "div.cmp-teaser__content-wrapper > h2.cmp-teaser__title > div.cmp-teaser__title > b",
+        "tier": 8,
+        "share": 0.03,
+        "section": 5,
+        "w1": 254,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 465,
+        "via": "other",
+        "selector": "div.cmp-teaser__content-wrapper > h2.cmp-teaser__title > div.cmp-teaser__title > b",
+        "tier": 8,
+        "share": 0.03,
+        "section": 6,
+        "w1": 264,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "div > div.wipro-case-studies-bg > a.cursor > div.wipro-case-studies-bg-textBox",
+        "tier": 14,
+        "share": 0.06,
+        "section": 10,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1200,
+        "via": "max-width",
+        "selector": "#contactUs > div.cust_container",
+        "tier": 5,
+        "share": 0.17,
+        "section": 12,
+        "w1": 1200,
+        "maxWidth": "1200px"
+      },
+      {
+        "kind": "module",
+        "px": 1080,
+        "via": "fixed",
+        "selector": "#contactUs > div.cust_container > div.formContainer",
+        "tier": 6,
+        "share": 0.17,
+        "section": 12,
+        "w1": 1080,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 648,
+        "via": "fixed",
+        "selector": "#contactUs > div.cust_container > div.formContainer > form.mktoForm.mktoHasWidth",
+        "tier": 7,
+        "share": 0.17,
+        "section": 12,
+        "w1": 648,
+        "maxWidth": "60%"
+      },
+      {
+        "kind": "module",
+        "px": 518,
+        "via": "fixed",
+        "selector": "form.mktoForm.mktoHasWidth > div.mktoFormRow > div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap.mktoRequiredField",
+        "tier": 10,
+        "share": 0.06,
+        "section": 12,
+        "w1": 518,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 467,
+        "via": "fixed",
+        "selector": "div.mktoFormRow > div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap.mktoRequiredField > div.mktoLogicalField.mktoCheckboxList",
+        "tier": 11,
+        "share": 0.06,
+        "section": 12,
+        "w1": 467,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 439,
+        "via": "fixed",
+        "selector": "div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap.mktoRequiredField > div.mktoLogicalField.mktoCheckboxList > label",
+        "tier": 12,
+        "share": 0.06,
+        "section": 12,
+        "w1": 439,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 518,
+        "via": "fixed",
+        "selector": "form.mktoForm.mktoHasWidth > div.mktoFormRow > div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap",
+        "tier": 10,
+        "share": 0.03,
+        "section": 12,
+        "w1": 518,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 467,
+        "via": "fixed",
+        "selector": "div.mktoFormRow > div.mktoFieldDescriptor.mktoFormCol > div.mktoFieldWrap > div.mktoLogicalField.mktoCheckboxList",
+        "tier": 11,
+        "share": 0.03,
+        "section": 12,
+        "w1": 467,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "div.container.responsivegrid > div.cmp-container > div.aem-Grid.aem-Grid--12 > div.banner.teaser",
+        "px": 1200,
+        "capSelector": "div.aem-Grid.aem-Grid--12 > div.banner.teaser > div.cmp-teaser.geo-video-banner > div.cmp-teaser__content.cmp-teaser__theme-white"
+      },
+      {
+        "index": 1,
+        "selector": "div.container.responsivegrid > div.cmp-container > div.aem-Grid.aem-Grid--12 > div.container.responsivegrid",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "div.container.responsivegrid > div.cmp-container > div.aem-Grid.aem-Grid--12 > div.splitparsys.aem-GridColumn",
+        "px": 570,
+        "capSelector": "div > div.wipro-case-studies-bg > a.no-cursor > div.wipro-case-studies-bg-textBox"
+      },
+      {
+        "index": 3,
+        "selector": "div.container.responsivegrid > div.cmp-container > div.aem-Grid.aem-Grid--12 > div.teaser.teaser--full-size",
+        "px": 448,
+        "capSelector": "div.cmp-teaser__content-wrapper > h2.cmp-teaser__title > div.cmp-teaser__title > b"
+      },
+      {
+        "index": 4,
+        "selector": "div.container.responsivegrid > div.cmp-container > div.aem-Grid.aem-Grid--12 > div.teaser.teaser--full-size",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 5,
+        "selector": "div.container.responsivegrid > div.cmp-container > div.aem-Grid.aem-Grid--12 > div.teaser.teaser--full-size",
+        "px": 440,
+        "capSelector": "div.cmp-teaser__content-wrapper > h2.cmp-teaser__title > div.cmp-teaser__title > b"
+      },
+      {
+        "index": 6,
+        "selector": "div.container.responsivegrid > div.cmp-container > div.aem-Grid.aem-Grid--12 > div.teaser.teaser--full-size",
+        "px": 465,
+        "capSelector": "div.cmp-teaser__content-wrapper > h2.cmp-teaser__title > div.cmp-teaser__title > b"
+      },
+      {
+        "index": 7,
+        "selector": "div.container.responsivegrid > div.cmp-container > div.aem-Grid.aem-Grid--12 > div.teaser.teaser--full-size",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 8,
+        "selector": "div.container.responsivegrid > div.cmp-container > div.aem-Grid.aem-Grid--12 > div.teaser.teaser--full-size",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 9,
+        "selector": "div.container.responsivegrid > div.cmp-container > div.aem-Grid.aem-Grid--12 > div.homepagetwocolumn.aem-GridColumn",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 10,
+        "selector": "div.container.responsivegrid > div.cmp-container > div.aem-Grid.aem-Grid--12 > div.splitparsys.aem-GridColumn",
+        "px": 385,
+        "capSelector": "div > div.wipro-case-studies-bg > a.cursor > div.wipro-case-studies-bg-textBox"
+      },
+      {
+        "index": 11,
+        "selector": "div.container.responsivegrid > div.cmp-container > div.aem-Grid.aem-Grid--12 > div.sustainability-text.aem-GridColumn",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 12,
+        "selector": "div.container.responsivegrid > div.cmp-container > div.aem-Grid.aem-Grid--12 > div.mktoform2.aem-GridColumn",
+        "px": 1200,
+        "capSelector": "#contactUs > div.cust_container"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": null,
+    "contentFrom": null,
+    "maxCap": 1200,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 266
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#accessContent",
+      "isBody": false,
+      "leaves": 35,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 448,
+        "via": "other",
+        "selector": "div.insight__content > h2.insight__title > span.insight__title-inner > strong",
+        "tier": 6,
+        "share": 0.03,
+        "section": 3,
+        "w1": 252,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 440,
+        "via": "other",
+        "selector": "div.insight__content > h2.insight__title > span.insight__title-inner > strong",
+        "tier": 6,
+        "share": 0.03,
+        "section": 5,
+        "w1": 254,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 465,
+        "via": "other",
+        "selector": "div.insight__content > h2.insight__title > span.insight__title-inner > strong",
+        "tier": 6,
+        "share": 0.03,
+        "section": 6,
+        "w1": 264,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 385,
+        "via": "fixed",
+        "selector": "div.page > section.tiles.tiles--quick > a.tile > div.tile__text",
+        "tier": 4,
+        "share": 0.06,
+        "section": 10,
+        "w1": 385,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1200,
+        "via": "max-width",
+        "selector": "#accessContent > div.page > section.contact > div.contact__inner",
+        "tier": 3,
+        "share": 0.17,
+        "section": 12,
+        "w1": 1200,
+        "maxWidth": "1200px"
+      },
+      {
+        "kind": "module",
+        "px": 648,
+        "via": "fixed",
+        "selector": "div.page > section.contact > div.contact__inner > form.contact__form",
+        "tier": 4,
+        "share": 0.17,
+        "section": 12,
+        "w1": 648,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 467,
+        "via": "fixed",
+        "selector": "section.contact > div.contact__inner > form.contact__form > div.contact__check",
+        "tier": 5,
+        "share": 0.06,
+        "section": 12,
+        "w1": 467,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 439,
+        "via": "fixed",
+        "selector": "div.contact__inner > form.contact__form > div.contact__check > label",
+        "tier": 6,
+        "share": 0.06,
+        "section": 12,
+        "w1": 439,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 467,
+        "via": "fixed",
+        "selector": "section.contact > div.contact__inner > form.contact__form > div.contact__check",
+        "tier": 5,
+        "share": 0.03,
+        "section": 12,
+        "w1": 467,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#accessContent > div.page > section.hero",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "#accessContent > div.page > section.talking",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "#accessContent > div.page > section.tiles.tiles--stories",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 3,
+        "selector": "#accessContent > div.page > article.insight.insight--image-left",
+        "px": 448,
+        "capSelector": "div.insight__content > h2.insight__title > span.insight__title-inner > strong"
+      },
+      {
+        "index": 4,
+        "selector": "#accessContent > div.page > article.insight.insight--image-left",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 5,
+        "selector": "#accessContent > div.page > article.insight.insight--image-right",
+        "px": 440,
+        "capSelector": "div.insight__content > h2.insight__title > span.insight__title-inner > strong"
+      },
+      {
+        "index": 6,
+        "selector": "#accessContent > div.page > article.insight.insight--image-right",
+        "px": 465,
+        "capSelector": "div.insight__content > h2.insight__title > span.insight__title-inner > strong"
+      },
+      {
+        "index": 7,
+        "selector": "#accessContent > div.page > article.insight.insight--image-left",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 8,
+        "selector": "#accessContent > div.page > article.insight.insight--image-left",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 9,
+        "selector": "#accessContent > div.page > section.duo",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 10,
+        "selector": "#accessContent > div.page > section.tiles.tiles--quick",
+        "px": 385,
+        "capSelector": "div.page > section.tiles.tiles--quick > a.tile > div.tile__text"
+      },
+      {
+        "index": 11,
+        "selector": "#contactUs",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 12,
+        "selector": "#accessContent > div.page > section.contact",
+        "px": 1200,
+        "capSelector": "#accessContent > div.page > section.contact > div.contact__inner"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": null,
+    "contentFrom": null,
+    "maxCap": 1200,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 137
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "fluid on both sides — no wrapper, no shared module cap",
+        "advisory": false
+      },
+      {
+        "ok": false,
+        "label": "module 1/13",
+        "detail": "live 1200px (div.aem-Grid.aem-Grid--12 > div.banner.teaser > div.cmp-teaser.geo-video-banner > div.cmp-teaser__content.cmp-teaser__theme-white) → build full-bleed (#accessContent > div.page > section.hero)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/13",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": false,
+        "label": "module 3/13",
+        "detail": "live 570px (div > div.wipro-case-studies-bg > a.no-cursor > div.wipro-case-studies-bg-textBox) → build full-bleed (#accessContent > div.page > section.tiles.tiles--stories)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 4/13",
+        "detail": "448px = 448px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 5/13",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 6/13",
+        "detail": "440px = 440px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 7/13",
+        "detail": "465px = 465px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 8/13",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 9/13",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 10/13",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 11/13",
+        "detail": "385px = 385px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 12/13",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 13/13",
+        "detail": "1200px = 1200px",
+        "advisory": false
+      }
+    ],
+    "fails": 2,
+    "pass": false
+  },
+  "evidence": "stardust/replica/gates/index-2560/cap-iter.json"
+}

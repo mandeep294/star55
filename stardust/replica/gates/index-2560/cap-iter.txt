@@ -1,0 +1,23 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://www.wipro.com/
+  modules  13 sections: capped 1200 ×2, 465 ×2, 570 ×1, 440 ×1, 385 ×1 · full-bleed ×6
+  contentMaxWidth fluid · shellMaxWidth fluid · root div.cmp-container > div.aem-Grid.aem-Grid--12 > div.container.responsivegrid > div.cmp-container
+build  http://localhost:8791/index-proposed.html
+  modules  13 sections: capped 465 ×2, 1200 ×1, 440 ×1, 385 ×1 · full-bleed ×8
+  contentMaxWidth fluid · shellMaxWidth fluid · root #accessContent
+rows
+  ✓ content cap: fluid on both sides — no wrapper, no shared module cap
+  ✗ module 1/13: live 1200px (div.aem-Grid.aem-Grid--12 > div.banner.teaser > div.cmp-teaser.geo-video-banner > div.cmp-teaser__content.cmp-teaser__theme-white) → build full-bleed (#accessContent > div.page > section.hero)
+  ✓ module 2/13: full-bleed on both
+  ✗ module 3/13: live 570px (div > div.wipro-case-studies-bg > a.no-cursor > div.wipro-case-studies-bg-textBox) → build full-bleed (#accessContent > div.page > section.tiles.tiles--stories)
+  ✓ module 4/13: 448px = 448px
+  ✓ module 5/13: full-bleed on both
+  ✓ module 6/13: 440px = 440px
+  ✓ module 7/13: 465px = 465px
+  ✓ module 8/13: full-bleed on both
+  ✓ module 9/13: full-bleed on both
+  ✓ module 10/13: full-bleed on both
+  ✓ module 11/13: 385px = 385px
+  ✓ module 12/13: full-bleed on both
+  ✓ module 13/13: 1200px = 1200px
+cap-probe: FAIL at 2560 — 2 of 14 rows failed (evidence stardust/replica/gates/index-2560/cap-iter.json)

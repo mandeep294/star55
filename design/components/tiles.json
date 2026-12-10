@@ -1,0 +1,84 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "tiles",
+  "title": "Tiles",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "quick",
+      "class": "quick"
+    },
+    {
+      "name": "stories",
+      "class": "stories"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "tile",
+      "selector": ".tile",
+      "repeats": true,
+      "description": "div.tile (stories) or a.tile (quick, the whole tile is the link)"
+    },
+    {
+      "part": "image",
+      "selector": ".tile img",
+      "description": "tile image, full width"
+    },
+    {
+      "part": "shadow",
+      "selector": ".tile-shadow",
+      "description": "bottom inset shadow, only when the tile has text"
+    },
+    {
+      "part": "play",
+      "selector": ".tile-play",
+      "description": "stories: circular play button, opens the modal"
+    },
+    {
+      "part": "text",
+      "selector": ".tile-text",
+      "description": "title + line over the shadow"
+    },
+    {
+      "part": "modal",
+      "selector": ".video-modal",
+      "description": "stories: dialog with share links, close X and the player (loaded on open)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "tiles",
+      "type": "list",
+      "required": true,
+      "description": "one row per tile",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true,
+          "part": "image"
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "part": "text",
+          "description": "<h4>"
+        },
+        {
+          "name": "line",
+          "type": "text",
+          "part": "text"
+        },
+        {
+          "name": "link",
+          "type": "link",
+          "required": true,
+          "description": "stories: Vimeo/YouTube URL or .mp4 (aria-label labels the play button); quick: tile destination"
+        }
+      ]
+    }
+  ]
+}

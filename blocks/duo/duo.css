@@ -1,0 +1,158 @@
+/* duo — stardust/prototypes/index.css § two-column feature; mobile first */
+.duo {
+  display: flex;
+  flex-wrap: wrap;
+  overflow: hidden;
+}
+
+.duo .duo-col {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  padding: 60px 0;
+  overflow: hidden;
+}
+
+.duo .duo-bg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 0;
+  width: 101%;
+  height: 101%;
+  transform: translate(-50%, -50%);
+}
+
+.duo .duo-bg picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.duo .duo-bg img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center;
+}
+
+.duo .duo-text {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+.duo .duo-title {
+  width: 90%;
+  margin: 0 auto;
+  color: #fff;
+  font-family: var(--pnsb);
+  font-size: 40px;
+  line-height: 52px;
+  text-align: center;
+  pointer-events: none;
+}
+
+.duo .duo-title em {
+  color: #001f3f;
+  font-style: normal;
+}
+
+.duo .duo-desc {
+  width: 90%;
+  margin: 10px auto 20px;
+  color: #fff;
+  font-family: var(--pnr);
+  font-size: 24px;
+  line-height: 36px;
+  text-align: center;
+  pointer-events: none;
+}
+
+.duo .duo-button {
+  display: flex;
+  justify-content: center;
+  padding: 0 4%;
+}
+
+.duo .duo-button a:any-link {
+  padding: 10px 15px 10px 10px;
+  color: var(--purple-ink);
+  font-size: 18px;
+  line-height: 27px;
+}
+
+.duo .duo-col + .duo-col .duo-button a:any-link {
+  color: var(--purple);
+}
+
+/* entrance reveal (source: .animatecol_2 / .fadeUp) — the class is added by duo.js */
+.duo .duo-col.reveal {
+  opacity: 0;
+  transform: translate(0, 20%);
+  transition: transform 0.5s ease-in-out 0.3s, opacity 0.5s ease-in-out 0.3s;
+}
+
+.duo .duo-col.reveal + .duo-col.reveal {
+  transition-delay: 0.4s;
+}
+
+.duo .duo-col.reveal.animate {
+  opacity: 1;
+  transform: none;
+}
+
+@media (width >= 769px) {
+  .duo .duo-col {
+    padding: 100px 0;
+  }
+
+  .duo .duo-button a:any-link {
+    padding: 15px 25px 15px 20px;
+    font-size: 22px;
+    line-height: 33px;
+  }
+}
+
+@media (width >= 1025px) {
+  .duo {
+    flex-wrap: nowrap;
+  }
+
+  .duo .duo-col {
+    width: 50%;
+    height: 900px;
+    padding: 0;
+  }
+
+  .duo .duo-title {
+    transform: translate(0, 50px);
+    transition: transform 0.5s ease-in-out;
+  }
+
+  .duo .duo-desc,
+  .duo .duo-button {
+    opacity: 0;
+    transform: translate(0, 50px);
+    transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+  }
+
+  .duo .duo-col:hover .duo-title,
+  .duo .duo-col:focus-within .duo-title {
+    transform: translate(0, 0);
+  }
+
+  .duo .duo-col:hover .duo-desc,
+  .duo .duo-col:hover .duo-button,
+  .duo .duo-col:focus-within .duo-desc,
+  .duo .duo-col:focus-within .duo-button {
+    opacity: 1;
+    transform: translate(0, 0);
+  }
+}

@@ -1,4 +1,4 @@
-.cards > ul {
+.cards ul {
   list-style: none;
   margin: 0;
   padding: 0;
@@ -7,9 +7,9 @@
   gap: 24px;
 }
 
-.cards > ul > li {
+.cards ul > li {
   border: 1px solid #dadada;
-  background-color: var(--background-color);
+  background-color: #fff;
 }
 
 .cards .cards-card-body {
@@ -20,8 +20,175 @@
   line-height: 0;
 }
 
-.cards > ul > li img {
+.cards ul > li img {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+}
+
+/* insights — the 2 × 3 colour-tile mosaic (stardust/prototypes/index.css § insight cards).
+   Tile colours and image side follow position, as on the source. Mobile first. */
+.cards.insights ul {
+  grid-template-columns: 1fr;
+  gap: 0;
+}
+
+.cards.insights ul > li {
+  --tile: #3498b3;
+
+  display: flex;
+  flex-direction: column;
+  border: 0;
+  background: none;
+}
+
+.cards.insights ul > li:nth-child(6n + 2) { --tile: #00a796; }
+.cards.insights ul > li:nth-child(6n + 3) { --tile: #39cccc; }
+.cards.insights ul > li:nth-child(6n + 4) { --tile: #4b7bff; }
+.cards.insights ul > li:nth-child(6n + 5) { --tile: #1b6aa8; }
+.cards.insights ul > li:nth-child(6n + 6) { --tile: #746fa8; }
+
+.cards.insights .cards-card-image {
+  position: relative;
+  flex: none;
+  height: 256px;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.cards.insights ul > li .cards-card-image img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: cover;
+  object-position: center;
+}
+
+.cards.insights .cards-card-body {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: stretch;
+  margin: 0;
+  padding: 32px 20px;
+  background: var(--tile);
+  color: #fff;
+}
+
+.cards.insights .cards-card-title {
+  width: 100%;
+  margin: 9px 0;
+}
+
+/* the source title is <strong><span>Title<br></span><br></strong>: 24px text on the
+   heading's strut, plus one empty line — modelled here as padding (#112) */
+.cards.insights .cards-card-title :is(h2, h3) {
+  padding-bottom: 20.4px;
+  color: #fff;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 28.8px;
+}
+
+.cards.insights .cards-card-title strong {
+  font-weight: 700;
+}
+
+.cards.insights .cards-card-desc {
+  display: none;
+}
+
+.cards.insights .cards-card-action {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-end;
+  height: 48px;
+  margin: 0 -20px -32px;
+  padding: 0 20px;
+  background: var(--tile);
+}
+
+.cards.insights .cards-card-action a:any-link {
+  display: flex;
+  align-items: center;
+  height: 25px;
+  padding: 0 15px 0 10px;
+  background: var(--tile);
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 27px;
+}
+
+.cards.insights .cards-card-action a:any-link::after {
+  content: "▶";
+  margin-left: 8px;
+}
+
+@media (width >= 769px) {
+  .cards.insights ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cards.insights ul > li {
+    flex-direction: row;
+    height: 392px;
+  }
+
+  /* second row of each mosaic pair: image on the right */
+  .cards.insights ul > li:nth-child(4n + 3),
+  .cards.insights ul > li:nth-child(4n + 4) {
+    flex-direction: row-reverse;
+  }
+
+  .cards.insights .cards-card-image {
+    flex: 0 0 50%;
+    height: auto;
+  }
+
+  .cards.insights .cards-card-body {
+    flex: 0 0 50%;
+    align-items: flex-start;
+    padding: 40px;
+  }
+
+  .cards.insights ul > li:nth-child(4n + 3) .cards-card-body,
+  .cards.insights ul > li:nth-child(4n + 4) .cards-card-body {
+    align-items: flex-end;
+  }
+
+  .cards.insights .cards-card-title :is(h2, h3) {
+    padding-bottom: 33.4px;
+    line-height: 33.4px;
+  }
+
+  .cards.insights .cards-card-action {
+    align-items: stretch;
+    margin: 0 -40px -40px;
+    padding: 0 40px;
+  }
+
+  .cards.insights .cards-card-action a:any-link {
+    height: 48px;
+  }
+}
+
+@media (width >= 1201px) {
+  .cards.insights ul > li .cards-card-image img {
+    transition: height 0.3s ease-in-out;
+  }
+
+  .cards.insights ul > li:hover .cards-card-image img,
+  .cards.insights ul > li:focus-within .cards-card-image img {
+    height: 110%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cards.insights ul > li .cards-card-image img {
+    transition: none;
+  }
 }

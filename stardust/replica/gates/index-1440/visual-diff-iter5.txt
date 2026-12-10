@@ -1,0 +1,830 @@
+✅ OpenFeature: resolved playwright-server-url flag (provider: GO Feature Flag, customerHash: ab99095b5c1acce3c86ec67d, url: ws://127.0.0.1:3200/) [reason: TARGETING_MATCH, errorCode: none] [environmentTier: experimental2, namespace: ns-team-adobe-aem-foundation--aem-experience-catalyst-bbf64df8]
+[live-session] WARNING: real Chrome (channel: chrome) failed to launch (EMA: no chrome channel on the remote Playwright server; its Chromium is used instead) — falling back to bundled Chromium (tier chromium-fallback); bot-managed origins may block this tier
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/index-1440/vdiff-iter5/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 5365,
+  "textLen": 4454,
+  "images": [
+   {
+    "src": "wipro_new_logo.svg",
+    "natural": "300x120",
+    "rendered": "160x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "angle-up.svg",
+    "natural": "33x19",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "angle-up.svg",
+    "natural": "33x19",
+    "rendered": "15x9",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "angle-up.svg",
+    "natural": "33x19",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "angle-up.svg",
+    "natural": "33x19",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "angle-up.svg",
+    "natural": "33x19",
+    "rendered": "15x9",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "instagram.svg",
+    "natural": "24x24",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "linkedin.svg",
+    "natural": "24x24",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag_none.svg",
+    "natural": "150x150",
+    "rendered": "25x25",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "angle-up.svg",
+    "natural": "33x19",
+    "rendered": "15x25",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "en-new-banner-450x525.jpg",
+    "natural": "675x788",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tal-proof-3-960x721px.jpg",
+    "natural": "960x721",
+    "rendered": "688x517",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "share-icon.png",
+    "natural": "113x104",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "share-icon.png",
+    "natural": "113x104",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "homepage-testimonial-1.jpg",
+    "natural": "960x810",
+    "rendered": "456x385",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "share-icon.png",
+    "natural": "113x104",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "share-icon.png",
+    "natural": "113x104",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "wip-home-tile-soha-960x810.jpg",
+    "natural": "960x810",
+    "rendered": "456x385",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "share-icon.png",
+    "natural": "113x104",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "share-icon.png",
+    "natural": "113x104",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "homepage-testimonial-2.jpg",
+    "natural": "960x810",
+    "rendered": "456x385",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "homepage-resource-949X800-1",
+    "natural": "949x800",
+    "rendered": "360x392",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "homepage-resource-949X800-2",
+    "natural": "949x800",
+    "rendered": "360x392",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "homepage-resource-949X800-3",
+    "natural": "949x800",
+    "rendered": "360x392",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "homepage-resource-949X800-4",
+    "natural": "949x800",
+    "rendered": "360x392",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "homepage-resource-949X800-5",
+    "natural": "949x800",
+    "rendered": "360x392",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "homepage-resource-949X800-6",
+    "natural": "949x800",
+    "rendered": "360x392",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "share-icon.png",
+    "natural": "113x104",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "share-icon.png",
+    "natural": "113x104",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp-quicktile-q2fy27-bc.jpg",
+    "natural": "1389x1172",
+    "rendered": "456x385",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "share-icon.png",
+    "natural": "113x104",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "share-icon.png",
+    "natural": "113x104",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "proof-in-a-scoop-homepage-new.jpg",
+    "natural": "1200x1013",
+    "rendered": "456x385",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "share-icon.png",
+    "natural": "113x104",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "share-icon.png",
+    "natural": "113x104",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "Sustainabilityquicktile640x540.jpg",
+    "natural": "960x810",
+    "rendered": "456x385",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-facebook.png",
+    "natural": "48x48",
+    "rendered": "25x25",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-Instagram.png",
+    "natural": "48x48",
+    "rendered": "25x25",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-linkedin.png",
+    "natural": "48x48",
+    "rendered": "25x25",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-youtube.png",
+    "natural": "48x48",
+    "rendered": "25x25",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "share-icon.png",
+    "natural": "113x104",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "popup-close-white.png",
+    "natural": "23x23",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "popup-close.png",
+    "natural": "23x23",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "loading.gif",
+    "natural": "350x350",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "Wipro-Logo-w88X70h-Px.png",
+    "natural": "88x70",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h2",
+    "text": "Adaptive Trust in the AI and Qua",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "27px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Embodied AI Robotics: From Hype ",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "27px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "GenAI in Finance: From Reconcili",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "27px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Programmable Money – Powering th",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "27px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "The AI Act’s Longer Runway is an",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "27px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Join Wipro at AWS re: Invent 202",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "27px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cmp-teaser__content",
+    "width": 1200,
+    "left": 120
+   },
+   {
+    "sel": "row",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "col_2_layout",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "row",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "title-container",
+    "width": 1296,
+    "left": 72
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 5265,
+  "textLen": 4455,
+  "images": [
+   {
+    "src": "wipro_new_logo.svg",
+    "natural": "300x120",
+    "rendered": "160x64",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "angle-up.svg",
+    "natural": "33x19",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "angle-up.svg",
+    "natural": "33x19",
+    "rendered": "15x9",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "angle-up.svg",
+    "natural": "33x19",
+    "rendered": "15x9",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "instagram.svg",
+    "natural": "24x24",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "linkedin.svg",
+    "natural": "24x24",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flag_none.svg",
+    "natural": "150x150",
+    "rendered": "25x25",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "angle-up.svg",
+    "natural": "33x19",
+    "rendered": "15x25",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "en-new-banner-450x525.jpg",
+    "natural": "675x788",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "tal-proof-3-960x721px.jpg",
+    "natural": "960x721",
+    "rendered": "688x517",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "homepage-testimonial-1.jpg",
+    "natural": "960x810",
+    "rendered": "456x385",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "share-icon.png",
+    "natural": "113x104",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "wip-home-tile-soha-960x810.jpg",
+    "natural": "960x810",
+    "rendered": "456x385",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "share-icon.png",
+    "natural": "113x104",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "homepage-testimonial-2.jpg",
+    "natural": "960x810",
+    "rendered": "456x385",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "share-icon.png",
+    "natural": "113x104",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "homepage-resource-949X800-1.jpg",
+    "natural": "949x800",
+    "rendered": "360x392",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "homepage-resource-949X800-2.jpg",
+    "natural": "949x800",
+    "rendered": "360x392",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "homepage-resource-949X800-3.jpg",
+    "natural": "949x800",
+    "rendered": "360x392",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "homepage-resource-949X800-4.webp",
+    "natural": "949x800",
+    "rendered": "360x392",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "homepage-resource-949X800-5.avif",
+    "natural": "949x800",
+    "rendered": "360x392",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "homepage-resource-949X800-6.jpg",
+    "natural": "949x800",
+    "rendered": "360x392",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hp-quicktile-q2fy27-bc.jpg",
+    "natural": "1389x1172",
+    "rendered": "456x385",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "proof-in-a-scoop-homepage-new.jpg",
+    "natural": "1200x1013",
+    "rendered": "456x385",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Sustainabilityquicktile640x540.jpg",
+    "natural": "960x810",
+    "rendered": "456x385",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-facebook.png",
+    "natural": "48x48",
+    "rendered": "25x25",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-Instagram.png",
+    "natural": "48x48",
+    "rendered": "25x25",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-linkedin.png",
+    "natural": "48x48",
+    "rendered": "25x25",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-youtube.png",
+    "natural": "48x48",
+    "rendered": "25x25",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h2",
+    "text": "Adaptive Trust in the AI and Qua",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "27px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Embodied AI Robotics: From Hype ",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "27px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "GenAI in Finance: From Reconcili",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "27px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Programmable Money – Powering th",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "27px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "The AI Act’s Longer Runway is an",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "27px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Join Wipro at AWS re: Invent 202",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "27px",
+    "family": "proxima-nova",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "duo",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "tiles",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "statement__inner",
+    "width": 1296,
+    "left": 72
+   }
+  ]
+ }
+}

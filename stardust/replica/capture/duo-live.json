@@ -1,0 +1,20 @@
+{
+ "at": "2026-12-10T10:27:25.547Z",
+ "cols": [
+  {
+   "style": "height: 900px;",
+   "bg": "url(\"https://www.wipro.com/content/dam/nexus/en/cybersecurity/socr-homepage-640x540.jpg\")",
+   "video": null,
+   "html": "<div class=\"twopage-text-container no-tout homepagetwocolumn-textcontainer1-copy-of-homepagetwoc-b88806c4\">\n                \n                \n                    <p class=\"title homepagetwocolumn-title1-copy-of-homepagetwoc-b88806c4\" role=\"heading\" aria-level=\"5\" style=\"--transformtitleprperty: 65%;\">Wipro State of Cybersecurity Report 2026</p>\n                \n                <p class=\"desc homepagetwocolumn-desc1-copy-of-homepagetwoc-b88806c4\">Cybersecurity is entering the frontier AI era. Is enterprise resilience keeping pace?</p>\n                \n                \n                    \n                        <div class=\"buttonContainer homepagetwocolumn-btncontainer1-copy-of-homepagetwoc-b88806c4\">\n                            <a aria-label=\"Learn More for Wipro State of Cybersecurity Report 2026\" href=\"/cybersecurity/reports/wipro-state-of-cybersecurity-report-2026/\" target=\"_blank\" class=\"button homepagetwocolumn-btn1-copy-of-homepagetwoc-b88806c4\">Learn More</a>\n                        </div>\n                    \n                \n            </div>"
+  },
+  {
+   "style": "height: 900px;",
+   "bg": "url(\"https://www.wipro.com/content/dam/nexus/en/state-of-agentic-ai-2026-home-page-960X810.jpg\")",
+   "video": {
+    "src": "undefined#t=0.1",
+    "poster": "/content/dam/nexus/en/state-of-agentic-ai-2026-home-page-960X810.jpg"
+   },
+   "html": "<div class=\"twopage-text-container no-tout homepagetwocolumn-textcontainer2-copy-of-homepagetwoc-b88806c4\">\n                \n                \n                    <p class=\"title homepagetwocolumn-title2-copy-of-homepagetwoc-b88806c4\">State of Agentic AI 2026<span class=\"homepagetwocolumn-specialchar2-copy-of-homepagetwoc-b88806c4\">.</span></p>\n                \n                <p class=\"desc homepagetwocolumn-desc2-copy-of-homepagetwoc-b88806c4\">Enterprises are deploying agents. Few are ready to scale them.</p>\n                \n                    \n                        <div class=\"buttonContainer homepagetwocolumn-btncontainer2-copy-of-homepagetwoc-b88806c4\"><a aria-label=\"Learn More for State of Agentic AI 2026\" href=\"/analytics/reports/state-of-agentic-ai-2026/\" target=\"_blank\" class=\"button homepagetwocolumn-btn2-copy-of-homepagetwoc-b88806c4\">Learn More</a></div>\n                    \n                \n                \n            </div>"
+  }
+ ]
+}

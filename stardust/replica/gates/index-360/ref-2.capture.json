@@ -1,0 +1,29 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.wipro.com/",
+  "width": 360,
+  "vh": 900,
+  "height": 7838,
+  "chunks": 9,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 23,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 7,
+    "intervals": 5,
+    "chains": 2,
+    "delays": [
+      3000,
+      30000,
+      86400000
+    ]
+  },
+  "at": "2026-12-10T11:10:05.746Z"
+}

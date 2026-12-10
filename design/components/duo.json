@@ -1,0 +1,70 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "duo",
+  "title": "Duo",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "col",
+      "selector": ".duo-col",
+      "repeats": true,
+      "description": "one full-height column per row (900px on desktop)"
+    },
+    {
+      "part": "bg",
+      "selector": ".duo-bg",
+      "description": "background image layer (cover, 101%)"
+    },
+    {
+      "part": "title",
+      "selector": ".duo-title",
+      "description": "title line; <em> paints the accent dot"
+    },
+    {
+      "part": "desc",
+      "selector": ".duo-desc",
+      "description": "description, revealed on hover/focus on desktop"
+    },
+    {
+      "part": "button",
+      "selector": ".duo-button",
+      "description": "CTA pill, revealed on hover/focus on desktop"
+    }
+  ],
+  "properties": [
+    {
+      "name": "columns",
+      "type": "list",
+      "required": true,
+      "description": "one row per column",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true,
+          "part": "bg"
+        },
+        {
+          "name": "title",
+          "type": "richtext",
+          "required": true,
+          "part": "title"
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "part": "desc"
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "part": "button"
+        }
+      ]
+    }
+  ]
+}
